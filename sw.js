@@ -1,5 +1,5 @@
 // ニュース帳 service worker: オンライン時は常に最新を取得し、圏外では前回の号を表示する
-const CACHE = 'news-matome-v1';
+const CACHE = 'news-matome-v2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
