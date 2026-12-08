@@ -32,6 +32,8 @@ FEEDS = [
     ("pcwatch", "PC Watch", "tech", "jp", "https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf"),
     ("gigazine", "GIGAZINE", "tech", "jp", "https://gigazine.net/news/rss_2.0/"),
     ("yahoo_it", "Yahoo!ニュース IT", "tech", "jp", "https://news.yahoo.co.jp/rss/topics/it.xml"),
+    ("xtech", "日経クロステック", "tech", "jp", "https://xtech.nikkei.com/rss/index.rdf"),
+    ("nhk_sci", "NHK 科学・文化", "science", "jp", "https://www.nhk.or.jp/rss/news/cat3.xml"),
     # --- 科学・発見 ---
     ("phys", "Phys.org", "science", "world", "https://phys.org/rss-feed/"),
     ("sciencedaily", "ScienceDaily", "science", "world", "https://www.sciencedaily.com/rss/top/technology.xml"),
@@ -41,6 +43,10 @@ FEEDS = [
     ("yahoo_dom", "Yahoo!ニュース 国内", "politics", "jp", "https://news.yahoo.co.jp/rss/topics/domestic.xml"),
     ("yahoo_world", "Yahoo!ニュース 国際", "politics", "world", "https://news.yahoo.co.jp/rss/topics/world.xml"),
     ("nhk", "NHK", "politics", "jp", "https://www.nhk.or.jp/rss/news/cat0.xml"),
+    ("nhk_pol", "NHK 政治", "politics", "jp", "https://www.nhk.or.jp/rss/news/cat4.xml"),
+    ("nhk_int", "NHK 国際", "politics", "world", "https://www.nhk.or.jp/rss/news/cat6.xml"),
+    ("mainichi", "毎日新聞", "politics", "jp", "https://mainichi.jp/rss/etc/mainichi-flash.rss"),
+    ("jiji", "時事通信", "politics", "jp", "https://www.jiji.com/rss/ranking.rdf"),
     ("asahi", "朝日新聞", "politics", "jp", "https://www.asahi.com/rss/asahi/newsheadlines.rdf"),
     ("japantimes", "The Japan Times", "politics", "jp", "https://www.japantimes.co.jp/feed/"),
     ("bbc_world", "BBC World", "politics", "world", "https://feeds.bbci.co.uk/news/world/rss.xml"),
@@ -49,6 +55,10 @@ FEEDS = [
     ("npr", "NPR World", "politics", "world", "https://feeds.npr.org/1004/rss.xml"),
     # --- 企業 ---
     ("yahoo_biz", "Yahoo!ニュース 経済", "business", "jp", "https://news.yahoo.co.jp/rss/topics/business.xml"),
+    ("nhk_eco", "NHK 経済", "business", "jp", "https://www.nhk.or.jp/rss/news/cat5.xml"),
+    ("toyokeizai", "東洋経済オンライン", "business", "jp", "https://toyokeizai.net/list/feed/rss"),
+    ("diamond", "ダイヤモンド・オンライン", "business", "jp", "https://diamond.jp/list/feed/rss/dol"),
+    ("jt_biz", "The Japan Times Business", "business", "jp", "https://www.japantimes.co.jp/business/feed/"),
     ("itmedia_biz", "ITmedia ビジネス", "business", "jp", "https://rss.itmedia.co.jp/rss/2.0/business.xml"),
     ("bbc_biz", "BBC Business", "business", "world", "https://feeds.bbci.co.uk/news/business/rss.xml"),
 ]
