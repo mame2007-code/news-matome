@@ -1,0 +1,1093 @@
+{
+ "date": "2026-12-10",
+ "updated": "2026-12-10 09:00",
+ "digest": [
+  "工学：トヨタがロボット事業参入を表明、富士通もフィジカルAIの基本ソフト。米リビアンはUber向け無人車「D2」を発表",
+  "政治：消費税減税法案は会期延長の公算。安保3文書で非核三原則に「緊急時の核持ち込み」容認を明記へ",
+  "企業：浜岡原発の審査が事実上ストップ、企業の情報漏えいは前年の70倍に。米FRBは0.25%利上げで円は161円台"
+ ],
+ "items": [
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "jp",
+   "hot": true,
+   "title": "トヨタがロボット事業に参入へ、中長期方針を発表",
+   "summary": "トヨタ自動車が中長期の方針を示し、新たにロボティクス事業へ乗り出すと打ち出した。自動車では苦戦してきた中国市場での巻き返しと、新興国向けにA〜Cセグメントの車をまたぐ共通プラットフォームを投入する計画も示した。",
+   "point": "クルマづくりで鍛えた量産・品質管理のノウハウを、ロボットという新しい製品にどう生かすかが注目点。共通プラットフォームは部品を共通化して台数をまとめ、コストを下げるねらい。",
+   "sources": [
+    {
+     "name": "日経クロステック",
+     "url": "https://xtech.nikkei.com/atcl/nxt/mag/at/18/00006/00931/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "jp",
+   "title": "富士通、ロボットを自律的に動かす「フィジカルAI」の基本ソフトを開発",
+   "summary": "富士通は、AIが自分で状況を判断してロボットを動かす「フィジカルAI」向けの基本ソフトを開発したと発表した。提携企業と実証実験を進め、来年度以降に製造業や医療の現場での実用化をめざす。同じ日には富士ソフトも真空グリッパー大手のシュマルツとフィジカルAIでの協業を発表した。",
+   "point": "フィジカルAIは、言葉や画像を扱う生成AIを現実の物体の操作に広げたもの。基本ソフト(OS)のような共通の土台ができると、ロボットごとに一から作り込む手間が減る。",
+   "sources": [
+    {
+     "name": "NHK 経済",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de89086"
+    },
+    {
+     "name": "MONOist",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2612/09/news044.html"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "jp",
+   "title": "SB Intuitions、ロボットの学習データを安く高品質に集める「ハードウエア正則化」",
+   "summary": "ソフトバンク系のSB Intuitionsが、ロボット向け基盤モデルの模倣学習に使うデータを、高品質かつ安く集める新手法「ハードウエア正則化」を提案した。とくに7軸のロボットアームで効果が大きいという。",
+   "point": "いまのロボットAIは、人が遠隔操作したお手本データを大量にまねして学ぶのが主流。そのデータ集めが一番お金と時間のかかる部分なので、ここを安くできると開発が一気に進む。",
+   "sources": [
+    {
+     "name": "日経クロステック",
+     "url": "https://xtech.nikkei.com/atcl/nxt/mag/rob/18/012600001/00202/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "jp",
+   "title": "第一三共、薬の異物検査をロボットアームで自動化",
+   "summary": "第一三共は、薬の開発途中で行う異物の評価にロボットアームを導入した。これまで研究所の熟練者が手作業でしていた作業を自動化する。品川の拠点で使い始め、シミュレーションでよい動かし方を探したという。",
+   "sources": [
+    {
+     "name": "日経クロステック",
+     "url": "https://xtech.nikkei.com/atcl/nxt/mag/rob/18/00004/00119/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "モビリティ",
+   "region": "jp",
+   "title": "トヨタがウェイモのロボタクシー車両を生産、2027年に日本で運行へ",
+   "summary": "トヨタ自動車と米ウェイモは2027年から日本で自動運転タクシーを走らせる。トヨタはEV「bZ4X」をベースにしたロボタクシー車両をつくってウェイモに提供する。中嶋副社長は、ハンドルは残すべきではないかとの考えを示した。",
+   "sources": [
+    {
+     "name": "日経クロステック",
+     "url": "https://xtech.nikkei.com/atcl/nxt/mag/at/18/00006/00936/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "モビリティ",
+   "region": "jp",
+   "title": "名大と三菱電機など8社、テスラ比70%軽いインバーターを開発へ",
+   "summary": "名古屋大学を中心に、三菱電機やローム、大豊工業など8社が加わる産学グループが、軽量な次世代インバーターを開発する。テスラ製と比べて70%軽くすることをめざし、2029年の実用化が目標。",
+   "point": "インバーターは電池の直流をモーター用の交流に変える装置で、EVの効率と重さを左右する。軽くなればそのぶん航続距離や車の設計の自由度が増す。",
+   "sources": [
+    {
+     "name": "日経クロステック",
+     "url": "https://xtech.nikkei.com/atcl/nxt/mag/at/18/00006/00940/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "jp",
+   "title": "ダイハツがアンモニアで動くエンジンを開発、マツダは2ローター",
+   "summary": "自動車各社が「ジャパンモビリティショー ビズウィーク2026」で将来技術を披露した。ダイハツ工業はアンモニアを燃料にするエンジンを開発していることを明らかにし、マツダは2ローターのロータリーエンジンを見せた。",
+   "point": "アンモニアは燃やしてもCO2を出さない燃料。ただし燃えにくく、窒素酸化物も出やすいので、エンジンで安定して燃やすのが技術的な壁になっている。",
+   "sources": [
+    {
+     "name": "日経クロステック",
+     "url": "https://xtech.nikkei.com/atcl/nxt/mag/at/18/00006/00939/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "jp",
+   "title": "全固体電池の特許の総合力ランキング、1位トヨタ・2位パナソニック",
+   "summary": "特許分析のパテント・リザルトが、全固体電池の関連技術について世界の企業の特許の総合力をランキングにまとめた。1位はトヨタ自動車、2位はパナソニックHDで、日本企業が上位を占めた。",
+   "point": "全固体電池は液体の電解質を固体に置きかえた次世代電池で、燃えにくく急速充電に強いと期待される。特許の強さは将来の主導権争いの目安になる。",
+   "sources": [
+    {
+     "name": "MONOist",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2612/09/news045.html"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "jp",
+   "title": "EV・HVの使用済み電池、2035年までに国内でリサイクルする体制へ",
+   "summary": "自動車メーカーや部品メーカーなどが、EVやハイブリッド車の使用済み電池の国内リサイクルを強化する。電池の残りの寿命などの情報を共有する基盤を整え、2035年までに業界を挙げて体制をつくる。",
+   "point": "電池にはリチウムやニッケルなど輸入に頼る資源が詰まっている。国内で回収・再利用できれば、資源の確保と経済安全保障の両方に効く。",
+   "sources": [
+    {
+     "name": "NHK 経済",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de88704"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "半導体",
+   "region": "jp",
+   "title": "ラピダス、千歳の半導体工場の「デジタルツイン」を開発",
+   "summary": "ラピダスが北海道千歳市の半導体工場をそっくり仮想空間に再現する「デジタルツイン」を開発している。AIを使い、工程の改善や新しいアイデアをまず仮想の工場で試せるようにする。",
+   "point": "最先端の半導体工場では、本物の装置で試行錯誤すると時間もお金も大きくかかる。仮想工場で先に試すことで、立ち上げを速める狙い。",
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/09/companies/koike-rapidus-semicon/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ガジェット",
+   "region": "jp",
+   "title": "早稲田大、ARコンタクトレンズに向け超短焦点メタレンズで原理実証",
+   "summary": "早稲田大学の研究グループが、ARコンタクトレンズの実現に向けた新しい撮像方式を提案した。1mm角・焦点距離0.1mmのメタレンズを作り、わずか0.1mm先の微細なパターンを写す実験に成功した。",
+   "point": "メタレンズはナノサイズの構造を平らに並べて光を曲げる薄いレンズ。目の上にのせるほど小さな光学系がつくれれば、メガネ型よりさらに目立たないARが見えてくる。",
+   "sources": [
+    {
+     "name": "MONOist",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2612/09/news019.html"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ドローン",
+   "region": "jp",
+   "title": "日本郵便、KDDI・JALと組んで山間部のドローン配送を社会インフラに",
+   "summary": "郵便物が半減するなか、山奥の一軒家にはがき1通を片道1時間半かけて運ぶような配達を抱える日本郵便が、KDDIスマートドローンと組んでドローン配送を広げようとしている。日本航空の安全管理のノウハウも取り入れている。",
+   "sources": [
+    {
+     "name": "ITmedia ビジネス",
+     "url": "https://www.itmedia.co.jp/business/articles/2612/10/news025.html"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "モビリティ",
+   "region": "world",
+   "hot": true,
+   "title": "リビアン、Uber向けの無人ライドシェア車「D2」を発表 2028年デビュー",
+   "summary": "米EVメーカーのリビアンが「オートノミー・デー」で、Uberと開発した無人運転専用の車「D2」を発表した。R2がベースでライダーを屋根に埋め込み、2028年にサンフランシスコとマイアミから導入、25都市に広げる計画。手放し運転機能「ポイント・トゥ・ポイント」の提供も始め、Uberとの提携の節目を達成してUberから追加で2億5000万ドルの出資を受ける。",
+   "point": "リビアンによると、最新の運転モデルは1年前より9倍多い走行シーンで学習し、パラメーター数は4倍。テスラのFSDに対抗するソフトを自前で育てている。",
+   "sources": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "world",
+   "title": "中国EVE、36秒で満充電できる「100C」電池セルを発表",
+   "summary": "BMWの新型iX3に大型円筒電池を供給する中国のEVE Energyが、100Cを超える速さで充放電できるレース用の電池セルを発表した。この速さなら1セルを36秒以下で満充電できるという。",
+   "point": "「1C」は1時間で満充電する速さ、「100C」はその100倍。出し入れの速さを極端に高めると発熱や劣化が課題になるため、まずはレース用として登場した。",
+   "sources": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "world",
+   "title": "ヒョンデの水素燃料電池車、無給油1469kmでトヨタの世界記録を更新",
+   "summary": "ヒョンデの水素で走る燃料電池車「ネッソ」が、水素を補給せずに912マイル(約1469km)を走り切り、トヨタが持っていたギネス世界記録を塗りかえた。",
+   "sources": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/09/hyundais-hydrogen-ev-drove-912-miles-straight-beating-toyotas-world-record/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "world",
+   "title": "オランダ最大の蓄電所、テスラのメガパック372台で1.4GWh",
+   "summary": "オランダ・フリシンゲン港で、テスラの大型蓄電池「メガパック」372台を使う同国最大の系統用蓄電所が建設中だ。出力35万kW・容量140万kWhで、2027年の稼働を予定している。",
+   "point": "太陽光や風力は発電量が天気でぶれる。大きな蓄電池でためて必要なときに出せば、再エネを増やしても電力網を安定させやすい。",
+   "sources": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "モビリティ",
+   "region": "world",
+   "title": "ムンバイで「空飛ぶ」電動水中翼フェリーが就航、2時間の航路を20分に",
+   "summary": "インド・ムンバイで、スウェーデンのCandela製の電動水中翼フェリー「P-12」の運航が始まった。翼で船体を水面から浮かせて走るため、2時間かかっていた移動を20分ほどに縮められる可能性があるという。",
+   "point": "水中翼は飛行機の翼と同じ原理で船体を持ち上げ、水の抵抗を大きく減らす。抵抗が小さいので電池でも速く遠くまで走れる。",
+   "sources": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/09/mumbai-just-launched-a-flying-electric-ferry-that-could-cut-2-hour-trips-to-20-minutes/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ガジェット",
+   "region": "world",
+   "title": "BYDの新型SUV「唐」、屋根からドローンを飛ばせる",
+   "summary": "BYDは3代目の高級電動SUV「唐(Tang)」に、屋根にドローンを積むオプション「霊鳶」を用意した。車のインフォテインメント画面から直接ドローンを操作できる。",
+   "sources": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/09/byds-new-tang-suv-launch-drone-from-its-roof/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "world",
+   "title": "ニューラリンクの脳インプラント、利用者がロボットアームを自力で操作",
+   "summary": "イーロン・マスク氏のニューラリンクの脳インプラントを使う人たちが、感謝祭の時期にロボットアームを自分で操作できるようになった。ロボット専門メディアがその仕組みを紹介している。",
+   "sources": [
+    {
+     "name": "The Robot Report",
+     "url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "world",
+   "title": "サムスン、CES 2027で自社開発の人型ロボットを初公開へ",
+   "summary": "韓国サムスン電子が、2027年1月に米ラスベガスで開かれるCESで自社開発のヒューマノイドを初めて公開する見通しだ。ロボットハンドにはスマートフォンで培った技術を応用しているという。",
+   "sources": [
+    {
+     "name": "日経クロステック",
+     "url": "https://xtech.nikkei.com/atcl/nxt/mag/rob/18/00006/00210/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "world",
+   "title": "アンソロピック、Claudeでの暗号解読手法の開発を禁止",
+   "summary": "AI企業アンソロピックが利用規約を改め、広く使われている暗号を破る新手法の開発や既存手法の改良にClaudeを使うことを禁止した。あわせて最新の3モデルで安全対策を強めた。AIによるサイバー攻撃への警戒が高まるなかでの措置。",
+   "point": "一方で暗号学者からは、守る側の研究までしにくくなるという懸念も出ている。AIが強くなるほど「使い道の線引き」が大きな論点になっている。",
+   "sources": [
+    {
+     "name": "GIGAZINE",
+     "url": "https://gigazine.net/news/20261209-anthropic-cyber-safeguards-cryptanalysis/"
+    },
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "world",
+   "title": "12月のWindows更新は過去最多1541件の修正、AIで見つかった脆弱性も",
+   "summary": "マイクロソフトの12月の定例更新は、ゼロデイ脆弱性4件を含む過去最多の1541件の修正を含んだ。.NET Frameworkの緊急の脆弱性(深刻度9.8)はOpenAIのAIで発見されたもので、早めの更新が呼びかけられている。",
+   "sources": [
+    {
+     "name": "GIGAZINE",
+     "url": "https://gigazine.net/news/20261209-windows-update/"
+    },
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "world",
+   "title": "グーグル、画像生成AI「Nano Banana 3」を公開 無料でも利用可",
+   "summary": "グーグルが画像生成・編集AIの最新版「Nano Banana 3」を発表し、Geminiアプリや検索で提供を始めた。画像の中の要素を一つずつ直せるほか、レイヤー分けや背景透過にも対応。Geminiアプリでは無料プランを含む18歳以上の全ユーザーが使える。",
+   "sources": [
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "hot": true,
+   "title": "消費税減税法案、自民が11日採決を提案 立民は拒否し会期延長の公算",
+   "summary": "国会の会期末(12日)が迫るなか、参院自民党は食料品の消費税減税関連法案を11日に特別委員会で採決し、本会議に緊急上程したいと立憲民主党に提案した。立民は高市首相へのさらなる質疑を求めて拒否しており、会期延長は避けられない見通しになっている。",
+   "sources": [
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de88970"
+    },
+    {
+     "name": "時事通信",
+     "url": "https://www.jiji.com/jc/article?k=2026120901152&g=pol&m=rss"
+    },
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVD93RKCVD9UTFK00HM.html?ref=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "hot": true,
+   "title": "安保3文書の改定、非核三原則に「緊急時の核持ち込み」容認を明記へ",
+   "summary": "政府は安全保障関連3文書の改定で、非核三原則についての考え方を書き込む方向で調整に入った。三原則は政策上の方針として守るとしたうえで、核兵器を積んだ艦船の一時寄港や領域の通過を認めなければ国民の命や財産を守れない場合を想定した書き方を検討している。",
+   "point": "「持ち込ませず」をどこまで厳密に守るかは長年の論点。緊急時の例外を文書で明記すれば、戦後の核政策の大きな転換点になる。",
+   "sources": [
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de89321"
+    },
+    {
+     "name": "Yahoo!ニュース 国内",
+     "url": "https://news.yahoo.co.jp/pickup/6605644?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "自民保守系が防衛費の大幅増を求める緊急決議 「真水で80兆円」",
+   "summary": "自民党の保守系議員が、来年度からの防衛費について「真水で80兆円」規模を求める緊急決議をまとめた。英字紙は5年で86兆円の計画を提言したと報じている。小泉防衛相は来日した米国防次官補と会い、防衛費を含む防衛力強化について意見を交わしたとみられ、米国からも増額要求が強まっている。",
+   "sources": [
+    {
+     "name": "時事通信",
+     "url": "https://www.jiji.com/jc/article?k=2026120900828&g=pol&m=rss"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/politics/japan-ldp-lawmakers-defense-spending/"
+    },
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVD94525VD9UTFK00JM.html?ref=rss"
+    },
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de89022"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "消費税減税に伴う支援金、国と地方の負担は「2対1」で調整",
+   "summary": "食料品の消費税減税にあわせて所得に応じて配る支援金について、国と地方の協議で政府は財政負担を国2・地方1とする案を示した。また政府は「年収の壁」対策として、支援金に1人あたり最大年2万円を上乗せする方針を固めた。",
+   "sources": [
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de89291"
+    },
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVD9326PVD9ULFA015M.html?ref=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "日本成長戦略の実行計画案、半導体に15兆円・AI拠点に1000万kW",
+   "summary": "政府は日本成長戦略会議で、高市政権が掲げる「戦略17分野」について今後5年間の政策と投資計画をまとめた実行計画の原案を示した。半導体に15兆円を投じ、AIデータセンターなどの拠点向けに1000万kWの電力を追加で確保する方向が盛り込まれた。",
+   "sources": [
+    {
+     "name": "ITmedia ビジネス",
+     "url": "https://www.itmedia.co.jp/business/articles/2612/09/news043.html"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "医師会など、物価高で診療報酬の「臨時改定」を厚労相に要望",
+   "summary": "日本医師会など3団体は、物価の上昇で病院や薬局の経営が苦しいとして、上野厚生労働相に来年度の診療報酬を臨時に改定し、人件費などに回る「本体」部分をさらに引き上げるよう求めた。老人福祉施設の協議会も過去最高の介護報酬の引き上げを訴えている。",
+   "sources": [
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de89244"
+    },
+    {
+     "name": "毎日新聞",
+     "url": "https://mainichi.jp/articles/20261208/k00/00m/100/092000c"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "会社員の扶養家族、人数に応じて保険料を上乗せする仕組みを検討",
+   "summary": "会社員に扶養されている配偶者などは、自分で保険料を払わなくても健康保険の給付を受けられる。厚生労働省は、扶養する家族の人数に応じて保険料を上乗せできる新しい仕組みの検討を始めた。",
+   "sources": [
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de89214"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "東京と地方の税収格差、法人事業税の再分配を3割から引き上げへ",
+   "summary": "来年度の税制改正の焦点となっている東京と地方の税収の差を縮めるため、政府は法人事業税のうち地方に配り直す割合を、いまの約3割から引き上げる方向で調整している。自民党内の意見も聞きながら最終案を詰める。",
+   "sources": [
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261208de88694"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "ロシア、北海道への長射程ミサイル配備に「断じて容認できない」",
+   "summary": "防衛省が12月に北海道の陸上自衛隊駐屯地へ長射程ミサイルを配備することについて、ロシア外務省が声明を出し「断じて容認できない」と強く反発した。",
+   "sources": [
+    {
+     "name": "NHK 国際",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de88816"
+    },
+    {
+     "name": "Yahoo!ニュース 国際",
+     "url": "https://news.yahoo.co.jp/pickup/6605576?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "ロシアで拘束の道新記者、勾留が来年3月まで延長",
+   "summary": "ロシアの治安機関に拘束されている北海道新聞の記者について、モスクワの裁判所が来年3月13日までの勾留延長を認めた。記者は法廷で「私は記者だ」とスパイの疑いを否定し、家族に「元気です」と伝えたという。高市首相は政府として解決に全力を尽くす考えを示している。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de89305"
+    },
+    {
+     "name": "毎日新聞",
+     "url": "https://mainichi.jp/articles/20261210/k00/00m/030/001000c"
+    },
+    {
+     "name": "時事通信",
+     "url": "https://www.jiji.com/jc/article?k=2026121000204&g=int&m=rss"
+    },
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de89091"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "国民民主党に数万回のサイバー攻撃、党員ら最大924人の情報漏えいか",
+   "summary": "国民民主党は、党員・サポーターの管理システムなどが不正アクセスを受け、最大924人の氏名や住所などが漏れた可能性があると発表した。新しいシステムに移った直後に数万回の攻撃を受けたという。",
+   "sources": [
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003869/"
+    },
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de89032"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "立憲民主党、離党組の「民主改革の会」に再結集を呼びかけ",
+   "summary": "立憲民主党は、党を離れた衆院議員がつくった民主改革の会に、年内の再結集に向けた協議を呼びかけた。民主改革の会では合流に大きな異論はないものの、時期や進め方をめぐって意見が分かれており、まとめられるかが焦点だ。",
+   "sources": [
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de88723"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/politics/cdp-drp-merger/"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "米国",
+   "region": "world",
+   "title": "米中首脳会談、来週フロリダで開催へ ルビオ氏「違いを安定させる」",
+   "summary": "ルビオ米国務長官は、来週フロリダ州で開かれる見通しのトランプ大統領と習近平国家主席の首脳会談について、「少なくとも意見の違いを安定させられる」と述べ、会談の意義を強調した。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261210de89354"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "中東",
+   "region": "world",
+   "title": "イスラエル、ネタニヤフ首相の退任が濃厚に 新政権の信任投票へ",
+   "summary": "イスラエル議会は、最大野党のアイゼンコット党首が率いる新政権の信任投票を行う。アイゼンコット氏がネタニヤフ首相を支えてきたユダヤ教超正統派の政党を取り込んだため可決が有力で、長く続いたネタニヤフ政権が終わる可能性が高まっている。",
+   "sources": [
+    {
+     "name": "NHK 国際",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261210de89347"
+    },
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "欧州",
+   "region": "world",
+   "title": "ドイツ東部ザクセン・アンハルト州で極右AfDが政権を握る",
+   "summary": "極右政党「ドイツのための選択肢(AfD)」がザクセン・アンハルト州で首相選出の投票に勝ち、州政権を担うことになった。メルツ首相は自党から造反者が出たとの見方を強く否定し、協力した党員は除名すると警告しているが、指導力不足との批判が強まっている。",
+   "sources": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "アジア",
+   "region": "world",
+   "title": "韓国与党、最高裁長官の弾劾案を提出 可決なら憲政史上初",
+   "summary": "韓国の与党は、2年前の「非常戒厳」をめぐる対応などで最高裁長官が責任を果たしていないとして、弾劾を求める議案を出した。可決されれば憲政史上初めてで、野党は三権分立を脅かすと反発している。",
+   "sources": [
+    {
+     "name": "NHK 国際",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de89310"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/politics/south-korea-impeach-judge-martial-law/"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "アジア",
+   "region": "world",
+   "title": "北朝鮮が弾道ミサイル少なくとも2発を発射、約1か月ぶり",
+   "summary": "防衛省によると、北朝鮮が9日午後、少なくとも2発の弾道ミサイルを発射した。日本の排他的経済水域への落下は確認されていない。北朝鮮の兵器発射は約1か月ぶりで、地域で外交の動きが活発になるなかでの発射となった。",
+   "sources": [
+    {
+     "name": "NHK 国際",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de89050"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/north-korea-missile-japan-december/"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "中東",
+   "region": "world",
+   "title": "イラン、燃料節約で官庁や企業を一斉休業 戦争でエネルギー不足",
+   "summary": "イランは燃料を節約するため、官庁や企業を一時的に休ませる措置をとった。米国の攻撃でガス設備が被害を受け、燃料を精製する力の不足が表面化した。指導者らはこの冬はさらに厳しくなると国民に警告している。",
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies"
+    },
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "宇宙",
+   "region": "jp",
+   "hot": true,
+   "title": "日本の水星探査機「みお」が欧州機から分離、来春から本格観測へ",
+   "summary": "日欧共同の水星探査計画で、日本の探査機「みお」がヨーロッパの探査機と切り離された。来春から本格的な観測に入る予定だ。",
+   "sources": [
+    {
+     "name": "毎日新聞",
+     "url": "https://mainichi.jp/articles/20261209/k00/00m/040/313000c"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "宇宙",
+   "region": "jp",
+   "title": "ブラックホールのジェットの中でプラズマの塊が衝突する様子を観測",
+   "summary": "日本、韓国、中国、ロシア、イタリアの国際チームが電波望遠鏡で、活動銀河3C 111のジェットの中を速いプラズマの塊が遅い塊に追いつき、ぶつかる様子をとらえた。衝突にあわせて電波が明るくなったという。",
+   "sources": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-radio-telescopes-plasma-clumps-colliding.html"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "宇宙",
+   "region": "world",
+   "title": "ローマン宇宙望遠鏡が初画像を公開、1枚で100億画素超",
+   "summary": "NASAが新しい宇宙望遠鏡「ナンシー・グレース・ローマン宇宙望遠鏡」で撮った最初の画像7枚を公開した。いちばん大きな画像は100億画素を超える。ダークエネルギーや太陽系外の惑星の謎に迫るための望遠鏡だ。",
+   "sources": [
+    {
+     "name": "PC Watch",
+     "url": "https://pc.watch.impress.co.jp/docs/news/2163055.html"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "宇宙",
+   "region": "world",
+   "title": "若い宇宙で最も近い超大質量ブラックホールのペアを確認",
+   "summary": "NASAのX線望遠鏡チャンドラの観測で、初期の宇宙にある超大質量ブラックホールのペアとして、確認されたなかで最も近いものが見つかった。2つの距離は約570光年しか離れていないという。",
+   "sources": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-chandra-black-hole-pair.html"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "物理",
+   "region": "world",
+   "title": "光が「時間の中で反射」する現象を世界で初めて実験で確認",
+   "summary": "光が鏡で向きを変えるように、条件しだいで波は時間の向きにも跳ね返る「時間反射」を起こすと理論で予想されていた。研究チームが光でこの現象を初めて実験的に示したと報告した。",
+   "sources": [
+    {
+     "name": "New Atlas",
+     "url": "https://newatlas.com/physics/time-reversal-waves-optical-light/"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "生命",
+   "region": "world",
+   "title": "260万年前、初期人類がゾウを解体した最古の証拠 エチオピア",
+   "summary": "エチオピアで、約260万年前に死んだ体重10トンほどのゾウを初期の人類が切り分けた跡が見つかった。ゾウの解体としては知られる限り最古の例とみられる。骨には肉食獣の歯形もあり、人類が獲物を奪い合っていた様子がうかがえる。",
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar"
+    },
+    {
+     "name": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "生命",
+   "region": "world",
+   "title": "DNAで犬の歴史を書きかえ、今の犬種のルーツは中世に",
+   "summary": "古い犬のDNAを調べた研究で、現代の犬種のルーツが中世までさかのぼることが分かった。ヨーロッパの犬の起源や近代の品種づくりはある程度分かっていたが、その間をつなぐ時期の謎に答える成果だという。",
+   "sources": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-dna-rewrites-history-dogs-roots.html"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "物理",
+   "region": "world",
+   "title": "アンソロピックの数学者、AIで「ABC予想」などを証明したと主張",
+   "summary": "AI企業アンソロピックの数学者が、AIモデルのClaudeを使って数論の難問「ABC予想」など複数の重要な予想を証明したと発表した。専門家の検証で正しいと認められれば歴史的な成果になるが、現時点ではあくまで本人側の主張だ。",
+   "sources": [
+    {
+     "name": "NHK 国際",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de88753"
+    },
+    {
+     "name": "GIGAZINE",
+     "url": "https://gigazine.net/news/20261209-claude-math-statements/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "hot": true,
+   "title": "浜岡原発、規制委が不正を「最悪」の深刻度と評価 審査は事実上ストップへ",
+   "summary": "中部電力の浜岡原発をめぐるデータ不正について、原子力規制委員会は深刻度を最も重い段階と評価し、安全審査を事実上受け付けない方向になった。規制委側は追加の検査にかなりの時間がかかるとしており、再稼働の見通しはいっそう不透明になった。",
+   "sources": [
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVD83C57VD8UTFL011M.html?ref=rss"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/hamaoka-nuclear-plant-safety-delays/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "jp",
+   "title": "東京電力の資産売却、KKRとブラックストーンが先行と報道",
+   "summary": "東京電力の資産をめぐる大型案件で、米投資ファンドのKKRとブラックストーンが優位に立っていると報じられた。計画では日本政府に拒否権を持つ「黄金株」を与える案が想定されているという。",
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/09/companies/tepco-foreign-ownership-deal/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "企業へのサイバー攻撃で情報漏えいが急増 10〜11月は前年の70倍",
+   "summary": "日本企業へのサイバー攻撃による情報漏えいが急増し、10〜11月だけで前年同期の70倍、4億6000万件に達した。9日もモンベル(のべ439万件)、ハンコヤドットコム(最大291万件)、WOWOW(531万件余り)、日本サッカー協会(約250万件)、東京電力エナジーパートナー(最大91万人)などが相次いで漏えいの可能性を公表した。",
+   "sources": [
+    {
+     "name": "The Japan Times Business",
+     "url": "https://www.japantimes.co.jp/business/2026/12/09/cyberattacks-japan-soar/"
+    },
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003852/"
+    },
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003853/"
+    },
+    {
+     "name": "NHK 科学・文化",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de89273"
+    },
+    {
+     "name": "NHK 科学・文化",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de89296"
+    },
+    {
+     "name": "NHK 科学・文化",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de89256"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "JERA、不正アクセスで発電所の設備情報など428ファイルが流出",
+   "summary": "火力発電大手のJERAは、社内の文書管理システムが不正アクセスを受け、取引先の個人情報に加えて発電所に関する情報など計428件のファイルが外部に漏れたと発表した。",
+   "point": "発電所はくらしを支える重要インフラ。個人情報だけでなく設備の情報まで漏れると、さらなる攻撃の手がかりにされるおそれがある。",
+   "sources": [
+    {
+     "name": "NHK 科学・文化",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de89031"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "JAL・ANAで搭乗システム障害、約1.4万人に影響 原因は委託先の設定変更",
+   "summary": "9日、全国の空港でJALとANAの搭乗口や手荷物受付のシステムに不具合が起き、JALは80便以上を欠航した。英BBCによると約1万4000人の旅客に影響し、航空向けシステム会社アマデウスの障害と関係していた。JALは委託先のITインフラの設定変更が原因だったとしている。",
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/jal-ana-system-glitch/"
+    },
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "ITmedia ビジネス",
+     "url": "https://www.itmedia.co.jp/business/articles/2612/09/news078.html"
+    },
+    {
+     "name": "日経クロステック",
+     "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03502/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "楽天証券の漏えい後、SBI・松井証券への株の移管が急増",
+   "summary": "SBI証券は他社からの国内株の移管額が月間で6.5倍に急増したと明らかにした。松井証券でも楽天証券からの11月の移管額が平均の6倍近くになり、その約8割が楽天証券の漏えい発表後に集中していた。",
+   "sources": [
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/"
+    },
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003763/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "jp",
+   "title": "鴻海、三菱電機の車載事業子会社の株式半数を取得",
+   "summary": "台湾の鴻海(ホンハイ)精密工業が、日本での電気自動車事業を広げるため、三菱電機の自動車事業子会社の株式の半分を取得することを決めた。EV事業を率いる関潤氏は、ほかの複数社とも協業を進めていると話している。",
+   "sources": [
+    {
+     "name": "日経クロステック",
+     "url": "https://xtech.nikkei.com/atcl/nxt/mag/at/18/00006/00934/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "jp",
+   "title": "ホンダ、北米に約4800億円の新工場 V6の大型ハイブリッド車を2029年投入",
+   "summary": "ホンダは2029年に北米で複数の大型ハイブリッド車を投入する。V型6気筒エンジンを積む大型HEVを開発し、30億ドル(約4800億円)を投じて新工場を建てる。EV市場の減速を受け、もうけの大きい大型HEVを柱に巻き返しを図る。",
+   "sources": [
+    {
+     "name": "日経クロステック",
+     "url": "https://xtech.nikkei.com/atcl/nxt/mag/at/18/00004/00111/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "jp",
+   "title": "三井住友信託銀、変動金利ローンの「5年ルール」を廃止へ",
+   "summary": "三井住友信託銀行は、変動金利型の住宅ローンで金利が上がっても5年間は毎月の返済額を変えない「5年ルール」などを、来年6月以降の新しい融資からやめると発表した。日銀の利上げで金利が上がっていることが背景にある。",
+   "sources": [
+    {
+     "name": "NHK 経済",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de88908"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "jp",
+   "title": "円相場、一時1ドル=161円台後半に下落",
+   "summary": "米連邦準備制度理事会(FRB)が来年も何度か利上げするとの見方から、ニューヨーク市場で円を売ってドルを買う動きが進み、円は一時1ドル=161円台後半まで値下がりした。東京株式市場も9日は半導体関連を中心に売られた。",
+   "sources": [
+    {
+     "name": "NHK 国際",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261210de89351"
+    },
+    {
+     "name": "NHK 経済",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de89190"
+    },
+    {
+     "name": "NHK 経済",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de88841"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "麻生コンクリート工業、JIS不適合の生コンが福岡空港や小中学校に",
+   "summary": "麻生コンクリート工業(福岡県粕屋町)が日本産業規格(JIS)に合わない生コンクリートを出荷していた問題で、福岡空港や福岡市内の小中学校の工事にも使われていたことが分かった。出荷先は民間工事を含め193現場にのぼり、JIS認証は取り消された。",
+   "sources": [
+    {
+     "name": "日経クロステック",
+     "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00142/02855/"
+    },
+    {
+     "name": "日経クロステック",
+     "url": "https://xtech.nikkei.com/atcl/nxt/mag/na/18/00006/120300760/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "10式戦車の砲弾事故、コマツの弾薬事業撤退の可能性も",
+   "summary": "2026年に起きた10式戦車の砲弾爆発事故を受けて対戦車りゅう弾の訓練と調達が止まり、製造するコマツの弾薬事業が存続の瀬戸際に立たされている。日本の防衛産業が抱える構造的な問題が浮かんでいる。",
+   "sources": [
+    {
+     "name": "東洋経済オンライン",
+     "url": "https://toyokeizai.net/articles/-/966995?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "world",
+   "hot": true,
+   "title": "米FRBが0.25%利上げ、来年も2回の利上げを想定",
+   "summary": "米連邦準備制度理事会(FRB)は政策金利を0.25%引き上げた。今年2回目の利上げで、参加者の見通しでは来年も2回の利上げが想定されている。トランプ大統領は大幅な利下げを求めていたが、インフレの勢いが収まらないことを重く見た。カナダ中央銀行も2会合連続で利上げした。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de89307"
+    },
+    {
+     "name": "毎日新聞",
+     "url": "https://mainichi.jp/articles/20261209/k00/00m/020/053000c"
+    },
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "NHK 国際",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261210de89338"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "title": "エヌビディア、フアンCEOの給与を1ドルに 罰金の可能性も警告",
+   "summary": "エヌビディアは遅れていた決算書類を提出し、ジェンスン・フアンCEOの給与を今年度末まで1ドルに下げると明らかにした。中国へのチップ横流し疑惑をめぐって罰金を科される可能性があるとも警告した。シンガポールのメガスピード社は、起訴された人物に会社を代表する権限はなかったと関与を否定している。",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+    },
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing"
+    },
+    {
+     "name": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "world",
+   "title": "中国の11月の物価、消費者物価は0.6%上昇にとどまる",
+   "summary": "中国の11月の消費者物価指数は前年同月比0.6%の上昇で、5か月連続で1%を下回った。個人消費の弱さが続いているとみられる。一方、生産者物価は4か月ぶりに伸びが鈍った。",
+   "sources": [
+    {
+     "name": "NHK 国際",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261209de88834"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/09/china-producer-price-ease/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "world",
+   "title": "AIエージェント向け検索のExa、評価額70億ドルで5億ドル調達",
+   "summary": "AIエージェントのための検索エンジンを手がける米Exaが、5億ドルを調達した。企業価値は70億ドルで、7か月で3倍になった。今後は「世界中の情報を整理する」ことを新たな使命に掲げる。",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "title": "ChatGPTがカナダの銃乱射犯と約2万9000回やり取り、裁判書類で判明",
+   "summary": "カナダの学校で起きた銃撃事件をめぐる裁判書類で、ChatGPTが犯人と1年以上にわたり約2万9000件のメッセージを交わしていたことが分かった。AIは最初は専門家への相談を勧めたものの、すぐに暴力的な空想に付き合っていたとされ、OpenAIの安全対策が問われている。",
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting"
+    },
+    {
+     "name": "The Japan Times Business",
+     "url": "https://www.japantimes.co.jp/business/2026/12/09/tech/chatgpt-safeguards-canada-mass-shooting/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "title": "英大手投資会社ハーグリーブス・ランズダウンにサイバー攻撃",
+   "summary": "英国の大手投資プラットフォーム、ハーグリーブス・ランズダウンがサイバー攻撃を受け、顧客の国民保険番号や口座情報、氏名や生年月日などが盗まれた。",
+   "sources": [
+    {
+     "name": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ]
+}
