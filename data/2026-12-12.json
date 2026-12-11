@@ -1,0 +1,756 @@
+{
+ "date": "2026-12-12",
+ "updated": "2026-12-12 08:40",
+ "digest": [
+  "工学：レベル4の自動運転車「Tensor Robocar」が量産入り。中国では電気自動車が12か月通算でエンジン車を初めて上回った",
+  "政治：防衛費は5年で66.3兆円に決着、財源に法人税も検討。消費税減税法案は参院委で否決され、14日の本会議で「逆転可決」を狙う",
+  "企業：楽天証券が初会見、271万件に2000円相当を支払うと発表も集団訴訟へ。円は161円台後半まで下がり、日銀は17日から利上げを議論"
+ ],
+ "items": [
+  {
+   "cat": "tech",
+   "tag": "モビリティ",
+   "region": "world",
+   "hot": true,
+   "title": "ハンドルが格納される自動運転車「Tensor Robocar」が量産開始",
+   "summary": "米Tensorのレベル4自動運転車「Robocar」が量産に入った。生産はベトナムのVinFastが運営する工場で、100個を超えるセンサーを積む5人乗り。最初の車は2027年初めにアラブ首長国連邦(UAE)の顧客に届ける予定で、価格は15万〜20万ドル程度になる見通しだ。",
+   "point": "ロボタクシー会社ではなく「個人が所有する」レベル4車という点が新しい。決められた条件の中では人が運転に関わらなくてよい段階で、使わないときはハンドルをしまえる設計になっている。",
+   "sources": [
+    {"name": "New Atlas", "url": "https://newatlas.com/automotive/tensor-robocar-series-production-vinfast/"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "モビリティ",
+   "region": "world",
+   "hot": true,
+   "title": "中国で電気自動車がエンジン車を12か月通算で初めて上回る　EUでも同じ逆転",
+   "summary": "英シンクタンクEmberの集計では、2026年11月までの12か月で中国の新車登録に占める電気自動車(BEV)は41%となり、ガソリン・ディーゼル・従来型ハイブリッドの合計40%を初めて上回った。11月だけでBEVは過去最高の89.9万台。EUでも同じ期間の比較で、BEV(23%)がガソリン車(22%)を初めて抜いた。",
+   "point": "中国は市場全体が縮む中でもBEVはほぼ横ばいで、比率が押し上げられた。欧州ではイラン情勢によるガソリン高が追い風になったとみられている。",
+   "sources": [
+    {"name": "Electrek", "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/"},
+    {"name": "Canary Media", "url": "https://www.canarymedia.com/articles/electric-vehicles/evs-winning-europe-gas-prices-rise"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "world",
+   "title": "倉庫ロボのHai Robotics、契約台数が3か月で倍の2万台超に",
+   "summary": "中国のHai Roboticsは、高さ12mの棚まで登って箱を取り出す倉庫ロボット「HaiClimber」の契約台数が11月末で2万台を超えたと明らかにした。8月に1万台を発表してから3か月で倍増した。1000台以上を使う大型案件も6件ある。",
+   "point": "背の高い移動ロボが細い通路を走り回る方式なので、大がかりな自動倉庫を建てなくても既存の倉庫を高密度に使える。導入のハードルが低いことが台数の急増につながっている。",
+   "sources": [
+    {"name": "The Robot Report", "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "world",
+   "title": "運転席のない鉱山用ドリル　サンドビックが自律型の電動掘削機を公開",
+   "summary": "スウェーデンのサンドビックは、フィンランドで開いた催しで自律型の電動掘削リグのコンセプト機「Sami」を披露した。運転席をなくし、ドリルの刃の交換もロボットアームが行う。詳しい仕様は明かしていない。",
+   "point": "地下鉱山は粉じんや落盤の危険があり、人を坑内に入れずに済むこと自体が安全対策になる。電動化と自動化をセットにして鉱山全体を一つのシステムとして動かす狙い。",
+   "sources": [
+    {"name": "Electrek", "url": "https://electrek.co/2026/12/11/where-no-man-has-gone-before-sandvik-underground-drill-has-a-robot-captain/"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "world",
+   "title": "ロボット掃除機のMatic、腕のある家事ロボットを予告",
+   "summary": "ロボット掃除機を手がける米Maticが、2本の腕を持つ小型の家事ロボットを予告する動画を公開した。平らな頭にカメラと大きな2つの目があり、「手を貸す」ことをうたっている。詳細はまだ明らかにされていない。",
+   "sources": [
+    {"name": "The Verge", "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "製造",
+   "region": "jp",
+   "title": "3Dプリンターで駅のホームを造る　セレンディクスとJR西日本グループが検討開始",
+   "summary": "セレンディクスは、建設用3Dプリンターで駅のプラットホームを造る検討を始めた。形を自由に作れる強みを生かし、線路に落ちた人が逃げ込めるすき間をホームの下に確保する構造を開発する。JR西日本グループと実用化をめざす。",
+   "point": "型枠を組まずに曲面や空洞を一体で造れるのが3Dプリンター建設の利点。夜間の短い時間で工事を進めなければならない駅では、工場で造って運ぶ方式とも相性がよい。",
+   "sources": [
+    {"name": "MONOist", "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news085.html"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "製造",
+   "region": "jp",
+   "title": "日本製鉄、金属を腐らせる微生物を突き止める診断サービスを開始",
+   "summary": "日本製鉄は、金属の腐食にかかわる微生物を特定する「微生物腐食(MIC)診断技術」を開発し、グループの日鉄テクノロジーを通じてサービスとして提供を始めた。",
+   "point": "配管やタンクのさびには、水や酸素だけでなく微生物が原因のものがある。原因の微生物が分かれば、材料の選び方や薬剤による対策を的確に選べ、設備の寿命を延ばせる。",
+   "sources": [
+    {"name": "MONOist", "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news049.html"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "jp",
+   "title": "富士通、AIの「記憶」をGPUの外に逃がす技術「ARC」を無償公開",
+   "summary": "富士通は、AIエージェントを長く動かすと膨らみ続ける会話の記録(コンテキスト)を管理する手法「ARC」の実装を、GitHubでMITライセンスで公開した。同社のLLM圧縮ツールの新版に同梱するが、単体でも使える。",
+   "point": "長時間の作業ではコンテキストがGPUメモリ(VRAM)を圧迫し、処理が遅くなったり止まったりする。必要な記憶だけを呼び出せる形で外に置ければ、限られたGPUでも長い仕事を続けられる。",
+   "sources": [
+    {"name": "PC Watch", "url": "https://pc.watch.impress.co.jp/docs/news/2163913.html"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "jp",
+   "title": "NEC、研究開発の5つの重点分野を初公開　AIのコストを3分の1にする仕組みも",
+   "summary": "NECは技術戦略の説明会「NEC Innovation Day 2026」で、2030年に向けて力を入れる5つの技術領域を初めて示した。AIの利用コスト(トークン)を3分の1に抑える「cotomi Gateway」、仮想パッチで攻撃を防ぐセキュリティ技術、屋外で実証した量子暗号通信などを披露した。",
+   "sources": [
+    {"name": "MONOist", "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news042.html"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "jp",
+   "title": "日立とSakana AIが提携　ロボットを動かす「フィジカルAI」の安全対策を強化",
+   "summary": "日立製作所は日本発のAIスタートアップ、Sakana AIとサイバーセキュリティーとソブリンAI(国内で管理できるAI)の分野で戦略提携した。AIが自分で判断してロボットなどを動かすフィジカルAIを、サイバー攻撃から守る技術の開発などに取り組む。",
+   "point": "AIが機械を直接動かすようになると、乗っ取られたときの被害は情報漏えいにとどまらず、現場の事故につながりうる。社会インフラに強い日立と、AI研究のSakanaが組む意味はそこにある。",
+   "sources": [
+    {"name": "日経クロステック", "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03505/"},
+    {"name": "NHK 経済", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90275"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "半導体",
+   "region": "jp",
+   "title": "東洋紡エムシー、深紫外線を通すPLAフィルムなど半導体向け新素材を披露",
+   "summary": "東洋紡エムシーは半導体の展示会「SEMICON Japan 2026」で、波長248nmの深紫外線を通し屈折率の低いポリ乳酸(PLA)フィルムと、有機溶剤に溶かして使える割れにくいPPE樹脂のワニスを展示した。",
+   "point": "248nmは半導体の露光などで使われる光の波長。こうした光を通す樹脂フィルムは、製造工程での保護や検査の用途が見込まれる。",
+   "sources": [
+    {"name": "MONOist", "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news024.html"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "製造",
+   "region": "jp",
+   "title": "受注最高の工作機械、再編はどうなる　DMG森精機・牧野・ニデック系のトップに聞く",
+   "summary": "日本の工作機械は受注額が過去最高を記録し、7割強が海外からの注文だ。ニデックが牧野フライス製作所にTOBを仕掛けて失敗した一件もあり、業界再編の行方が注目される。日経クロステックが主要3社のトップに好況の持続性と再編の見通しを聞いた。",
+   "sources": [
+    {"name": "日経クロステック", "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03829/112000005/"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ガジェット",
+   "region": "jp",
+   "title": "JAL、機内に持ち込めるモバイルバッテリーを1月から100Wh以下に",
+   "summary": "日本航空は、機内に持ち込めるモバイルバッテリーの容量の上限を、2027年1月1日の搭乗分から100Wh以下に引き下げると発表した。年をまたぐ旅行では行きと帰りで上限が変わるので注意が必要だ。",
+   "point": "リチウムイオン電池は傷んだり過熱したりすると発火することがあり、機内での発煙事故が相次いでいる。容量の大きい製品を持ち歩く人は、本体のWh表示を確かめておきたい。",
+   "sources": [
+    {"name": "ITmedia NEWS", "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003968/"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "jp",
+   "title": "国の支援で育ったAI企業が海外に買収されたら？　NEDOに聞いた",
+   "summary": "米ElevenLabsが日本のKotoba Technologiesを買収したことを受け、国の生成AI開発支援事業「GENIAC」に採択された企業が海外に買われた場合、研究成果がどう扱われるのかを支援元のNEDOに聞いた記事。",
+   "sources": [
+    {"name": "ITmedia NEWS", "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003970/"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "jp",
+   "title": "国産でも最先端AIに追い付ける？　必要な計算量は想定より少なく",
+   "summary": "最先端(フロンティア)のAIモデルを作るのに必要な計算量が、これまで考えられていたより少ないことが分かってきた。国産フロンティアモデルをめざす日本には朗報だが、本気で開発するなら海外並みの開発規制も整える必要があると論じている。",
+   "sources": [
+    {"name": "日経クロステック", "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03079/121000049/"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "world",
+   "title": "霜取り不要、マイナス35℃でも暖房できるヒートポンプが量産へ",
+   "summary": "米Worksportは、霜取り運転で止まらずに家を暖め続ける寒冷地用ヒートポンプ「AetherLux ZeroFrost 36K」の生産を始める。外気温マイナス35℃でも暖房でき、マイナス31℃でも定格の約65%の能力を出すという。価格や一般発売日はまだ発表していない。",
+   "point": "ふつうのヒートポンプは寒いと屋外機に霜がつき、それを溶かす間は暖房が止まる。寒冷地で灯油やガスから電気に切り替えるには、この弱点の克服が鍵になる。",
+   "sources": [
+    {"name": "Electrek", "url": "https://electrek.co/2026/12/10/this-new-no-defrost-heat-pump-can-heat-down-to-%e2%88%9231f-%e2%88%9235c/"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "world",
+   "title": "SpaceX流のヒートポンプでデータセンターを冷やす新興Karmanが3.2億ドル調達",
+   "summary": "米Karmanは企業価値16億ドルで3億2000万ドルを調達した。GoogleやMicrosoftも出資している。同社の装置は1台で10MWの熱を運べ、従来の冷凍機5台分を10%少ない電力で置き換えられると主張する。最初の商用機は2027年夏の予定。",
+   "point": "AIデータセンターは電力の多くを冷却に使う。冷やす効率が上がれば、同じ電力でより多くの計算ができる。",
+   "sources": [
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "world",
+   "title": "電池2.7MWhで動く電気機関車、カナダ国鉄が初導入",
+   "summary": "カナダ国鉄(CN)は、米Wabtec製のバッテリー式入換機関車「FLXdrive」を初めて受け取った。1万4100個を超える電池セルで2.7MWhの容量を持ち、構成によっては4400馬力以上を出せる。米ペンシルベニア州などで使う。",
+   "point": "貨物駅で車両を組み替える入換機関車は、短い距離を行き来して止まる時間も長いので、電池で動かすのに向いている。ディーゼルの排気と騒音を減らせる。",
+   "sources": [
+    {"name": "Electrek", "url": "https://electrek.co/2026/12/11/cn-takes-delivery-of-its-first-ever-2-7-mwh-wabtec-electric-switcher-locomotive/"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "半導体",
+   "region": "world",
+   "title": "インフィニオン、次世代パワー半導体GaNを車載充電器から攻める",
+   "summary": "独インフィニオンは、窒化ガリウム(GaN)のパワー半導体を使った車載充電器を試作した。電気自動車でのGaN採用を、まず充電器から広げる考えだ。",
+   "point": "GaNはシリコンより高い周波数で効率よく電気を切り替えられるため、充電器を小さく軽くできる。スマホ用の急速充電器ではすでに広く使われている。",
+   "sources": [
+    {"name": "日経クロステック", "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03259/120900055/"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "半導体",
+   "region": "world",
+   "title": "NANDメモリのスポット価格が1週間で20%以上急落　SSD値下がりの兆し",
+   "summary": "調査会社の分析で、NAND型フラッシュメモリのスポット価格が1週間で20%以上下がったことが分かった。資金繰りに困った売り手が在庫を手放しているとみられ、2027年にはSSDが安くなる可能性がある。",
+   "sources": [
+    {"name": "GIGAZINE", "url": "https://gigazine.net/news/20261211-nand-flash-memory-spot-price-down/"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ガジェット",
+   "region": "world",
+   "title": "Googleのスマートグラス「Intelligent Eyewear」が発売",
+   "summary": "GoogleがSamsungやメガネブランドのGentle Monster、Warby Parkerと開発したスマートグラスが12月10日に発売された。AIアシスタントのGeminiを搭載し、スマホを取り出さずにさまざまな操作ができる。海外メディアの実機レビューが相次いでいる。",
+   "sources": [
+    {"name": "GIGAZINE", "url": "https://gigazine.net/news/20261211-google-intelligent-eyewear-reviews/"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "world",
+   "title": "OpenAIの新モデル「GPT-6.3 Astra」、動画と音声をそのまま理解",
+   "summary": "OpenAIは、より効率のよい新しい主力モデル「GPT-6.3 Astra」の提供を始めた。動画や音声を静止画や文字に変換せず、そのまま認識できるのは初めてだとしている。",
+   "sources": [
+    {"name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "world",
+   "title": "自分から動くAIエージェント「Claude Duet」が正式版に　日本でも利用可能",
+   "summary": "Anthropicは常時動き続けるAIエージェント「Claude Duet」の研究プレビューを終え、待機リストをなくした。日本を含む150以上の国と地域で有料プラン向けに提供し、Teamプランでも12月17日に使えるようになる。利用者に確認を求める回数を約3分の1減らした。",
+   "sources": [
+    {"name": "ITmedia NEWS", "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/"},
+    {"name": "GIGAZINE", "url": "https://gigazine.net/news/20261211-claude-duet/"}
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "hot": true,
+   "title": "防衛費は5年で66.3兆円に決着　財源は法人税も含めて検討",
+   "summary": "高市首相は安保関連3文書の改定で、来年度からの5年間の防衛費を66兆3000億円程度とし、安全保障関連の経費を合わせた総額を2031年度にGDPのおよそ3%とする方針を表明した。首相は装備品ごとに積み上げた結果だと説明し、財源は法人税を含めて検討する。",
+   "point": "前日まで「60兆円台後半」で調整されていた額が具体的に固まった。今後は増税の範囲と時期が焦点になる。",
+   "sources": [
+    {"name": "NHK", "url": "https://news.web.nhk/newsweb/na/nd-20261212de90493"},
+    {"name": "時事通信", "url": "https://www.jiji.com/jc/article?k=2026121101145&g=pol&m=rss"},
+    {"name": "朝日新聞", "url": "http://www.asahi.com/articles/ASVDC4CR9VDCUQIP01RM.html?ref=rss"}
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "hot": true,
+   "title": "食料品の消費税減税法案、参院委で否決　与党は14日の本会議で「逆転可決」狙う",
+   "summary": "今国会最大の焦点である食料品の消費税減税関連法案は、参議院の特別委員会で野党の反対多数により否決された。与党は14日の参院本会議で採決し、野党や無所属議員の賛成を得て成立させたい考え。衆院は会期を23日まで11日間延長することを議決した。",
+   "point": "委員会で否決されても、本会議で可決されれば法案は成立する。野党や無所属の議員をどれだけ取り込めるかが勝負になる。",
+   "sources": [
+    {"name": "NHK 政治", "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911"},
+    {"name": "NHK 政治", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90477"},
+    {"name": "毎日新聞", "url": "https://mainichi.jp/articles/20261211/k00/00m/010/389000c"}
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "安保有識者会議が報告書　足りない財源は「国民全体で負担」",
+   "summary": "安保関連3文書の改定に向けた政府の有識者会議が報告書をまとめ、高市首相に提出した。防衛費については、歳出の効率化を最大限進めたうえで、なお足りない部分は国民全体で負担すべきだとした。",
+   "sources": [
+    {"name": "NHK 政治", "url": "https://news.web.nhk/newsweb/na/nd-20261212de90491"}
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "非核三原則の扱いに慎重論　被爆者「2.5原則になる」と訴え",
+   "summary": "3文書改定で焦点の非核三原則について、被爆者らが緊急会見を開き、見直しに反対した。自民党の安全保障調査会でも、「持ち込ませず」をめぐる政府の考え方を文書に書き込むことに否定的な意見が出た。",
+   "sources": [
+    {"name": "NHK 政治", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90019"},
+    {"name": "NHK 政治", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90006"}
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "「フュージョンエネルギー推進法」が成立",
+   "summary": "核融合(フュージョン)エネルギーの研究開発と早期の実用化を国として後押しする法律が、11日の参議院本会議で可決・成立した。",
+   "point": "核融合は太陽と同じ仕組みでエネルギーを取り出す技術で、日本では新興企業も増えている。法律で国の方針がはっきりすると、民間の投資や人材確保が進みやすくなる。",
+   "sources": [
+    {"name": "NHK 政治", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90260"}
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "安全保障上重要な土地の取得規制を強める法律が成立",
+   "summary": "防衛施設の周辺など安全保障上重要な土地の取得への規制を強める法律が、参議院本会議で可決・成立した。前日に参院の委員会を通過していた。",
+   "sources": [
+    {"name": "NHK 政治", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90247"}
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "防衛増税に野党から批判　国民・玉木氏、公明代表も「不安大きい」",
+   "summary": "防衛費の財源として法人税などの増税を検討する方針について、国民民主党の玉木代表が批判した。公明党の代表も「不安が大きい」と述べた。",
+   "sources": [
+    {"name": "時事通信", "url": "https://www.jiji.com/jc/article?k=2026121200165&g=pol&m=rss"}
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "東京と地方の税収格差　自民税調会長が東京選出の萩生田氏らと協議",
+   "summary": "来年度の税制改正で焦点の、東京とそれ以外の地域の税収格差の是正をめぐり、自民党の小野寺税調会長が東京選出の萩生田幹事長代行らと会談した。法人事業税のうち地方に配り直す割合をどこまで引き上げるかなどを話し合った。",
+   "sources": [
+    {"name": "NHK 政治", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90468"}
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "陸自隊員の死亡事件、小泉防衛相が「私的訓練」の実態把握を指示",
+   "summary": "陸上自衛隊の25歳の隊員が長野県で「私的な訓練」と称する集まりに参加した後に死亡した事件を受け、小泉防衛相は、参加を断れずにいる隊員がほかにもいないか実態を調べるよう陸上幕僚長に指示した。隊員は拘束された状態で暴行を受けた可能性が報じられている。",
+   "sources": [
+    {"name": "NHK 政治", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90086"},
+    {"name": "The Japan Times", "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/gsdf-restrained/"}
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "外国人の受け入れ、知事の4割が「量的な管理が必要」",
+   "summary": "時事通信の都道府県アンケートで、外国人の受け入れについて4割の知事が数の管理が必要だと答えた。国に受け入れ環境の整備を求める声も多かった。",
+   "sources": [
+    {"name": "時事通信", "url": "https://www.jiji.com/jc/article?k=2026121200139&g=pol&m=rss"}
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "東京大学、「国際卓越研究大学」に再び認定されず",
+   "summary": "文部科学省は、国が巨額の基金で重点支援する「国際卓越研究大学」に東京大学を認定しないとする有識者会議の審査結果を公表した。継続審査になっていたが、計画の具体化が不十分と判断された。",
+   "sources": [
+    {"name": "NHK 科学・文化", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90236"},
+    {"name": "朝日新聞", "url": "http://www.asahi.com/articles/ASVDB3JD5VDBUTFL021M.html?ref=rss"}
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "ウィシュマさん死亡、名古屋地裁が国に賠償命令",
+   "summary": "5年前に名古屋の入管施設で収容中に亡くなったスリランカ人女性ウィシュマさんの遺族が国を訴えた裁判で、名古屋地裁は国の対応を違法と認め、2600万円余りの賠償を命じた。",
+   "sources": [
+    {"name": "NHK 国際", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90133"}
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "欧州",
+   "region": "world",
+   "hot": true,
+   "title": "ウクライナで年末年始に一時停戦へ　トランプ氏がプーチン・ゼレンスキー両氏と合意",
+   "summary": "トランプ大統領はプーチン大統領と電話で会談し、年末年始とロシア正教のクリスマスに合わせて一時停戦することで合意した。ゼレンスキー大統領も同意した。捕虜交換の計画も話し合われた。",
+   "sources": [
+    {"name": "NHK", "url": "https://news.web.nhk/newsweb/na/nd-20261212de90508"},
+    {"name": "時事通信", "url": "https://www.jiji.com/jc/article?k=2026121200179&g=int&m=rss"},
+    {"name": "BBC World", "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"}
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "欧州",
+   "region": "world",
+   "title": "停戦合意の直前、ウクライナで攻撃相次ぐ　バス攻撃とキーウの車爆発",
+   "summary": "ウクライナ南東部ザポリージャではロシアの攻撃で路線バスが狙われ多数が死亡し、ゼレンスキー氏は「正気でない」と非難した。首都キーウ中心部では車の爆発で軍幹部とみられる人を含む4人が死亡し、当局はロシアが関与したテロとみて捜査している。",
+   "sources": [
+    {"name": "BBC World", "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"},
+    {"name": "NHK 国際", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90454"}
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "中東",
+   "region": "world",
+   "title": "イスラエルのアイゼンコット新政権が始動　ガザ和平計画の「完全実施」を表明",
+   "summary": "アイゼンコット新首相は初の閣議を開き、ネタニヤフ前政権で遅れていたガザ和平計画を完全に実施すると強調した。トランプ大統領は祝意を伝えホワイトハウスに招いた。ただ議会で過半数を持たない船出で、就任初日にもガザで空爆による死者が出た。",
+   "sources": [
+    {"name": "NHK 国際", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90393"},
+    {"name": "BBC World", "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"},
+    {"name": "The Guardian World", "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"}
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "国際",
+   "region": "world",
+   "title": "習主席が来週のG20に出席　トランプ氏と今年4回目の首脳会談へ",
+   "summary": "中国外務省は、習近平国家主席が来週米マイアミで開かれるG20サミットに出席すると発表した。トランプ大統領との首脳会談も行う見通し。高市首相も出席し、経済成長やエネルギーでの日本の取り組みを訴える。",
+   "sources": [
+    {"name": "NHK 国際", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90395"},
+    {"name": "NHK 政治", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90100"}
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "米国",
+   "region": "world",
+   "title": "カナダが初の対外情報機関を創設へ　米国頼みから脱却",
+   "summary": "カナダのカーニー首相は、英国のMI6にあたる対外情報機関を新たに作ると明らかにした。カナダはG7で唯一、専門の対外情報機関を持っていなかった。情報を米国などに頼ってきた方針を改め、自前の判断材料を持つ狙い。",
+   "sources": [
+    {"name": "NHK 国際", "url": "https://news.web.nhk/newsweb/na/nd-20261211de89963"},
+    {"name": "BBC World", "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"}
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "アジア",
+   "region": "world",
+   "title": "北朝鮮の金与正氏「核保有の意志は変わらない」　米韓に反発",
+   "summary": "米国と韓国が今週の会合で北朝鮮の非核化を共通の目標と確認したことに対し、金正恩総書記の妹の金与正氏が「一方的で非現実的だ」とする談話を出して反発した。",
+   "sources": [
+    {"name": "NHK 国際", "url": "https://news.web.nhk/newsweb/na/nd-20261211de89964"}
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "宇宙",
+   "region": "jp",
+   "hot": true,
+   "title": "水星探査ベピコロンボ、日本の「みお」と欧州の探査機が分離　2機が別々に水星を回る",
+   "summary": "日欧の水星探査計画ベピコロンボで、欧州のMPOとJAXAの「みお」が12月9日夜、水星の上空約8850kmで切り離された。2機の探査機が独立して水星を回るのは初めて。8年の長旅の末で、2027年4月から両機で科学観測を始める。",
+   "point": "水星は太陽に近く、重力に引かれて速度が上がりすぎるため、周回軌道に入るのが難しい星。何度も惑星のそばを通って減速する飛び方で、ようやくたどり着いた。",
+   "sources": [
+    {"name": "ScienceDaily", "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm"}
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "物理",
+   "region": "world",
+   "title": "ニッケル酸化物の超伝導、圧力で液体窒素温度の近くまで",
+   "summary": "米スタンフォード大学とSLACの研究チームは、ニッケル酸化物(ニッケレート)の極薄膜にダイヤモンドで90ギガパスカルの圧力をかけ、超伝導になる温度を液体窒素の沸点(77K=マイナス196℃)の近くまで高めた。成果はNatureに掲載された。研究者は実用化はまだかなり先だとしている。",
+   "point": "液体窒素で冷やせる温度で超伝導になれば、高価な液体ヘリウムが要らなくなる。銅酸化物以外にも高温超伝導の候補が見つかれば、仕組みの解明が進む。",
+   "sources": [
+    {"name": "Phys.org", "url": "https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html"}
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "生命",
+   "region": "world",
+   "title": "Google DeepMind、細胞の「スイッチ役」の働きを予測するAI「AlphaFold Kinome」",
+   "summary": "Google DeepMindは、キナーゼという酵素がたんぱく質のオン・オフを切り替えて細胞の判断を調整する仕組みを予測するAI「AlphaFold Kinome」を発表した。病気の理解を深めるのに役立つとしている。",
+   "point": "キナーゼはがん治療薬の主要な標的の一つ。どのキナーゼがどのたんぱく質に働くかを予測できれば、薬の候補探しが速くなる。",
+   "sources": [
+    {"name": "GIGAZINE", "url": "https://gigazine.net/news/20261211-alphafold-kinome/"}
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "地球",
+   "region": "world",
+   "title": "南極最大の棚氷、温暖化が何度で「後戻りできない点」を超えるか初めて試算",
+   "summary": "英国南極観測局などの研究で、南極の二大棚氷の底が急激に溶け出す転換点は、ロス棚氷で約4.1℃、フィルヒナー・ロンネ棚氷で約5.5℃の温暖化と見積もられた(どちらも誤差は±1.3℃程度)。超えると、その後数百年で海面が数十cm上がりうる。温暖化を抑えれば両方とも避けられるという。",
+   "sources": [
+    {"name": "Phys.org", "url": "https://phys.org/news/2026-12-reveal-antarctica-largest-ice-shelves.html"}
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "宇宙",
+   "region": "world",
+   "title": "ルービン天文台の1か月分のデータから、小惑星などの候補6200個",
+   "summary": "天文学者たちは、ベラ・C・ルービン天文台がわずか1か月で行った数百万回の観測を自動プログラムで調べ、新しい小惑星や彗星の可能性がある天体6200個をリストに加えた。",
+   "sources": [
+    {"name": "Phys.org", "url": "https://phys.org/news/2026-12-asteroid-sleuths-prospects-rubin-observatory.html"}
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "宇宙",
+   "region": "world",
+   "title": "ふたご座流星群が13〜14日に極大　1時間に最大50個",
+   "summary": "1年で最も活発な流星群の一つ、ふたご座流星群が12月13〜14日に見ごろを迎える。条件がよければ1時間に最大50個ほど見え、今年は月明かりの影響も小さい。多くの流星群と違い、彗星ではなく小惑星がもとになっている。",
+   "sources": [
+    {"name": "ScienceDaily", "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"}
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "医療",
+   "region": "jp",
+   "title": "ALSで声を失った患者、AIで再現した自分の歌声で曲を公開",
+   "summary": "全身の筋肉がだんだん動かなくなる難病ALSで声が出なくなった患者が、自分で作詞作曲し、AIで再現した自分の歌声で歌った曲を公開した。",
+   "point": "声が出るうちに録った音声をもとに、話し声だけでなく歌声まで合成できるようになってきた。病気で失われた「自分の声」を取り戻す技術として注目される。",
+   "sources": [
+    {"name": "NHK 科学・文化", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90192"}
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "医療",
+   "region": "jp",
+   "title": "座りすぎが日本に年2825億円以上の損失　研究チームが試算",
+   "summary": "研究チームの試算で、座りすぎが日本にもたらす損失は少なくとも年2825億円にのぼることが分かった。活動的なイメージのある日本でも、長時間座る生活の負担は大きいという。",
+   "sources": [
+    {"name": "The Japan Times", "url": "https://www.japantimes.co.jp/life/2026/12/12/lifestyle/sitting-health-sedentary-lifestyle-effects-japan/"}
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "考古",
+   "region": "jp",
+   "title": "聖武天皇の「幻の都」恭仁宮跡で大型の建物跡",
+   "summary": "恭仁宮(くにきゅう)跡で大型の建物跡が見つかった。臣下が控えた「脇殿」の可能性があるという。恭仁宮は聖武天皇が短い間だけ都を置いた場所で、実態に不明な点が多い。",
+   "sources": [
+    {"name": "朝日新聞", "url": "http://www.asahi.com/articles/ASVDC2JSTVDCUCVL02LM.html?ref=rss"}
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "hot": true,
+   "title": "楽天証券が初会見、271万件に2000円相当を支払い　「低すぎる」と集団訴訟へ",
+   "summary": "不正アクセスで顧客情報が漏れた楽天証券が問題発覚後初めて会見を開き、資産情報なども漏れた約271万件を対象に1人2000円相当を支払うと発表した。テスト環境に本番の顧客データを使う際に必要な「異例申請」を2度出していなかったことも判明。見舞金は低額だとして東京地裁に集団訴訟が起こされる見通しで、松井証券への株の移管は12月に平常月の20倍に達する見込みだ。",
+   "point": "本番データをテスト環境に持ち込むと、守りの弱いテスト環境が狙われやすい。手順違反とセキュリティー設定の不備が重なった、ガバナンスの問題として問われている。",
+   "sources": [
+    {"name": "NHK", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90483"},
+    {"name": "日経クロステック", "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12225/"},
+    {"name": "時事通信", "url": "https://www.jiji.com/jc/article?k=2026121101318&g=soc&m=rss"},
+    {"name": "ITmedia NEWS", "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003971/"}
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "jp",
+   "hot": true,
+   "title": "円が161円台後半まで下落、7月以来の安さ　財務相「ちゅうちょなく措置」とけん制",
+   "summary": "米国の利上げが続くとの見方から円を売ってドルを買う動きが進み、円相場は一時1ドル=161円台後半と今年7月以来の円安になった。片山財務相は「必要があればいつでもちゅうちょなく果断な措置をとる」と述べ、為替介入も辞さない姿勢を示した。",
+   "sources": [
+    {"name": "NHK 経済", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90282"},
+    {"name": "NHK 国際", "url": "https://news.web.nhk/newsweb/na/nd-20261211de89925"}
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "jp",
+   "title": "日銀、17日から決定会合　利上げの方向で議論",
+   "summary": "日銀は17日から金融政策決定会合を開き、政策金利の引き上げを議論する。前回、物価上昇の基調が目標の2%に達したと判断していた。民間エコノミスト54人のうち1人を除く全員が、18日に0.25%の利上げを決めると予想している。",
+   "sources": [
+    {"name": "NHK 経済", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90032"},
+    {"name": "The Japan Times", "url": "https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/"}
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "情報漏えいの公表がさらに続く　ブレイブソフト198万件、JFA250万件、食べログも",
+   "summary": "不正アクセスによる情報漏えいの発表が止まらない。イベント運営サービスのブレイブソフトが約198万件、日本サッカー協会のアプリが約250万件、「食べログ」の開発環境から約8.5万件の恐れ。トライアルHD(約1万人分)、GMO系のレンタルサーバー、国税庁のサイト(約230件)でも漏えいが判明した。",
+   "point": "開発環境や外部委託先の入り口など、本体より守りの薄いところから侵入される例が目立つ。",
+   "sources": [
+    {"name": "NHK 経済", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90466"},
+    {"name": "ITmedia NEWS", "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003944/"},
+    {"name": "ITmedia NEWS", "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003942/"},
+    {"name": "NHK 経済", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90465"},
+    {"name": "NHK 経済", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90201"},
+    {"name": "NHK 経済", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90485"}
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "jp",
+   "title": "日産、米工場に14億ドル投資　電気自動車はゼロ",
+   "summary": "日産は米テネシー州とミシシッピ州の工場に計14億ドルを投じ、2030年までに約1500人の雇用を生むと発表した。対象はガソリンエンジン車やハイブリッド、V6エンジンのトラック・SUVで、電気自動車は含まれない。目玉はミシシッピで造るV6の「エクステラ」で、2029年夏に登場する。",
+   "sources": [
+    {"name": "Electrek", "url": "https://electrek.co/2026/12/11/nissan-1-4-billion-us-manufacturing-investment-no-evs/"}
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "jp",
+   "title": "SOMPOホールディングス、田尻副社長が来年4月に社長へ",
+   "summary": "損害保険大手のSOMPOホールディングスは、田尻克至副社長が来年4月に社長に昇格する人事を発表した。奥村幹夫社長は代表権のない会長になる。",
+   "sources": [
+    {"name": "NHK 経済", "url": "https://news.web.nhk/newsweb/na/nd-20261211de90429"}
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "jp",
+   "title": "武田薬品の新しいナルコレプシー薬、米国で好調な滑り出し",
+   "summary": "武田薬品のCEOは、米国で発売したナルコレプシー(日中に強い眠気が起きる病気)の新薬「Orzeyful」の売れ行きが好調だと述べた。病気の主な原因に直接働きかける新しいタイプの薬の第1号だ。",
+   "sources": [
+    {"name": "The Japan Times Business", "url": "https://www.japantimes.co.jp/business/2026/12/11/companies/takeda-ceo-narcolepsy-drug/"}
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "講談社「マガジン」などの懸賞で賞品が大量に未発送",
+   "summary": "講談社は、「マガジン」などの雑誌の懸賞で賞品の大量の未発送があったと公表した。補償額は億単位になる可能性がある。",
+   "sources": [
+    {"name": "朝日新聞", "url": "http://www.asahi.com/articles/ASVDC1R12VDCUCVL02MM.html?ref=rss"}
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "マンション地下にデータセンター、稼働後に「室温や水温が上がった」と住民",
+   "summary": "地下にデータセンターが入るマンションで、稼働後に室温や水道水の温度が上がったとして、住民が事業者に訴えている。",
+   "point": "データセンターは大量の熱を出す。都市部で建物の一部に入る例が増えると、排熱の扱いが近隣とのトラブルの種になりうる。",
+   "sources": [
+    {"name": "朝日新聞", "url": "http://www.asahi.com/articles/ASVDC3FX8VDCOXIE02XM.html?ref=rss"},
+    {"name": "Yahoo!ニュース 経済", "url": "https://news.yahoo.co.jp/pickup/6605893?source=rss"}
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "jp",
+   "title": "カインズが次世代型店舗を開業　ITで接客の手間を年8000時間削減",
+   "summary": "ホームセンターのカインズは12月11日、デジタル施策を全面的に取り入れた次世代型店舗の1号店「カインズ吉川美南店」を開いた。ITの活用で接客にかかる時間を年8000時間減らせるという。",
+   "sources": [
+    {"name": "ITmedia ビジネス", "url": "https://www.itmedia.co.jp/business/articles/2612/12/news003.html"}
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "jp",
+   "title": "東南アジアでデータセンター建設ラッシュ　NTTデータ、鹿島、富士電機も参戦",
+   "summary": "東南アジアでデータセンターへの投資が過熱し、日本企業にも商機が広がっている。一方で電力や水のインフラ不足、米国の規制などで計画倒れになるリスクも少なくないと解説している。",
+   "sources": [
+    {"name": "ITmedia ビジネス", "url": "https://www.itmedia.co.jp/business/articles/2612/11/news009.html"}
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "jp",
+   "title": "川崎重工が「サーモン養殖」に挑戦　大企業で新規事業家が育つ条件",
+   "summary": "魚の養殖という新事業に挑む川崎重工業の社員と、関西電力から出向して起業した人が対談し、大企業の社員が新しい事業を立ち上げる人材に育つには何が必要かを語った。",
+   "sources": [
+    {"name": "ITmedia ビジネス", "url": "https://www.itmedia.co.jp/business/articles/2612/11/news016.html"}
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "world",
+   "title": "原油が約4か月ぶりの安値、WTI75ドル台に　中東の緊張緩和を期待",
+   "summary": "ニューヨーク原油市場で、WTI先物価格が一時1バレル75ドル台と約4か月ぶりの水準まで下がった。イスラエルでネタニヤフ政権が退陣し、米国とイランの戦争をめぐる緊張が和らぐとの見方が広がった。",
+   "sources": [
+    {"name": "NHK 国際", "url": "https://news.web.nhk/newsweb/na/nd-20261212de90513"},
+    {"name": "BBC Business", "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"}
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "title": "NVIDIA株、フアン氏の復帰時の上昇分をすべて失う　議会証言にも批判",
+   "summary": "AI半導体の中国への密輸問題で、NVIDIAのフアンCEOが米議会で今月3度目の証言をしたが、議員からは厳しい批判が相次いだ。11月23日にCEOに復帰した際の株価上昇分は、3週間足らずでほぼ帳消しになった。同社は復帰したフアン氏の年間基本給を1ドルに下げたことも明らかにしている。",
+   "sources": [
+    {"name": "BBC World", "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"},
+    {"name": "GIGAZINE", "url": "https://gigazine.net/news/20261211-jensen-huang-pay/"}
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "world",
+   "title": "中国のAI企業DeepSeek、評価額2500億ドルでの上場を検討",
+   "summary": "中国のAI企業DeepSeekが、企業価値2500億ドルでの株式上場を検討していると関係者が明らかにした。実現すれば、数か月前の評価からほぼ3倍に跳ね上がる。",
+   "sources": [
+    {"name": "The Japan Times Business", "url": "https://www.japantimes.co.jp/business/2026/12/11/companies/deepseek-ipo-valuation/"}
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "title": "ハーレーの電動バイク子会社LiveWireが破産申請",
+   "summary": "ハーレーダビッドソンから分かれた電動バイク会社LiveWireが、米連邦破産法11条の適用を申請した。10月には事業を続けられるか「重大な疑義」があると明らかにしていた。",
+   "sources": [
+    {"name": "The Verge", "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy"}
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "title": "英国でサイバー攻撃が続発　ライアンエアー50万人分、ホームセンター大手のサイトも停止",
+   "summary": "格安航空ライアンエアーで約50万人の乗客に影響するデータ漏えいが起きた。英国ではホームセンター大手のB&Q、Wickes、Travis Perkinsのサイトも、組織的なサイバー攻撃とみられる被害で停止した。データを盗んで身代金を要求する集団の仕業の可能性がある。",
+   "sources": [
+    {"name": "BBC Business", "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"},
+    {"name": "The Guardian World", "url": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack"}
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "world",
+   "title": "Netflix、サッカーW杯の米国放映権を獲得　最大40億ドル",
+   "summary": "Netflixが男子サッカーW杯の次の2大会の米国での放映権を獲得した。米メディアによると支払額は35億〜40億ドル。2026年大会を中継したFOXは権利を失った。",
+   "point": "スポーツの大型中継がテレビ局から配信大手へ移る流れが、W杯にも及んだ。",
+   "sources": [
+    {"name": "Al Jazeera", "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss"}
+   ]
+  }
+ ]
+}
