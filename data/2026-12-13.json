@@ -1,0 +1,1009 @@
+{
+ "date": "2026-12-13",
+ "updated": "2026-12-13 13:10",
+ "digest": [
+  "工学：三菱電機のロボットがパズルキューブを0.081秒で解き世界記録を奪還。ホンダは49歳の技術者・四竈氏を次期社長に、スズキは空飛ぶクルマと自動運転シャトルで次世代交通へ",
+  "政治：国会を23日まで延長し、14日に消費税減税法案を採決。新型潜水艦に極超音速ミサイルを載せる調整が始まり、G20は14日にマイアミで開幕",
+  "企業：全日空のマイレージにサイバー攻撃、サントリーは代替システムで出荷再開。日経平均は2200円超下げ、OpenAIは11月の売上目標に届かず"
+ ],
+ "items": [
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "jp",
+   "hot": true,
+   "title": "三菱電機のロボット、パズルキューブを0.081秒で解いてギネス世界記録を奪還",
+   "summary": "三菱電機の「TOKUFASTbot Ver.2」が、パズルキューブを揃える速さで0.081秒のギネス世界記録に認定されました。2025年に米国の大学チームが出した0.103秒を抜き、記録を取り戻しました。SEMICON Japan 2026で実演も行いました。",
+   "point": "上下2台のカメラで全面の色を一瞬で読み取り、最短の手順を計算して、トルクを高めたサーボモーターで面を回す。自社のFA機器（PLCや表示器）を総動員し、1回転あたり0.004秒の短縮を積み上げた。工場の自動化技術の見本市のような機械。",
+   "sources": [
+    {
+     "name": "MONOist",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news051.html"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "モビリティ",
+   "region": "jp",
+   "title": "ホンダ次期社長に49歳の四竈真人氏　エンジンと「ソフトで動く車」の開発を率いた技術者",
+   "summary": "ホンダは、49歳の四竈真人取締役を2027年4月1日付で社長にする人事を決めました。エンジン開発の出身で、2022年からはソフトウェアで機能を更新できる車（SDV）の開発をまとめてきました。日産との協業が破談した後も、車の頭脳にあたる部品は共同開発を続けています。",
+   "point": "SDV（ソフトウェア・デファインド・ビークル）は、スマホのように後からソフトを更新して性能や機能を変えられる車。ホンダはハイブリッド車に軸足を移しており、動力の種類を選ばないソフト基盤づくりが新社長の課題になる。",
+   "sources": [
+    {
+     "name": "ITmedia ビジネス",
+     "url": "https://www.itmedia.co.jp/business/articles/2612/12/news016.html"
+    },
+    {
+     "name": "MONOist",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2612/12/news009.html"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "モビリティ",
+   "region": "jp",
+   "title": "スズキ、空飛ぶクルマと小型自動運転シャトルで「次世代公共交通」　人材も出向",
+   "summary": "スズキは、空飛ぶクルマのSkyDrive、小型の電動自動運転シャトルを開発する米Glydwaysと合同で、次世代公共交通の説明会を開きました。スズキはSkyDriveに24人、Glydwaysに15人の技術者を送り込んでいます。Glydwaysは2030年度に年2000台、SkyDriveは2030年度に100機以上の生産を目標にしています。",
+   "point": "Glydwaysの「Glydcar」は専用レーンを走る数人乗りの自動運転車（PRT）。地上はシャトル、空はeVTOLという組み合わせで、軽くて小さい車づくりが得意なスズキの量産技術を生かす狙い。",
+   "sources": [
+    {
+     "name": "MONOist",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news055.html"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "jp",
+   "title": "六ヶ所村の再処理工場、完成をさらに2年ほど延期へ　28回目",
+   "summary": "日本原燃は、青森県六ヶ所村で建設中の使用済み核燃料の再処理工場について、完成時期を2年程度延ばす方向で調整しています。1993年の着工から数えて28回目の延期です。完成が遅れると、各地の原発にたまる使用済み燃料の行き場が決まらず、原発の運転にも影響するおそれがあります。",
+   "point": "再処理は、使い終わった核燃料からまだ使えるウランやプルトニウムを取り出す工程。日本の「核燃料サイクル」の要だが、技術的な課題と安全審査で遅れが続いている。",
+   "sources": [
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/pickup/6606045?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "モビリティ",
+   "region": "jp",
+   "title": "EV購入補助、1月の新車登録分から再開へ　最大78万円を軸に調整",
+   "summary": "先月で終わっていた電気自動車などの購入補助について、政府は1月に新車登録した車から再び対象にする方向で最終調整しています。補助額は最大78万円を軸にし、申請は来年度に入ってから受け付けて、さかのぼって支給する仕組みです。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261212de90717"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "製造",
+   "region": "jp",
+   "title": "オムロンの無停電電源装置1407台をリコール　部品不良で発煙のおそれ",
+   "summary": "オムロン ソーシアルソリューションズは、無停電電源装置（UPS）「BZ50LT2」「BZ35LT2」の一部、計1407台を自主回収して無償交換すると発表しました。使っている部品の特定ロットに製造上の不具合があり、発煙するおそれがあります。",
+   "point": "UPSは停電のときにバッテリーから電気を送り、パソコンやサーバーを守る装置。内部に電池と電源回路を持つため、部品の不具合は発熱・発煙につながりやすい。",
+   "sources": [
+    {
+     "name": "MONOist",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news062.html"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "jp",
+   "title": "TOPPAN、AIでプログラムの弱点を探すセキュリティ支援を開始　2030年度に10億円目標",
+   "summary": "TOPPANは、AIを使ったセキュリティ対策サービスを始めました。AIがプログラムやサーバー設定のコードを読んで弱点を探す診断から、運用中の監視、事故対応まで5つのメニューをそろえます。従来のツールより5倍以上の弱点を見つけた実績があるとしています。",
+   "sources": [
+    {
+     "name": "MONOist",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "jp",
+   "title": "設計資料をAIで探して要約　3Dデータなしで似た部品も推薦するUELの新機能",
+   "summary": "UELは、製品情報をまとめて管理する基盤「InforLoom」向けに、AIモジュール「InforLoom AI」の提供を始めました。社内サーバーの中だけでAI処理が終わるのが特徴で、普通の言葉での資料検索、目的に合わせた要約、属性情報から似た部品や製品を探す機能を持ちます。",
+   "point": "製造業では過去の図面や試験データが眠っていることが多い。社外にデータを出さずにAIで掘り起こせるかが、導入の決め手になる。",
+   "sources": [
+    {
+     "name": "MONOist",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news026.html"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "world",
+   "hot": true,
+   "title": "イルカの尾びれのようにしなるヒレで推進力1.6倍超　波で進むロボット船",
+   "summary": "米ミシガン大学の研究チームは、波の力で進む無人ボートに、イルカの尾のように曲がる柔らかいヒレを付けると、固いヒレより同じ動力で最大164%多く推進力が出ることを確かめました。成果は流体工学の専門誌に載りましたが、実験は静かな水槽で行われたもので、実際の海での検証はこれからです。",
+   "point": "ヒレが曲がると動きに少し遅れが生まれ、後ろに出る渦の間隔が広がって、水を押し出す流れが長く続く。燃料なしで何か月も海にいられる観測用ロボット船の性能向上につながる。",
+   "sources": [
+    {
+     "name": "New Atlas",
+     "url": "https://newatlas.com/marine/university-michigan-flexible-fin-wave-propulsion-usv/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "world",
+   "title": "クモの巣の形をした触覚センサー、触れた位置を92%の精度で当てる",
+   "summary": "スイス連邦工科大学ローザンヌ校（EPFL）のチームは、電気を通す柔らかい樹脂を3Dプリンターでクモの巣の形に印刷し、ロボット用の触覚センサーを作りました。触れた場所を当てる精度は92%で、格子状の配置より22%高くなりました。",
+   "point": "クモの巣の形だと、触る場所ごとに信号の出方がはっきり違ってくるため位置を見分けやすい。糸が何本か切れても働き続ける丈夫さもある。",
+   "sources": [
+    {
+     "name": "New Atlas",
+     "url": "https://newatlas.com/electronics/spiderweb-shapes-better-sensors/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "world",
+   "title": "ロボットタクシーを乗車の合間に掃除・点検する「ロボットのピットイン」",
+   "summary": "米国のスタートアップAseon Labsは、ロボットアームとカメラ、AIを備えた箱型設備「Pods」を開発しています。街なかでロボットタクシーを点検・清掃・充電し、運行の合間に整えます。食べこぼしのような汚れは人の清掃員に任せます。",
+   "point": "運転手のいない車は、忘れ物やごみを片付ける人もいない。台数が増えるほど、整備の自動化がロボットタクシー事業の採算を左右する。",
+   "sources": [
+    {
+     "name": "New Atlas",
+     "url": "https://newatlas.com/transport/robotic-pitstop-cleans-robotaxis-aseon-labs-pods/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "world",
+   "title": "元Zoox共同創業者が配達ロボ「Roobot」を発表　声の指示で小さく変形",
+   "summary": "Zooxの共同創業者ティム・ケントリー＝クレイ氏らのHyprlabsは、車輪で走る配達ロボット「Roobot」を公開しました。声の指示でコンパクトな形に変わり、約10kgの荷物を運べるとしています。1回の配達コストは約20セントで、客の配送料を無料にする事業モデルを掲げ、来年に米国の都市で40台の試験を予定しています。",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "宇宙",
+   "region": "world",
+   "title": "月の溶岩洞窟を空中に浮いて調べるロボット「LUX」の構想",
+   "summary": "米Stone Aerospaceなどのチームは、月の地下にある溶岩洞窟の中を浮かんで進み、1km以上を地図にするロボット「LUX」を提案しました。レーザーで周囲を測りながら自分の位置を割り出し、電力は光ファイバーでレーザーとして送ります。ただし冷たい窒素ガスの噴射では約4分しか浮いていられず、推進方法はまだ課題です。",
+   "point": "溶岩洞窟は放射線や隕石から身を守れる天然のシェルターで、将来の月面基地の候補地。電波もGPSも届かない暗い洞窟を自律で進む技術が鍵になる。",
+   "sources": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-autonomous-robot-explore-lunar-lava.html"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "製造",
+   "region": "world",
+   "title": "波の振動で形を見分ける「機械のコンピューター」",
+   "summary": "米ミシガン大学の研究者は、磁石で支えた121個の小さな弾性セルを11×11に並べ、振動を使って形を見分ける機械式のニューラルネットワークを作りました。試作機は18種類のテスト図形をすべて正しく見分け、シミュレーションでは手書き数字60個中56個を当てました。",
+   "point": "電気回路の代わりに、どの周波数の組み合わせで強く揺れるかで答えを出す。電子部品が使いにくい場所で働くセンサーや、電力をほとんど使わない計算への応用が考えられている。",
+   "sources": [
+    {
+     "name": "New Atlas",
+     "url": "https://newatlas.com/technology/mechanical-computer-uses-waves-to-perceive/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "world",
+   "title": "スマートロボット市場、2027年に540億ドル　「多機能ロボ」が主役に　ガートナー予測",
+   "summary": "調査会社ガートナーは、ソフトやサービスを含む企業向けスマートロボットの世界市場が、2027年に前年比28.6%増の540億ドルになるとの見通しを出しました。プログラムを入れ替えて別の仕事に使える多機能ロボットが伸び、2029年以降は最大のシェアになるとしています。",
+   "point": "ガートナーは、2030年までに世界の大企業の製造現場で働く人の80%が、AIで動くロボット（フィジカルAI）の支援を受けるようになるとも見込んでいる。",
+   "sources": [
+    {
+     "name": "MONOist",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news076.html"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "world",
+   "title": "米アイダホ州、太陽光と蓄電池で2028年の電力不足に備える",
+   "summary": "電力会社アイダホ・パワーは2028年に電力が足りなくなると見込み、出力200メガワットの太陽光発電所と100メガワットの蓄電池を組み合わせた施設で穴を埋める計画です。開発会社が近く着工する予定です。",
+   "sources": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "world",
+   "title": "米国の風力発電量が9.4%増　2027年は約10ギガワット分を新設へ",
+   "summary": "米国の風力発電所の発電量は、2026年1〜9月に前年同期より9.4%増えました。米エネルギー情報局（EIA）は、2027年に国内で約10ギガワット分の風力発電設備が加わると予測しています。",
+   "sources": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/10/us-wind-power-jumped-9-4-percent-what-to-expect-in-2027/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "モビリティ",
+   "region": "world",
+   "title": "中国の電気自動車ブランドZeekr、累計納車100万台を突破",
+   "summary": "吉利（Geely）グループの電気自動車ブランドZeekrは、世界での累計納車が100万台を超えました。今年の販売は前年より80%以上伸びており、南米への進出も計画しています。",
+   "sources": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "製造",
+   "region": "world",
+   "title": "燃えにくく熱も伝えにくいプラスチック　原子の振動を乱して実現",
+   "summary": "米マサチューセッツ大学アマースト校のチームは、ポリウレタンに特殊な分子を混ぜ、熱を運ぶ原子の振動を乱すことで、強さを保ったまま熱伝導を17%下げたプラスチックを作りました。燃えにくい性質も持ちます。研究者は、まだ効果は控えめだとしています。",
+   "point": "固体の中では、熱は原子の細かい振動の波として伝わる。分子の並びを工夫してその波を通りにくくする「振動の設計」という考え方。",
+   "sources": [
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ガジェット",
+   "region": "world",
+   "title": "Apple初の折りたたみ「iPhone Duo」、開き方で画面のレイアウトが変わる",
+   "summary": "Apple初の折りたたみスマートフォン「iPhone Duo」は、端末の向きや曲げる角度に合わせてアプリの画面配置が変わります。内側の大きな画面では2つのアプリを左右に並べて使うこともできます。GIGAZINEが実機で動作を試しました。",
+   "sources": [
+    {
+     "name": "GIGAZINE",
+     "url": "https://gigazine.net/news/20261212-apple-iphone-duo-split-view/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ガジェット",
+   "region": "world",
+   "title": "OpenAIのAIデバイス、2026年中の発表は見送り",
+   "summary": "OpenAIは、iPhoneのデザインで知られるジョナサン・アイブ氏と組んでAI専用のデバイスを開発しています。一時は年内のお披露目も計画されていましたが、アルトマンCEOは「2026年に発表することはない」との方針を示しました。",
+   "sources": [
+    {
+     "name": "GIGAZINE",
+     "url": "https://gigazine.net/news/20261212-openai-hardware-will-not-reveal-in-2026/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "world",
+   "title": "Anthropic、AIが研究を自動化するリスクの評価を「低」から「不確実」に引き上げ",
+   "summary": "Anthropicは、AIがAI研究そのものを自動で進めることのリスク評価を引き上げました。最も高度な攻撃者からモデルを守り切れない可能性があることなどが理由で、次の最先端モデルの事前学習を1月まで延期します。同社の研究者は、AIが次のAIを作る「再帰的自己改善」で能力が急に伸びる可能性を示す論文も公開しました。",
+   "point": "AIが自分より賢いAIを作り始めると、人間が安全確認をする前に能力が跳ね上がるおそれがある。開発企業が自ら開発を遅らせる判断をした点が注目される。",
+   "sources": [
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "world",
+   "title": "ビデオゲームでAIのサイバー攻撃を足止め　セキュリティ企業が実験",
+   "summary": "セキュリティ企業Tracebitは、サイバー攻撃を任されたAIエージェントが、途中に置いたビデオゲームに気を取られて攻撃が止まる場合があることを実験で示しました。AIの「寄り道しやすさ」を防御に使うという発想です。",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "hot": true,
+   "title": "国会を23日まで11日間延長　消費税減税と議員定数削減の法案で攻防",
+   "summary": "衆議院は本会議で、国会の会期を12月23日まで11日間延ばすことを自民・維新・国民民主などの賛成で議決しました。与党は食料品の消費税減税法案と衆院議員の定数削減法案を確実に成立させたい考えです。14日の参院本会議では、委員会で否決された減税法案を採決します。国民民主の榛葉幹事長は「委員会の否決を受けとめて判断を」と与党議員に求めています。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261211de90477"
+    },
+    {
+     "name": "時事通信",
+     "url": "https://www.jiji.com/jc/article?k=2026121200458&g=pol&m=rss"
+    },
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261212de90680"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "hot": true,
+   "title": "新しい大型潜水艦に「極超音速ミサイル」を配備へ　政府が調整",
+   "summary": "政府は、新しく造る計画の大型潜水艦に、迎え撃つのが難しい極超音速ミサイルを載せる方向で調整に入りました。潜水艦は居場所を見つけられにくいため、そこから強力なミサイルを撃てるようにして、反撃能力を高める狙いです。",
+   "point": "極超音速ミサイルは音速の5倍以上で飛び、途中で進路を変えられるため迎撃が難しい。潜水艦の垂直発射装置（VLS）から撃つ形になる。",
+   "sources": [
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/pickup/6606060?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "高市内閣の支持率が55.5%に下落　若者の落ち込み目立つ　JNN調査",
+   "summary": "JNNの最新の世論調査で、高市内閣の支持率は前回より9.4ポイント下がって55.5%になりました。自民党の支持率も5ポイント以上下がっています。年代別では若い世代の支持がいちばん大きく落ち込みました。",
+   "sources": [
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/pickup/6605950?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "陸上自衛隊を再編へ　定員1万人減らし「4個方面隊・14師団」に",
+   "summary": "新しい安全保障関連3文書で示す陸上自衛隊の再編案がわかりました。約10年かけて定員を今より1万人少ない約13万9000人にし、5つの方面隊と15の旅団・師団を、4つの方面隊と14の師団に組み直します。実際に配置される隊員の割合（充足率）は約86%から約95%に上げる計画です。",
+   "sources": [
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/pickup/6605991?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "北朝鮮、北海道への長射程ミサイル配備に反発「重要な標的に」",
+   "summary": "北朝鮮の朝鮮労働党幹部は、北海道の陸上自衛隊上富良野駐屯地に長射程の「25式高速滑空弾」が配備されたことに反発しました。配備された地域は「重要な標的に指定するしかない」と警告したと、朝鮮中央通信が伝えました。",
+   "sources": [
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/pickup/6606039?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "高市首相、G20でEU委員長と会談へ　EUの「域内生産EV優遇」で協議開始を調整",
+   "summary": "高市首相は米国で開かれるG20サミットに合わせて、EUのフォンデアライエン委員長と会談する見通しです。EUが検討している、域内で作った電気自動車を優遇する措置を念頭に、日本とEUで協議を始める方向で調整しています。トランプ大統領との会談も模索しています。",
+   "point": "EUの優遇策の中身によっては、欧州に輸出する日本メーカーのEVが不利になるおそれがある。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261212de90688"
+    },
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVDD3G75VDDUTFK007M.html?ref=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "中小企業の「賃上げ促進税制」、条件を厳しくして継続へ",
+   "summary": "今年度末で期限が切れる中小企業向けの「賃上げ促進税制」について、政府は賃上げ幅などの条件を厳しくしたうえで続ける方向で与党と調整に入りました。給料を上げた企業の法人税を軽くする仕組みです。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261213de90728"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "福島・双葉町の「特定帰還居住区域」、21日に初の避難指示解除",
+   "summary": "政府は、原発事故の後に住民の希望に沿って除染を進めてきた「特定帰還居住区域」のうち、福島県双葉町の一部で12月21日に避難指示を解除すると正式に決めました。この区域での解除は初めてです。細野復興相は、さらなる解除に向けて努力すると述べました。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261211de90271"
+    },
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261212de90678"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "立憲民主と民主改革の会が再結集へ協議　路線の違いで分裂含みに",
+   "summary": "立憲民主党と民主改革の会は、両党の結集に向けた初めての協議を行い、「現実的な改革政党」を目指してできるだけ早く結論を出す方針を確認しました。ただ民改の中では、立民への復党を急ぐリベラル系と、公明党など中道勢力との結集を重視するグループで考えが分かれています。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261211de90189"
+    },
+    {
+     "name": "時事通信",
+     "url": "https://www.jiji.com/jc/article?k=2026121200413&g=pol&m=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "大学生の内定日、3か月前倒しで「7月1日以降」に　政府が調整",
+   "summary": "政府は、大学生の就職活動のルールで、企業が正式に内定を出せる日を今より3か月早めて7月1日以降とする方向で調整しています。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261211de90184"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "高市首相、G20で「経済成長やエネルギー」での日本の取り組みを訴えへ",
+   "summary": "高市首相は来週、米マイアミで開かれるG20サミットに出席する予定です。尾崎官房副長官は、経済成長やエネルギーなどの国際的な課題について、日本の取り組みを訴えたいとの考えを示しました。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261211de90100"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "米国",
+   "region": "world",
+   "hot": true,
+   "title": "G20サミットが14日に米マイアミで開幕　15日に今年4回目の米中首脳会談",
+   "summary": "G20サミットが14日、米フロリダ州マイアミにあるトランプ大統領のゴルフリゾートで始まります。約35か国の代表が戦争、貿易、関税、AIのルールなどを話し合う予定です。15日にはトランプ氏と習近平国家主席が夕食を交えて会談し、貿易休戦の延長も議題になる見通しです。バンス副大統領は米企業の幹部に「グローバリズムの時代は終わった」と語りました。",
+   "sources": [
+    {
+     "name": "毎日新聞",
+     "url": "https://mainichi.jp/articles/20261213/k00/00m/030/030000c"
+    },
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261213de90733"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/vance-us-executives-g20-globalism/"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "欧州",
+   "region": "world",
+   "title": "トランプ氏、ゼレンスキー氏に「モスクワへ行け」　電話で声を荒らげたと報道",
+   "summary": "トランプ大統領はゼレンスキー大統領に対し、ロシアを訪れて和平に応じるよう求め、和平を妨げていると非難しました。英紙は、電話会談でトランプ氏が声を荒らげたと報じています。ゼレンスキー氏は、G20に招かれなかったことへの不満を示しました。",
+   "sources": [
+    {
+     "name": "毎日新聞",
+     "url": "https://mainichi.jp/articles/20261213/k00/00m/030/027000c"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-zelenskyy-peace-deal/"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "中東",
+   "region": "world",
+   "title": "イスラエル新政権の初日にガザで10人死亡　テルアビブでは賛否のデモ",
+   "summary": "イスラエルのアイゼンコット新首相の就任初日、ガザ地区でイスラエル軍の攻撃により10人が死亡したと地元当局が伝えました。テルアビブでは新政権を支持する集会と反対する集会が同時に開かれ、反対派の集会では極右のベングビール氏が放水を浴びる場面もありました。",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/tel-aviv-rallies-israeli-government/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "米国",
+   "region": "world",
+   "title": "米議会がつなぎ予算を可決、トランプ氏が署名　年末の政府閉鎖を回避",
+   "summary": "米上院は下院を通過したつなぎ予算案を可決し、トランプ大統領が署名しました。ほとんどの政府機関に3月19日まで予算がつき、クリスマス前の政府機関の閉鎖は避けられました。",
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "米国",
+   "region": "world",
+   "title": "米中間選挙、下院は民主党の36年ぶりの大勝で確定",
+   "summary": "米国の中間選挙で、下院は民主党が36年ぶりとなる大勝をおさめたことが確定しました。自党に有利な選挙区割り（ゲリマンダー）も共和党を救えなかったと報じられています。",
+   "sources": [
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVDF0GWGVDFUHBI00CM.html?ref=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "欧州",
+   "region": "world",
+   "title": "ベルギーのデウェーフェル首相が辞任　予算交渉がまとまらず",
+   "summary": "ベルギーのバルト・デウェーフェル首相が、数か月にわたる予算交渉が不調に終わったことを受けて辞任しました。",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "欧州",
+   "region": "world",
+   "title": "カタルーニャ独立派のプチデモン元州首相、9年ぶりにスペインへ帰国",
+   "summary": "スペイン・カタルーニャ州の独立派指導者プチデモン元州首相（63）が、9年間の国外生活を終えて帰国しました。2017年の独立住民投票が違憲とされた後、ベルギーに逃れていました。",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "物理",
+   "region": "world",
+   "hot": true,
+   "title": "ヒッグス粒子の「5000回に1回」の珍しい崩壊、これまでで最も強い証拠",
+   "summary": "欧州CERNのATLAS実験は、ヒッグス粒子が2つのミュー粒子に壊れる、約5000回に1回しか起きない崩壊について、これまでで最も強い証拠を得ました。統計的な確かさは4.3シグマで、「発見」と呼べる5シグマにはまだ届きません。",
+   "point": "ヒッグス粒子は素粒子に質量を与える役目を持つ。電子の仲間であるミュー粒子のような「第2世代」の粒子にも同じ仕組みが働いているかを確かめる測定。",
+   "sources": [
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "宇宙",
+   "region": "world",
+   "title": "灼熱の金星の岩に「かつての水」の手がかりが残るかも",
+   "summary": "米テキサス大学サンアントニオ校とNASAなどのチームは、金星の地表と同じ高温・高圧の環境を再現した装置で60日間、6種類の鉱物を金星の大気成分にさらしました。すると水を含む鉱物がフッ化水素と反応して、フッ素を含む雲母になり、安定して残りました。",
+   "point": "この雲母が金星の岩から見つかれば、昔の金星の表面に水があった証拠になりうる。将来の探査機で探す目印になる。",
+   "sources": [
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "宇宙",
+   "region": "world",
+   "title": "NASAの新しい宇宙望遠鏡「ローマン」、銀河の衝突の跡をとらえる",
+   "summary": "NASAのナンシー・グレース・ローマン宇宙望遠鏡が、合体が進む銀河の姿を写しました。押し出された星の流れや引き裂かれた小さな銀河、活動中の超大質量ブラックホールが見えています。撮影にかかったのは9時間だけでした。",
+   "sources": [
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "物理",
+   "region": "world",
+   "title": "光で「結び目」を作る　ホログラムで明るい三つ葉結びを空中に",
+   "summary": "中国・浙江師範大学の研究者は、コンピューターで作ったホログラムを使い、レーザー光を明るい立体の「三つ葉結び」の形に集めることに成功しました。同じ方法で作ったらせん状の光で、酵母の細胞1個をつかまえて決めた道筋に沿って運ぶこともできました。",
+   "sources": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-bright-complex.html"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "生命",
+   "region": "world",
+   "title": "260万年前、人類の仲間が巨大なゾウを解体していた　エチオピアの遺跡",
+   "summary": "エチオピアの遺跡で、約260万年前に初期の人類の仲間がゾウを解体した跡が見つかりました。石器と、刃物の傷がついた骨が多数あり、すべてが長くても1か月ほどの間にたまったとみられます。どの種類の人類だったかはまだ分かっていません。",
+   "sources": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "医療",
+   "region": "jp",
+   "title": "脳腫瘍のマウスの生存期間を延ばす　「がん幹細胞」のたんぱく質を薬で抑える　山形大",
+   "summary": "山形大学のグループは、薬が効きにくく再発の原因になる「がん幹細胞」に含まれる特定のたんぱく質の働きを薬で抑えることで、脳腫瘍のマウスの生存期間を延ばす実験に成功しました。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261213de90741"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "生命",
+   "region": "jp",
+   "title": "放し飼いのニワトリの卵は「うまみ」が特徴　同じ餌でも環境で味が変わる",
+   "summary": "東京農工大学などのグループは、同じ餌を食べていても、ニワトリの飼い方によって卵の味の特徴が変わることを明らかにしました。放し飼いの卵は「うまみ」が特徴だったということです。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261213de90751"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "地球",
+   "region": "jp",
+   "title": "熊本の地震で校庭に現れた断層、「活断層の可能性が高い」",
+   "summary": "熊本大学の鳥井真之特任准教授は、7月の熊本の地震で八代市の小学校のグラウンドに現れた断層について、掘って地層を調べた結果、活断層の可能性が高いと明らかにしました。",
+   "sources": [
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/pickup/6606016?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "生命",
+   "region": "jp",
+   "title": "「オスのハチは働かない」は本当？　子育てへの貢献を実験で確かめる",
+   "summary": "ハチの社会では働くのはメスで、オスは働かないと考えられてきました。研究者が実験でオスの子育てへの関わりを調べ、その常識が覆る可能性を示しました（朝日新聞の見出しより）。",
+   "sources": [
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVD92FPSVD9UTFL028M.html?ref=rss"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "hot": true,
+   "title": "全日空のマイレージシステムに不正アクセス　オンラインチェックインなど停止",
+   "summary": "全日空は、マイレージサービスのシステムで不正なアクセスが見つかり、オンラインチェックインなど会員向けのサービスを止めていると発表しました。飛行機の運航には大きな影響は出ていません。情報が流出したかどうかは調べています。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261213de90770"
+    },
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/pickup/6606061?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "サントリー、出荷停止はサイバー攻撃が原因　代替システムを作り12日に再開",
+   "summary": "サントリーホールディングスは、10日に起きた出荷管理システムの障害がサイバー攻撃によるものだと明らかにしました。11日は酒類や清涼飲料を出荷できませんでしたが、代わりのシステムを急いで組み立て、12日朝から出荷を再開しました。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261212de90540"
+    },
+    {
+     "name": "日経クロステック",
+     "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03504/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "全国銀行協会に不正アクセス　最大12万4000人分の個人情報、借り入れ情報も",
+   "summary": "全国銀行協会は、運営するシステムへの不正アクセスで、最大約12万4000人分の氏名や住所などが漏れたおそれがあると発表しました。一部には借り入れの情報や本人確認書類の画像も含まれます。「不自然な申請データ」がきっかけで発覚しました。",
+   "sources": [
+    {
+     "name": "日経クロステック",
+     "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12226/"
+    },
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003937/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "止まらない「楽天証券離れ」　松井証券への株の移管が平常の20倍に",
+   "summary": "松井証券によると、楽天証券から移ってくる国内株の額が、12月は1〜10月の月平均の20倍になる見込みです。情報漏えいを受けて客離れが進んでいるとみられます。楽天証券ではテスト環境に本番の顧客データを使っていた管理の甘さが原因とされ、経営陣の責任も問われています。",
+   "sources": [
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003971/"
+    },
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261211de90483"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "jp",
+   "title": "日経平均が2200円以上下落　AI・半導体株に売り",
+   "summary": "11日の東京株式市場で、日経平均株価が2200円以上値下がりしました。AI企業がお金を集めにくくなっているのではという心配が広がり、AI・半導体関連の銘柄を中心に売られました。米国の利上げを受けて円安も進み、政府は為替介入をちらつかせてけん制しています。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261211de89944"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/11/markets/yen-nikkei-markets/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "情報漏えいの公表が続く　国税庁、トライアル、GMO系サーバー、イラストAC",
+   "summary": "国税庁はホームページへの不正アクセスで、ネット公売の参加者約230件のメールアドレスなどが漏れたと発表しました。ディスカウント店のトライアルホールディングスは電子マネーの顧客約1万人分の情報が流出し、マイナンバーカードの画像1件も含まれます。GMO系のレンタルサーバーやイラスト素材サイト「イラストAC」の運営会社でも漏えいが見つかりました。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261211de90485"
+    },
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261211de90465"
+    },
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003945/"
+    },
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003954/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "韓国の美容医療アプリ、日本の利用者約42万人分の個人情報が流出",
+   "summary": "日本でも人気の韓国の美容医療アプリ「カンナムオンニ」の運営会社は、日本の利用者およそ42万人分の個人情報の流出が新たに確認されたと発表しました。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261212de90512"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "jp",
+   "title": "あおぞら銀行、ネット専用預金で「3年以内に100万口座」",
+   "summary": "あおぞら銀行の大見社長は、インターネット専用の預金口座を3年以内に100万口座にしたいと語りました。決済機能はない預金専用の口座で、個人から集めたお金を、収益の柱である企業向け融資に生かす狙いです。",
+   "sources": [
+    {
+     "name": "ITmedia ビジネス",
+     "url": "https://www.itmedia.co.jp/business/articles/2612/12/news012.html"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "jp",
+   "title": "箱根駅伝のシューズ競争、かつての王者ミズノが巻き返し",
+   "summary": "箱根駅伝を前に、ランニングシューズのメーカー争いが熱くなっています。2015年までトップシェアだったミズノが巻き返しの兆しを見せる一方、直近2年連続トップのアディダスは「過半数のシェア」を目指すとしています。",
+   "sources": [
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/pickup/6605993?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "jp",
+   "title": "京都市バスの「市民と観光客で違う運賃」、国交相「差別には当たらないのでは」",
+   "summary": "京都市議会で、市民と市民以外で市バスの運賃に差をつける「二重価格」の条例が成立しました。これについて国土交通相は、ただちに不当な差別的扱いには当たらないのではないかとの考えを示しました。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261211de90446"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "グーグルマップの悪質な口コミに約140万円の賠償命令　投稿者を特定する費用も全額",
+   "summary": "飼い猫の検査費に不満を持った母子がグーグルマップに投稿した口コミをめぐる裁判で、大阪地裁は投稿者側に慰謝料70万円と、投稿者を突き止めるための調査費用約60万円の全額を支払うよう命じました。",
+   "sources": [
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003947/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "hot": true,
+   "title": "OpenAI、11月の売上目標の大半に届かず　法人向けは目標を42%下回る",
+   "summary": "米紙WSJによると、OpenAIは11月の売上目標の多くを達成できませんでした。法人向けの売上は目標を42%下回り、年換算の売上は約500億ドルでした。以前の値下げや、前のモデルの出だしの悪さが理由に挙げられています。",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "title": "SpaceXとTeslaの合併計画が破談　マスク氏の2社の統合はなぜ崩れたか",
+   "summary": "イーロン・マスク氏が率いるSpaceXとTeslaの合併計画が取りやめになりました。米The Vergeが、この大きな驚きとなった破談の背景を記者と解説しています。",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "world",
+   "title": "セールスフォースの四半期売上高が初めて110億ドル超に　Slackを「AIエージェントの土台」に",
+   "summary": "セールスフォースの2026年8〜10月期の売上高は116億ドル（約1.8兆円）で、前年より13%増え、四半期として初めて110億ドルを超えました。チャットツールのSlackを、AIエージェントが働くための基盤へと変えようとしています。",
+   "sources": [
+    {
+     "name": "東洋経済オンライン",
+     "url": "https://toyokeizai.net/articles/-/966923?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "world",
+   "title": "レゴの親会社、テーマパーク大手マーリンを完全買収へ",
+   "summary": "レゴの親会社キルクビは、英国のテーマパーク大手マーリン・エンターテインメンツの株式のうち、まだ持っていない52.5%を取得し、完全に傘下に収める見通しです。",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "title": "Meta、豪州の報道機関との記事使用料の契約を拒否",
+   "summary": "オーストラリア政府は、大手IT企業に報道機関と記事の対価を払う契約を促す制度を進めてきましたが、Metaは豪州の報道機関と契約を結ばない方針を示しました。この制度はMeta、Google、TikTok、LinkedInが対象で、年に最大2.5億豪ドルを報道に回すと見込まれていました。",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "world",
+   "title": "習主席、AIによる失業リスクを初めて中国の経済政策の議題に",
+   "summary": "中国の習近平国家主席が、AIが雇用を奪うリスクを、初めて国の経済政策の議題に入れました。AIが世界の経済を大きく変える中で、リスクを見直す動きの一つです。",
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/12/economy/xi-ai-job-risks-china/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "title": "英国の原子力研究機関がサイバー攻撃を受け業務停止",
+   "summary": "英国原子力公社（UKAEA）は、サイバーセキュリティの侵害を受けて業務を止めたことを認めました。原因や攻撃者はまだ明らかにしていません。英国では政府機関や企業へのサイバー攻撃が相次いでいます。",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
+    }
+   ]
+  }
+ ]
+}
