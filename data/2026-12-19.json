@@ -1,0 +1,1081 @@
+{
+ "date": "2026-12-19",
+ "updated": "2026-12-19 22:30",
+ "digest": [
+  "工学：電池の黒鉛を0.2秒で作る新製法(コスト約8割減)、人型ロボ「アトラス」が工場試験で98%達成も速さは半分",
+  "政治：衆院定数削減法案は会期末4日前でも審議入りできず、トランプ氏は在韓米軍の撤退を示唆",
+  "企業：ノジマ1848万件・majica・トーハンと情報漏えいが続出、米商務省が日本のAI企業3社を輸出規制"
+ ],
+ "items": [
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "world",
+   "hot": true,
+   "title": "電池の黒鉛を0.2秒で作る　米ライス大、コストもエネルギーも約8割減",
+   "summary": "米ライス大学の研究チームが、石油コークスに微量のニッケルを混ぜ、約2500℃の電気の「閃光加熱」を0.2秒あてて電池用の黒鉛を作る方法を発表しました。コスト・消費エネルギー・排出をそれぞれ約8割減らせると見積もっています。急速充電でも容量が残り、1000回の充放電後も80%を保ったといいます。",
+   "point": "リチウムイオン電池の負極材(黒鉛)は、ふつう何日もかけて高温で焼いて作ります。微量の金属を「触媒」にして一瞬で結晶をそろえるのがポイントで、仮特許も出願済みです。",
+   "sources": [
+    {
+     "name": "New Atlas",
+     "url": "https://newatlas.com/energy/tmf-graphite-production-process/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "world",
+   "hot": true,
+   "title": "人型ロボ「アトラス」、現代自の工場で試験　作業は98%こなすが速さは半分",
+   "summary": "ボストン・ダイナミクスの人型ロボット「アトラス」が、米ジョージア州の現代自動車の工場で部品の仕分け作業を試験し、98%を完了しました。ただ速さは必要な水準の半分ほどで、人の手助けも必要だったため、同社は速度を2倍にすることを目標に掲げています。",
+   "point": "人型ロボが実際の工場で「どこまで使えるか」が数字で見えた例です。成功率よりも、人と同じテンポで動けるかが実用化の壁になっています。",
+   "sources": [
+    {
+     "name": "The Robot Report",
+     "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "world",
+   "title": "家事を撮影してロボットの先生に　中国で広がる「教える仕事」",
+   "summary": "皿洗いや洗濯物たたみなどの家事を撮影し、人型ロボットの学習データとして売る仕事が、中国を中心に広がっています。報道では関連スタートアップが2026年前半に多額の資金を集め、国内に70の訓練センターができた一方、時給は半年で大きく下がったとされます。",
+   "point": "ロボットのAIは「何千万時間」もの人の動作データを必要とします。データ集めが新しい産業になりつつあり、日本でも同様の取り組みが始まっています。",
+   "sources": [
+    {
+     "name": "New Atlas",
+     "url": "https://newatlas.com/ai-humanoids/humans-paid-teach-robots/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "world",
+   "title": "入れた量の1000倍超のエネルギー？　英ファースト・ライト・フュージョンが新方式を試算",
+   "summary": "英国の核融合ベンチャー、ファースト・ライト・フュージョンが、新しい点火方式「FLARE」のシミュレーションで、燃料ターゲットの利得が1000倍を超えると発表しました。炉全体の利得は約30を見込み、2029年に統合実験を計画しています。ただし計算結果はまだ査読を経ていません。",
+   "point": "燃料を強く押しつぶして点火する「慣性核融合」の一種です。ターゲット単体の利得と、炉全体で電気を取り出せるかは別の話なので、数字は区別して見る必要があります。",
+   "sources": [
+    {
+     "name": "New Atlas",
+     "url": "https://newatlas.com/energy/first-light-fusion-flare-simulations-target-gain/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "world",
+   "title": "海底火山の熱で島の電気を　トンガが海の地熱発電に挑む",
+   "summary": "輸入ディーゼルに頼る南太平洋のトンガが、米スタートアップと組んで海底の地熱で発電する計画を進めています。2027年末に沖合へ2MWの設備を置き、最大6基でトンガタプ島のピーク需要の約8割をまかなう構想です。ただ米国での試験機は起動直後に部品故障で止まっており、課題も残ります。",
+   "sources": [
+    {
+     "name": "IEEE Spectrum",
+     "url": "https://spectrum.ieee.org/tonga-offshore-geothermal"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "モビリティ",
+   "region": "world",
+   "title": "大型EVトラックの電池を丸ごと交換　Janusの方式に政府資金",
+   "summary": "電動トラックの電池を充電を待たずに交換するJanus社の電池交換システムが、政府の資金支援を受けることになりました。長距離を走る大型トラックの「充電待ち」を減らす狙いです。",
+   "sources": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "モビリティ",
+   "region": "world",
+   "title": "電動ハイパーカー「ネヴェーラ」、71台で生産終了　後継はなし",
+   "summary": "クロアチアのリマックが、価格約240万ドルの電動ハイパーカー「ネヴェーラ」の生産を71台で終えたと明らかにしました。後継車は開発していないとしています。",
+   "sources": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/18/rimac-nevera-production-ends-71-electric-hypercars-no-successor/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "宇宙",
+   "region": "world",
+   "title": "スペースX「スターシップ」16回目の飛行が12月20日予定",
+   "summary": "スペースXの巨大ロケット「スターシップ」の16回目の試験飛行が、12月20日に予定されています。再使用を前提にしたロケット開発で、同社は「初めて」の記録を次々に積み重ねています。",
+   "sources": [
+    {
+     "name": "New Atlas",
+     "url": "https://newatlas.com/space-systems/spacex-space-launch-firsts/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "world",
+   "title": "見て・聞いて・話すを同時に　OpenAIが「GPT-Live-1.2」、ChatGPTでカメラ越しの会話",
+   "summary": "OpenAIが、聞き取り・発話・映像の認識を同時に行う音声AIモデル「GPT-Live-1.2」を発表しました。ChatGPTの有料プランで順次提供し、スマホのカメラで周りを映しながら質問できるようになります。",
+   "point": "相手の話をさえぎったり、さえぎられたりしながら会話できる「全二重」が特徴。音声・映像を別々のAIでつなぐより反応が速くなります。",
+   "sources": [
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "world",
+   "title": "グーグル、速くて安い「Gemini Helium」　無料ユーザーにも提供",
+   "summary": "グーグルが、処理速度とコスト効率を重視した新しいAIモデル「Gemini Helium」を発表しました。出力の量を抑えながら、複雑な作業や複数のAIエージェントを並べて動かす処理に向くとしています。",
+   "sources": [
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "半導体",
+   "region": "world",
+   "title": "100年前の「テスラバルブ」を半導体の中に　電子が一方通行に、逆向きの抵抗は最大40倍",
+   "summary": "ニコラ・テスラが考えた、流体を一方向に流れやすくする「テスラバルブ」の形を、ロシアの研究チームが半導体の中に作りました。極低温で電子を流すと、逆向きの電気抵抗が順方向の最大約40倍になりました。",
+   "point": "電子が水のように「粘り気のある流体」としてふるまう証拠とされます。動く部品のない整流素子として、テラヘルツ波の検出などへの応用が考えられています。",
+   "sources": [
+    {
+     "name": "GIGAZINE",
+     "url": "https://gigazine.net/news/20261219-electron-tesla-valve/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ガジェット",
+   "region": "world",
+   "title": "回転スピーカーの音を、回さずに再現　英大学が新しいスピーカー",
+   "summary": "英ノッティンガム大学の技術者が、オルガンでおなじみの「回転スピーカー」の揺れる響きを、動く部品なしで再現する装置を作りました。輪のように並べた複数のスピーカーに、音の信号を順番に回して送る仕組みです。",
+   "sources": [
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "モビリティ",
+   "region": "jp",
+   "title": "日産、14代目「スカイライン」を公開　発売は2027年秋",
+   "summary": "日産自動車が新しい「スカイライン」(14代目)を公開しました。発売は2027年秋の予定で、3.0リットルV6ツインターボを積み、マニュアル車の設定にも注目が集まっています。",
+   "sources": [
+    {
+     "name": "MONOist",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2612/19/news008.html"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ガジェット",
+   "region": "jp",
+   "title": "14型で世界最軽量をうたう「FMV Note U」　ACアダプター込みで約770g",
+   "summary": "富士通ブランドのノートPC「FMV Note U」シリーズのうち、14型で世界最軽量をうたうモデルの実機が紹介されました。小型のACアダプターと合わせても約770gです。",
+   "sources": [
+    {
+     "name": "GIGAZINE",
+     "url": "https://gigazine.net/news/20261218-fmv-note-u/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ガジェット",
+   "region": "jp",
+   "title": "横スクロール付き70gのマウス「FMV Mouse X」　画面をAIに見せる時代の道具に",
+   "summary": "約70gの小型マウス「FMV Mouse X」は、横スクロール用のサイドホイールなどを備えます。画面のスクリーンショットをAIに見せて質問する場面が増え、マウスの役割を見直す例として紹介されました。",
+   "sources": [
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ガジェット",
+   "region": "jp",
+   "title": "「OM SYSTEM PEN」が5年ぶりに復活　初のファインダー付き・防滴に",
+   "summary": "1959年に生まれたカメラ「PEN」が、OM SYSTEMの名前で5年ぶりに戻ってきました。今回はPENとして初めてファインダーを載せ、雨にも強い設計になりました。",
+   "sources": [
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004163/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ガジェット",
+   "region": "jp",
+   "title": "ノートPCの電池をいたわる100W充電器　Ankerが25日発売",
+   "summary": "アンカー・ジャパンが、専用のパソコンアプリからノートPCの充電の上限を設定できる最大100WのUSB Type-C充電器「Anker Laptop Charger Pro」を12月25日に発売します。",
+   "point": "リチウムイオン電池は満充電のまま置くと劣化しやすいため、80%などで止めると長持ちします。充電器側でそれを管理する発想です。",
+   "sources": [
+    {
+     "name": "PC Watch",
+     "url": "https://pc.watch.impress.co.jp/docs/news/2166067.html"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "jp",
+   "title": "リチウムイオン電池の捨て方、ルールを厳しく　自治体と事業者に回収を義務づけ",
+   "summary": "発火事故が相次ぐリチウムイオン電池について、政府は廃棄のルールを厳しくします。電池を含む製品は、自治体や事業者が分けて回収・運搬することが求められます。",
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/lithium-ion-battery-disposal/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "jp",
+   "title": "うんちで発電する電池　宮崎大の大学院生が研究",
+   "summary": "宮崎大学大学院の学生が、排泄物の中の微生物の働きで電気を起こす「微生物燃料電池」を研究しています。能登半島地震をきっかけに、災害時にも使える電源に関心を持ったといいます。",
+   "sources": [
+    {
+     "name": "Yahoo!ニュース 科学",
+     "url": "https://news.yahoo.co.jp/pickup/6606814?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "製造",
+   "region": "jp",
+   "title": "3Dプリンターで作った入れ歯、2年使ってどうだった？",
+   "summary": "3Dプリンターで作る入れ歯が広がるなか、実際に2年間使った結果を紹介する記事です。長持ちするかどうかが検証されています。",
+   "sources": [
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVDG3JQJVDGULFA00JM.html?ref=rss"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "製造",
+   "region": "jp",
+   "title": "リコーPFU、旧PFUの開発・製造拠点を2027年4月に移管",
+   "summary": "リコーPFUコンピューティングは2027年4月1日付で、PFUが持つ開発製造拠点「ProDeSセンター」を引き継ぎ、そこで生産を担う子会社もグループに入れます。開発から製造までを一体で持つ体制になります。",
+   "sources": [
+    {
+     "name": "MONOist",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news095.html"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "通信",
+   "region": "jp",
+   "title": "サーバー証明書の一斉失効、一部を22日に延期　「人命や重要インフラに影響も」とJPRS",
+   "summary": "日本レジストリサービス(JPRS)は、19日に予定していたサーバー証明書の失効のうち一部を22日まで延期しました。人命や重要インフラに大きな影響が出かねない使われ方が確認されたためです。",
+   "point": "サーバー証明書はWebサイトの「身分証」。失効すると暗号化通信がつながらなくなるため、医療やインフラのシステムが止まるおそれがあります。",
+   "sources": [
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "クラウド",
+   "region": "jp",
+   "title": "「ウマ娘」など5作品を2週間でAWSへ　Cygamesの緊急移行は間に合うか",
+   "summary": "Cygamesが「ウマ娘」「グラブル」など5作品のシステムを、2週間でAWS(アマゾンのクラウド)に移すと発表しました。大規模なゲーム基盤の急な移行に、難しさを指摘する声も出ています。",
+   "sources": [
+    {
+     "name": "ITmedia ビジネス",
+     "url": "https://www.itmedia.co.jp/business/articles/2612/19/news014.html"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "hot": true,
+   "title": "衆院定数削減法案、会期末まで4日でも審議入りのメド立たず",
+   "summary": "国会の会期末が迫るなか、焦点の衆議院議員の定数削減法案は審議入りの見通しが立っていません。自民党は21日の審議入りを提案しましたが合意できず、立憲民主党は陸自隊員の死亡事件などをめぐる集中審議を求め、国民民主の玉木代表も首相が出る予算委員会の開催を求めています。",
+   "sources": [
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94115"
+    },
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93996"
+    },
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93986"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/politics/upper-house-debates-seat-cut-bill/"
+    },
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVDM2VHBVDMUTFK00CM.html?ref=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "安保3文書、中国が反発　国内では抗議デモ、被爆者は非核三原則の法制化を訴え",
+   "summary": "18日に決まった新しい安保3文書で、中国を「最大の戦略的挑戦」と位置づけたことに中国が反発しました。高市首相は「強い覚悟と責任をもって実行する」と述べ、専守防衛などの基本姿勢は変わらないと説明。翌19日には各地で抗議デモがあり、被爆者団体は非核三原則の法制化を求めています。",
+   "sources": [
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93683"
+    },
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Yahoo!ニュース 国際",
+     "url": "https://news.yahoo.co.jp/pickup/6606811?source=rss"
+    },
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVDM2H77VDMUTIL00BM.html?ref=rss"
+    },
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93759"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "電気・ガス代の支援を3月まで1か月延長　ガソリンは春先まで175円程度に",
+   "summary": "高市首相は、この冬の電気・ガス料金の支援を1か月延ばして来年3月も行う考えを示しました。ガソリン価格の激変緩和策は、基準価格を上げず、春先まで1リットル175円程度に抑えるとしています。",
+   "sources": [
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de94020"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "陸自「私的訓練」死亡事件、首相が再発防止を指示　衛生担当の病院搬送の助言は聞き入れられず",
+   "summary": "陸上自衛隊の隊員が「私的な訓練」のあと死亡した事件で、高市首相は報告を受けた際に再発防止策を指示したと明らかにしました。政府は特別防衛監察の結果も踏まえて課題を検証します。報道では、現場の衛生担当者が病院への搬送を助言したのに、容疑者らが聞き入れなかったことも分かりました。",
+   "sources": [
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94105"
+    },
+    {
+     "name": "毎日新聞",
+     "url": "https://mainichi.jp/articles/20261219/k00/00m/040/198000c"
+    },
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93535"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "小沢氏グループが新党「自由党」設立へ　枝野氏は立民の存続を要望",
+   "summary": "立憲民主党に離党届を出した小沢一郎元衆院議員を中心とするグループが、新党「自由党」をつくると表明しました。一方、立憲民主党の枝野氏は党の存続を求め、再結集の議論に年内の結論を出すよう求めています。",
+   "sources": [
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93991"
+    },
+    {
+     "name": "時事通信",
+     "url": "https://www.jiji.com/jc/article?k=2026121900448&g=pol&m=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "インフラ輸出、2030年の受注目標を50兆円に引き上げへ",
+   "summary": "政府はインフラ輸出の戦略を来週にも改め、2030年の受注額の目標を5兆円上げて50兆円にする方向で調整しています。",
+   "sources": [
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de94018"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "「能動的サイバー防御」の法改正へ　来週にも有識者会議",
+   "summary": "企業への不正アクセスが相次ぐなか、政府はサイバー攻撃を未然に防ぐ「能動的サイバー防御」の関連法の改正を見すえ、来週にも有識者会議で議論を始めます。国内で完結する通信の情報を取得できるようにするかが論点です。",
+   "point": "今の制度では、国内どうしの通信は対象外です。攻撃の多くが国内の乗っ取られた機器を経由するため広げたい一方、通信の秘密との兼ね合いが問われます。",
+   "sources": [
+    {
+     "name": "NHK 科学・文化",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94198"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "特許書類をAIが作るのはどこまで？　規制改革会議が弁理士との線引き検討を要請",
+   "summary": "政府の規制改革推進会議は、特許の手続きでAIによる書類作成をどこまで認めるか、弁理士の業務との法的な線引きを検討し、2027年度前半までに結論を出すよう求める意見書をまとめました。",
+   "sources": [
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93997"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "アニメ・ゲームなどコンテンツ産業を支える新法人　クールジャパン機構の教訓ふまえ",
+   "summary": "政府の作業チームは、コンテンツ産業を支援する新しい組織についての報告書をまとめました。巨額の累積赤字を抱えた官民ファンド「クールジャパン機構」の反省から、成長が見込める事業への支援を重視します。",
+   "sources": [
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93952"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "首相の国会出席は多すぎる？　自民の作業チームが提言の骨子",
+   "summary": "自民党の国会改革の作業チームは、首相の国会出席日数が諸外国より突出して多いとして、首脳外交などに力を注げる環境づくりを求める提言の骨子案をまとめました。",
+   "sources": [
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de94017"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "日韓がLNGの緊急融通で覚書　中東情勢でエネルギー確保",
+   "summary": "中東情勢でエネルギーの安定調達が課題となるなか、日本政府は韓国と、緊急時に液化天然ガス(LNG)を互いに融通し合うことなどを盛り込んだ覚書を交わしました。",
+   "sources": [
+    {
+     "name": "NHK 国際",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93936"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "マイナポイント事業の事務局で個人情報漏えい　総務省が発表",
+   "summary": "総務省は、マイナンバーカード取得者などにポイントを配った「マイナポイント」事業で、事務局を担った法人の管理システムが不正アクセスを受け、個人情報が漏えいしたと発表しました。",
+   "sources": [
+    {
+     "name": "NHK 政治",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93998"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "国際",
+   "region": "jp",
+   "title": "米国と対話するICCの新グループ、日本も参加へ",
+   "summary": "トランプ政権が国際刑事裁判所(ICC)を制裁対象にするなか、ICCの締約国が米国と対話するために新設する「コンタクトグループ」に、日本が加わる見通しになりました。",
+   "sources": [
+    {
+     "name": "NHK 国際",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94140"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "アジア",
+   "region": "world",
+   "hot": true,
+   "title": "トランプ氏、貿易赤字を理由に在韓米軍の撤退を示唆　米朝首脳会談は来年に意欲",
+   "summary": "トランプ米大統領は韓国の李在明大統領と会談し、韓国との貿易赤字に不満を示したうえで、合意できなければ在韓米軍を引き揚げる可能性に触れました。一方で北朝鮮の金正恩総書記とは来年中に会談したいと述べました。北朝鮮では核戦力の強化を話し合う党の重要会議が始まっています。",
+   "sources": [
+    {
+     "name": "NHK 国際",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94207"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/"
+    },
+    {
+     "name": "NHK 国際",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94165"
+    },
+    {
+     "name": "NHK 国際",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94204"
+    },
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVDM0HHWVDMUHBI02BM.html?ref=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "欧州",
+   "region": "world",
+   "title": "ゼレンスキー氏、一時停戦は「間をあけず」続けたい　ウクライナはクリミアの橋を攻撃",
+   "summary": "ロシアとウクライナが合意したクリスマス・新年の一時停戦について、ゼレンスキー大統領は3回の停戦を続けて行い、その後も延長したい考えを仲介役の米国に伝えました。一方、ウクライナ軍はクリミアとロシアを結ぶ橋を再び攻撃し、鉄道が一時止まりました。日本の追加支援には謝意を示しています。",
+   "sources": [
+    {
+     "name": "NHK 国際",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94145"
+    },
+    {
+     "name": "NHK 国際",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de94035"
+    },
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "時事通信",
+     "url": "https://www.jiji.com/jc/article?k=2026121900508&g=int&m=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "国際",
+   "region": "world",
+   "title": "国連事務総長の後任、年内の選出を断念　1月から暫定の事務総長",
+   "summary": "国連安全保障理事会は、年末で任期が切れるグテーレス事務総長の後任を年内に選ぶことをあきらめ、2027年1月から2か月ほどの任期で暫定の事務総長を選ぶ方針を決めました。",
+   "sources": [
+    {
+     "name": "NHK 国際",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94179"
+    },
+    {
+     "name": "Yahoo!ニュース 国際",
+     "url": "https://news.yahoo.co.jp/pickup/6606755?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "中東",
+   "region": "world",
+   "title": "イスラエル、ヨルダン川西岸で大規模作戦　米は約70億ドルの武器売却を推進",
+   "summary": "イスラエル軍が占領下のヨルダン川西岸で大規模な軍事作戦を始め、検問所を閉じるなどして住民の移動を厳しく制限しています。米トランプ政権は約70億ドルの対イスラエル武器売却を進めており、民主党は議会を素通りしていると批判しています。",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "中東",
+   "region": "world",
+   "title": "国連レバノン暫定軍(UNIFIL)、48年の活動を終え段階的に撤収へ",
+   "summary": "国連安保理は、レバノン南部に展開してきた国連平和維持部隊(UNIFIL)を、今後1年かけて段階的に撤収させる決議を採択しました。",
+   "sources": [
+    {
+     "name": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVDM0HZ1VDMUHBI012M.html?ref=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "欧州",
+   "region": "world",
+   "title": "ドイツ、極右AfDの禁止を検討　16州のうち12州が作業部会設置に賛成",
+   "summary": "ドイツの連邦参議院で、16州のうち12州が、極右政党「ドイツのための選択肢(AfD)」を憲法上禁止できるか調べる作業部会の設置に賛成しました。",
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "地球",
+   "region": "jp",
+   "hot": true,
+   "title": "北海道東方沖でM7.4　「後発地震注意情報」は3回目、真冬の備えを",
+   "summary": "18日夜、北海道東方沖を震源とするマグニチュード7.4の地震があり、千島海溝・日本海溝沿いで巨大地震が起きる可能性がふだんより高まったとして「北海道・三陸沖後発地震注意情報」が出されました。発表はことし4月に続き3回目です。寒さの中での避難や持ち出し品の確認が呼びかけられています。",
+   "point": "大きな地震のあと、さらに大きな地震が続くことがあります。注意情報は「必ず起きる」予知ではなく、1週間ほど備えを見直してほしいという合図です。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94188"
+    },
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVDL5GG0VDLUTFL027M.html?ref=rss"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/"
+    },
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVDM3VP8VDMIIPE013M.html?ref=rss"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "生命",
+   "region": "jp",
+   "title": "小笠原・平島でドブネズミを根絶　希少な小鳥を守る",
+   "summary": "環境省は、世界自然遺産の小笠原諸島にある無人島・平島で、ドブネズミの根絶を確認したと発表しました。4年かけて駆除を進めたもので、小笠原で島全体から根絶できたのは初めてです。絶滅が心配される小鳥の回復が期待されます。",
+   "sources": [
+    {
+     "name": "Yahoo!ニュース 科学",
+     "url": "https://news.yahoo.co.jp/pickup/6606741?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "宇宙",
+   "region": "world",
+   "title": "地球に近い小さな小惑星の多くは「超高速回転」",
+   "summary": "地球に近づく小さな小惑星の多くが、想像よりはるかに速く自転していることが分かりました。ゆっくり漂う岩のかたまりというイメージとは違う姿です。",
+   "sources": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "生命",
+   "region": "world",
+   "title": "2万3000年前にフランスに葬られた女性、シベリア系のDNAを持っていた",
+   "summary": "最終氷期の最も寒い時期に現在のフランスに埋葬された女性のDNAから、シベリアにつながる祖先の痕跡が見つかりました。氷河期にも遠く離れた地域の人々がつながっていたことを示します。",
+   "sources": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-woman-france-years-siberian-dna.html"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "物理",
+   "region": "world",
+   "title": "磁気メモリーの書き換えに「基本ルール」　物理学者が発見",
+   "summary": "AIやビッグデータで記憶装置の需要が増えるなか、磁石の向きで情報を記録する磁気メモリーの切り替えに関わる基本的な法則が見つかりました。より省エネで速いメモリーの設計に役立つと期待されます。",
+   "sources": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-physicists-uncover-fundamental-magnetic-memory.html"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "生命",
+   "region": "world",
+   "title": "クマムシ、火星でも1000年以上生き延びる可能性",
+   "summary": "極限環境に強い微小な生き物クマムシが、条件しだいで火星で1000年以上生き延びられる可能性があるとの研究が出ました。探査機に付いた生物が火星を汚染しないよう対策を考えるうえでも重要です。",
+   "sources": [
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "地球",
+   "region": "world",
+   "title": "2026年の記録的な暑さと嵐、エルニーニョだけでは説明できない",
+   "summary": "2026年11月に地球の気温は警戒すべき水準を超えました。今年の異常な暑さや嵐はエルニーニョ現象だけが原因ではない、と研究者が分析しています。ペルーの土砂崩れやエクアドルの洪水など、中南米でも被害が続いています。",
+   "sources": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-drove-extraordinary-storms-el-nio.html"
+    },
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "宇宙",
+   "region": "world",
+   "title": "今年最後の満月は8年ぶりの近さ　クリスマスイブ前に「スーパームーン」",
+   "summary": "今年最後の満月は、ここ8年で最も地球に近い満月になり、大きく明るく見えます。12月24日に向けて夜空で楽しめます。",
+   "sources": [
+    {
+     "name": "The Guardian World",
+     "url": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "hot": true,
+   "title": "ノジマ、モバイル会員など最大1848万件の情報漏えい　トーハンの通販も約300万人",
+   "summary": "家電量販のノジマは、社内のデータ分析用システムが不正アクセスを受け、モバイル会員のメールアドレスや生年月日など最大1848万件が漏えいしたと発表しました。出版取次大手トーハンも、書籍通販サイトの会員約300万人の情報が漏えいした可能性があるとしています。",
+   "sources": [
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/"
+    },
+    {
+     "name": "NHK 経済",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94297"
+    },
+    {
+     "name": "NHK 経済",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261203de85590"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "ドンキの電子マネー「majica」で約75万件漏えい　エムスリーは海外子会社から",
+   "summary": "ドン・キホーテなどを展開するPPIHは、グループ会社の電子マネー「majica」のサーバーが不正アクセスを受け、約75万件の顧客情報が漏れたと発表しました。一部には銀行口座やクレジットカードの番号も含まれます。医療情報サービスのエムスリーも海外子会社のシステムから個人情報が漏えいしました。",
+   "sources": [
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004204/"
+    },
+    {
+     "name": "NHK 経済",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94293"
+    },
+    {
+     "name": "NHK 経済",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93980"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "えきねっと、ファミマ、メルカリも　不正アクセスと設定ミスが止まらない",
+   "summary": "JR東日本の「えきねっと」でJRE ID約1万3000人分が漏えいし、一時ログインを止めました。ファミリーマートの店頭印刷サービスでは印刷データ36万件あまり、メルカリではAPIの設定ミスで7216人分の顧客情報が流出したおそれがあります。",
+   "sources": [
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004203/"
+    },
+    {
+     "name": "NHK 科学・文化",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93975"
+    },
+    {
+     "name": "NHK 経済",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93978"
+    },
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "カバヤ食品、サイバー攻撃で全商品の出荷を停止",
+   "summary": "岡山市の菓子メーカー、カバヤ食品は、社内のサーバーが不正アクセスを受け、製品の出荷業務などを止めていると発表しました。",
+   "sources": [
+    {
+     "name": "NHK 経済",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de94095"
+    },
+    {
+     "name": "Yahoo!ニュース 経済",
+     "url": "https://news.yahoo.co.jp/pickup/6606749?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "ニデック、冷蔵庫の製氷機向け部品に基準超えの化学物質　対象は最大2230万台",
+   "summary": "電子部品大手のニデックは、家電メーカーに納めた冷蔵庫の製氷機用給水ポンプの部品の一部に、法律の基準値を超える化学物質が含まれていたと発表しました。対象の冷蔵庫は最大2230万台にのぼるとされます。",
+   "sources": [
+    {
+     "name": "NHK 経済",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de94015"
+    },
+    {
+     "name": "Yahoo!ニュース 経済",
+     "url": "https://news.yahoo.co.jp/pickup/6606756?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "hot": true,
+   "title": "米商務省、AI関連の日本企業3社を輸出規制の対象に",
+   "summary": "米商務省は、先端半導体の流出に関わったなどとして、AI関連事業を手がける日本企業3社を含む47の法人・個人を輸出規制リストに加えました。",
+   "point": "対象になると、米国製の技術や部品を使った製品を取引するのに米政府の許可が必要になります。台湾の鴻海でもNVIDIA製チップの横流し疑惑が出ており、AI半導体の流れへの監視が強まっています。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94380"
+    },
+    {
+     "name": "Yahoo!ニュース 国際",
+     "url": "https://news.yahoo.co.jp/pickup/6606849?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "パーク24、情報漏えいでの行政指導に異論　「脆弱性対応の評価が違う」",
+   "summary": "パーク24は、カーシェア「タイムズカー」の個人情報漏えいをめぐる個人情報保護委員会の行政指導に異論を表明しました。委員会は同社が脆弱性を知りながら直さなかったと指摘していますが、同社は評価が違うとしています。",
+   "sources": [
+    {
+     "name": "日経クロステック",
+     "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12237/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "jp",
+   "title": "全トヨタ労連、7年ぶりに具体的なベア要求水準　物価分2.5%が最低ライン",
+   "summary": "トヨタ自動車とグループ各社の労組でつくる全トヨタ労連は、来年の春闘方針案で7年ぶりにベースアップ相当分の具体的な要求水準を示しました。物価上昇分の2.5%を最低限のラインとしています。",
+   "sources": [
+    {
+     "name": "NHK 経済",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de94006"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "jp",
+   "title": "利上げでも円安止まらず1ドル161円台　住宅ローンを抱える人にも影響",
+   "summary": "日銀が政策金利を1.5%に上げたあとも、米国の金利の高さから円は売られ、ニューヨーク市場で一時1ドル161円台まで下がりました。住宅購入者からは「想定外」との声も出ており、国は長期固定の住宅ローン「フラット35」の負担軽減策を順次実施します。",
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/19/economy/boj-ueda-japanese-economy-focus/"
+    },
+    {
+     "name": "Yahoo!ニュース 経済",
+     "url": "https://news.yahoo.co.jp/pickup/6606851?source=rss"
+    },
+    {
+     "name": "NHK 経済",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93745"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "jp",
+   "title": "パナソニックHD、2027年4月に3つの事業セクターへ再編",
+   "summary": "パナソニックホールディングスは投資家向け説明会で、2027年4月から事業を3つのセクターにまとめ直すと発表しました。コネクトや電材、空調などを束ねる部門では、2032年度に投下資本利益率10%を目指します。",
+   "sources": [
+    {
+     "name": "MONOist",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2612/19/news008.html"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "L.L.Beanが日本事業を終了へ　30年以上の歴史に幕",
+   "summary": "米アウトドアブランドのL.L.Beanが日本での事業から撤退すると発表し、長年の愛用者から惜しむ声が上がっています。",
+   "sources": [
+    {
+     "name": "東洋経済オンライン",
+     "url": "https://toyokeizai.net/articles/-/967725?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "jp",
+   "title": "北陸新幹線の新大阪延伸、来年度予算に「着工調整費」約6億円",
+   "summary": "北陸新幹線の新大阪までの延伸で、条件が整えばすぐ工事を始められるよう、政府は来年度予算案に「着工調整費」約6億円を盛り込みます。",
+   "sources": [
+    {
+     "name": "NHK 経済",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93932"
+    },
+    {
+     "name": "NHK 経済",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93744"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "title": "鴻海、NVIDIAチップの中国流出に関与した疑いで子会社の全従業員を解雇",
+   "summary": "台湾の電子機器受託生産大手、鴻海(フォックスコン)が、NVIDIA製半導体の香港・中国への横流しに子会社が関わった疑いで、その子会社の従業員を全員解雇しました。",
+   "sources": [
+    {
+     "name": "GIGAZINE",
+     "url": "https://gigazine.net/news/20261218-hon-hai-dismiss-subsidiary-employees/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "title": "パスワード管理の1Password、不正アクセスは「偽の採用面接」から　保管庫は無事",
+   "summary": "1Passwordを手がけるAgileBitsは、11月の不正アクセスの調査結果を公表しました。LinkedInでの偽の採用面接が発端で、盗まれたGitHubのトークンが悪用され一部顧客の氏名などが漏れましたが、パスワードの保管庫は流出していないとしています。",
+   "sources": [
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "title": "米医療ソフトAdvancedMD、6万5000の医療機関で停止　「セキュリティー上の懸念」",
+   "summary": "6万5000の医療提供者が使う米国の医療ソフトAdvancedMDが、セキュリティー上の懸念からサービスを止め、2日目に入りました。カルテや電子処方箋が使えなくなっています。英BBCは、ここ2か月でハッキングが爆発的に増えていると伝えています。",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+    },
+    {
+     "name": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "title": "Appleの特許訴訟、賠償1億1070万ドルが「2ドル」に",
+   "summary": "無線通信の特許侵害で約1億1070万ドルの賠償を命じられていたAppleについて、担当判事が評決を覆し、支払いはわずか2ドルとなりました。",
+   "sources": [
+    {
+     "name": "GIGAZINE",
+     "url": "https://gigazine.net/news/20261219-apple-us-judge-cut-patent-verdict-2/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "title": "人材と技術だけ買う「逆アクハイヤー」も独禁法の審査対象に　米当局",
+   "summary": "米連邦取引委員会(FTC)と司法省は、会社を丸ごと買わずに人材と技術だけを取り込む「逆アクハイヤー」も、独占禁止法の審査を受ける必要があるとの考えを示しました。AI企業の間で増えている手法です。",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "title": "英国の建設会社がカルテル　学校や病院の工事で入札を談合",
+   "summary": "英国の競争当局は、建設業界の違法なカルテルが公共工事の入札で談合し、学校や病院の工事代金を高くしていたと発表しました。",
+   "sources": [
+    {
+     "name": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ]
+}
