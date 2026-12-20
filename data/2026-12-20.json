@@ -1,0 +1,921 @@
+{
+ "date": "2026-12-20",
+ "updated": "2026-12-20 11:30",
+ "digest": [
+  "工学：ルネサスが米PLMソフトのArasを約3645億円で買収へ、阪大と東海理化はEVを無線充電パッドへ誤差2mm台で誘導する技術",
+  "政治：防衛費は過去最大の13兆円超の見通し、定数削減法案は会期末まで実質2日で再延長論も",
+  "企業：日銀は年3回目の利上げでも次の一手に悩む、AI利用料の膨張が企業の新しい悩みに"
+ ],
+ "items": [
+  {
+   "cat": "tech",
+   "tag": "半導体",
+   "region": "jp",
+   "hot": true,
+   "title": "ルネサス、米Arasを約3645億円で買収へ　設計ソフトの品ぞろえを強化",
+   "summary": "ルネサス エレクトロニクスは12月18日、製品の設計データや部品情報を一元管理するPLMソフトの米Aras(アラス)を買収すると発表しました。買収額は22億5000万ドル(約3645億円)で、Arasを持つ米投資会社GI Partnersから子会社を通じて買います。",
+   "point": "ルネサスは2024年に回路基板設計ソフトのAltiumも買収しています。チップを売るだけでなく、客が製品を設計・管理する道具まで押さえて「ソフトでも稼ぐ半導体会社」を目指す動きです。",
+   "sources": [
+    {
+     "name": "MONOist",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2612/19/news008.html"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "モビリティ",
+   "region": "jp",
+   "hot": true,
+   "title": "EVを無線充電パッドの真上へ　阪大と東海理化、電波で誤差2.32mmの駐車誘導",
+   "summary": "大阪大学の研究者が東海理化と共同で、UWB(超広帯域無線)の電波を使ってEVを無線充電パッドの上へ正確に導く駐車システムを開発しました。縮小模型を使った実験では、200回の測定で位置ずれは平均2.32mmでした。実車や屋外での試験はこれからです。",
+   "point": "無線充電はコイル同士の位置がずれると効率が大きく落ちます。運転の腕に頼らず電波でミリ単位に合わせられれば、ケーブルなしで「停めるだけで充電」に近づきます。",
+   "sources": [
+    {
+     "name": "New Atlas",
+     "url": "https://newatlas.com/automotive/osaka-tokai-rika-radio-parking-guide-wireless-charging/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "jp",
+   "title": "駅の点検をゲームで　東京メトロ、位置情報ゲームで照明や看板を利用客がチェック",
+   "summary": "東京メトロは11月から、電柱やマンホールを撮影するとポイントがもらえる位置情報ゲーム「PicTree(ピクトレ)」を使い、利用客に駅の照明や案内看板を撮ってもらう点検の実証実験をしています。作業員の人手不足を背景に、インフラ維持に役立つかを確かめます。JR東日本も秋田県の男鹿線8駅で同じような実験をしました。",
+   "point": "たくさんの人が撮った写真を集めて設備の異常を見つける「クラウドソーシング点検」です。人が足りない分を、ゲームの楽しさで補う発想です。",
+   "sources": [
+    {
+     "name": "Yahoo!ニュース(ITmedia)",
+     "url": "https://news.yahoo.co.jp/pickup/6606904?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "製造",
+   "region": "jp",
+   "title": "冬のうちに種まき　担い手不足のコメ作りに新しい技術が広がる",
+   "summary": "コメの生産現場で、早い時期に種をまくなど、手間を減らす新しい技術が広がっていると朝日新聞が伝えています。背景には農業の担い手不足があります。",
+   "sources": [
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVDJ3175VDJUOHB00BM.html?ref=rss"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "world",
+   "title": "シュレッダーの紙くずをAIが20分で復元？　米学生の実験動画が話題",
+   "summary": "米スタンフォード大学の学生でAI研究者の人が、シュレッダーで細断した文書4枚を最新のAIで20分で復元する動画を公開し、3日で5300万回以上見られました。成功は本人の報告によるものです。より細かく切るシュレッダーでも、高解像度のスキャナーと時間があれば復元できるとしています。",
+   "point": "細長い紙片の切り口や文字の続きをAIが照合してパズルのように並べ直します。「細断すれば安全」という前提を見直すきっかけになりそうです。",
+   "sources": [
+    {
+     "name": "Yahoo!ニュース(ANN)",
+     "url": "https://news.yahoo.co.jp/pickup/6606810?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "jp",
+   "title": "核のごみの最終処分場、なぜ決まらない？　地震・火山国と行き詰まる核燃サイクル",
+   "summary": "原発の使用済み燃料から出る高レベル放射性廃棄物(核のごみ)を地下深くに埋める「地層処分」について、東洋経済が課題を整理しています。地震や火山の多い日本で本当に安全か、さらに核燃料サイクルの行き詰まりという問題も重なり、八方ふさがりの状態だと伝えています。",
+   "sources": [
+    {
+     "name": "東洋経済オンライン",
+     "url": "https://toyokeizai.net/articles/-/967779?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "モビリティ",
+   "region": "jp",
+   "title": "テスラ「モデル3」を自分で車検に　初めてのユーザー車検で求められた操作とは",
+   "summary": "納車から5年のModel 3で2回目の車検を迎えた筆者が、運輸支局に自分で車を持ち込む「ユーザー車検」に初挑戦した体験記です。予約や書類の準備、約1時間の行列、検査レーンで必要になったテスラならではの操作などを紹介しています。",
+   "sources": [
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004201/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ガジェット",
+   "region": "jp",
+   "title": "翻訳アプリは海外取材で使えるか　英語が苦手な記者が試した",
+   "summary": "英語が苦手な記者が、翻訳アプリを頼りに海外取材に挑み、どこまで実用になるかを確かめた記事です。",
+   "sources": [
+    {
+     "name": "毎日新聞",
+     "url": "https://mainichi.jp/articles/20261218/k00/00m/040/101000c"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "製造",
+   "region": "jp",
+   "title": "世界に広がったQRコード、発想の原点は囲碁と父の教え",
+   "summary": "いまや世界中で使われるQRコードについて、その原点に囲碁と「損して得取れ」という父の教えがあったという開発の背景を毎日新聞が紹介しています。",
+   "point": "QRコードは日本生まれの技術です。特許を持ちながら自由に使えるようにしたことが、世界標準になった大きな理由とされています。",
+   "sources": [
+    {
+     "name": "毎日新聞",
+     "url": "https://mainichi.jp/articles/20261217/k00/00m/200/107000c"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "world",
+   "title": "Anthropic、次の「Claude Opus」でAIの事前学習の研究を制限　「競争つぶし」と批判も",
+   "summary": "Anthropicは、次期Claude Opusで大規模言語モデルの事前学習に関する研究への利用をブロックすると発表しました。ブロックされた利用者には通知し、旧モデルで作業を続ける道を残します。社内の研究用モデルは対象外です。安全と開発ペースの抑制を理由にしていますが、SNSや米政府側から反競争的だという批判が出ています。",
+   "point": "強いAIが次のAIの開発を加速させる「自己改良」の流れを、提供側がどこまで止めるべきかという新しい論点です。",
+   "sources": [
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "world",
+   "title": "グーグルDeepMindの安全性研究リーダーが退社　「AI版チェルノブイリ」を警告",
+   "summary": "Google DeepMindでAIの内部の働きを解き明かすチームを率いたニール・ナンダ氏が退社しました。AIの高度化に安全研究や推論の監視が追いつかないと指摘し、業界全体で開発のペースを落とすよう訴えています。今後はAIのリスクを評価する非営利団体METRに加わります。",
+   "sources": [
+    {
+     "name": "ITmedia NEWS",
+     "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "AI",
+   "region": "world",
+   "title": "米航空管制にAI、現場は「混乱」　FAAの管制官が内部告発",
+   "summary": "米連邦航空局(FAA)の航空管制官が、AIツール「SMART」の性急な導入で同僚が混乱し苛立っていると告発しました。議会への資料では、この秋に複数の場面でSMARTの提案が現場の専門家の判断と食い違ったとされています。FAA長官は管制業務の一部をAIに任せる体制を進めていると報じられています。",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ロボット",
+   "region": "world",
+   "title": "安全機能を担う「フィジカルAI」に初の認証　英Oxaの自動運転トラクター",
+   "summary": "英Oxaの自動運転ソフト「NexSys」が、EUの新しい機械規則のもとで、安全機能を担うフィジカルAIとして初めてTÜV SÜDの認証を受けました。対象は港などで使うTerberg製の自動運転ターミナルトラクターで、車載AIが周囲の認識や衝突回避を担います。",
+   "point": "AIの判断は中身が見えにくく、安全規格で認めるのが難しいとされてきました。第三者機関のお墨付きは、工場や物流でのAI機械の普及を後押しします。",
+   "sources": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ドローン",
+   "region": "world",
+   "title": "アマゾン、ドローン配送のZiplineと提携　30分配送「Amazon Now」に",
+   "summary": "アマゾンは12月18日、ドローン配送のZiplineと、主に2027年に始める予定の30分配送サービス「Amazon Now」向けに米国全土でドローン配送を行う契約を結びました。",
+   "sources": [
+    {
+     "name": "GIGAZINE",
+     "url": "https://gigazine.net/news/20261220-amazon-zipline-sign-agreement-drone-delivery/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "world",
+   "title": "核融合発電、2030年代半ばにも初発電　米研究所長「AIで設計が数日に」",
+   "summary": "米プリンストン・プラズマ物理研究所の所長が、核融合での初の発電は2030年代半ばにも実現し、今世紀半ばには普及し始めるとの見通しを示しました。AIやデジタルツインの活用で、以前は1年近くかかった装置の設計案の検討が数日で済むようになったといいます。球状の実験装置「NSTX-U」で来春から本格的な実験を始めます。",
+   "point": "デジタルツインはコンピューター上に装置の「双子」を作って試す方法です。実物を作り直さずに何度も試せるため、開発の速度が上がります。",
+   "sources": [
+    {
+     "name": "時事通信",
+     "url": "https://www.jiji.com/jc/article?k=2026121900400&g=int&m=rss"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "モビリティ",
+   "region": "world",
+   "title": "BMW、またガソリン車を1車種廃止　新世代EV「ノイエ・クラッセ」へ",
+   "summary": "BMWは2027年モデルで2シリーズクーペの230iをやめ、入門モデルはM240iになります。新世代「ノイエ・クラッセ」の最初のモデルiX3は、従来より航続距離が最大30%伸び、急速充電も改善したとBMWは説明しています。2027年型iX5の上位版は最大460kWで充電でき、10%から80%まで22分とされます。",
+   "sources": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "新エネルギー",
+   "region": "world",
+   "title": "街灯がEV充電器に　米コネチカット州の9つの町で",
+   "summary": "米コネチカット州の9つの自治体で、街灯の柱がEVの充電器を兼ねるようになりました。",
+   "point": "街灯にはもともと電線が来ているので、新しく配線工事をせずに路上の充電場所を増やせます。車庫のない集合住宅の住民に役立つ方法です。",
+   "sources": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/18/connecticut-just-turned-its-lampposts-into-ev-chargers/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "モビリティ",
+   "region": "world",
+   "title": "10年後、EVはガソリン車より最大2900ドル安く　補助金なしでも",
+   "summary": "新しい研究によると、10年後にはEVが同等のガソリン車より最大2900ドル安く買えるようになる可能性があります。補助金や税控除を含めない計算で、燃料代や整備費の節約はさらに別です。",
+   "sources": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "宇宙",
+   "region": "world",
+   "title": "欧州宇宙機関が戦略を転換　有人宇宙船の研究や日本との月面計画に予算",
+   "summary": "欧州宇宙機関(ESA)の23加盟国は12月15日、欧州の宇宙探査を強める決議を全会一致で採択しました。既存の資金から2億6000万ユーロを振り替え、有人宇宙船の研究に1億ユーロ、日本との「Luna Bridge」を含むロボットによる月面活動に1億ユーロ、オリオン宇宙船用の欧州サービスモジュールに6000万ユーロを充てます。",
+   "sources": [
+    {
+     "name": "New Atlas",
+     "url": "https://newatlas.com/space-systems/esa-vote-modernize-space-strategy/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ガジェット",
+   "region": "world",
+   "title": "食べ物の傷みを貼って調べるセンサー　米カルテックと韓国・成均館大",
+   "summary": "米カルテックと韓国・成均館大学の研究チームが、食品に触れるだけで安全性を調べられるウエハーほどの大きさのセンサーパッチ「FOOD」を開発し、Nature Foodに発表しました。機械学習と組み合わせて腐敗を見分け、ポンプのいらない微小な流路を備えています。",
+   "point": "汚染された食品で年に約8億6600万人が病気になるというWHOのデータもあり、現場ですぐ測れる安価なセンサーは食品安全の道具になります。",
+   "sources": [
+    {
+     "name": "New Atlas",
+     "url": "https://newatlas.com/good-thinking/tiny-sensor-detects-spoiled-food-on-the-spot/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "ガジェット",
+   "region": "world",
+   "title": "テレビの性能テストで「ずる」？　LGなど各社のファームウェアに検証サイトの名前",
+   "summary": "製品テストサイトRtingsは、サムスン、ハイセンス、TCL、LGなど複数社のテレビのファームウェアの中に、同サイトの名前や測定に関する記述が何か所もあるのを見つけたと動画で伝えました。The Vergeは、LGがベンチマークで不正をしようとしたように見えると報じています。",
+   "point": "テストの条件を検知したときだけ画質を良く見せる仕組みなら、かつての自動車の排ガス不正と同じ構図になります。",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "tag": "半導体",
+   "region": "world",
+   "title": "トランプ氏、台湾製の半導体を「中国製」と呼ぶ",
+   "summary": "トランプ米大統領が台湾で作られた半導体を「中国製」と表現しました。米国の政策は台湾を中国の一部とする中国の立場を「認識」はしていますが、支持はしていません。",
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/19/tech/trump-labels-taiwan-chips-china/"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "hot": true,
+   "title": "2027年度の防衛予算、過去最大の13兆円超の見通し　海自に無人機専門部隊",
+   "summary": "政府が年内にまとめる2027年度の防衛省予算案の全体像が分かりました。海上自衛隊に無人機を専門に運用する部隊を新しく作り、ミサイル発射装置(VLS)を積む潜水艦の準備にも取りかかります。規模は2026年度当初の約9兆円から大きく増え、米軍再編経費などを含めて過去最大の13兆円超になる見通しです。",
+   "sources": [
+    {
+     "name": "Yahoo!ニュース(共同通信)",
+     "url": "https://news.yahoo.co.jp/pickup/6606877?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "定数削減法案、会期末まで審議は実質2日　参院審議の月曜開始も見送り、再延長論も",
+   "summary": "国会の会期末は23日で、与党は衆院の定数を減らす法案の成立をめざしていますが、審議に使えるのは実質2日しかありません。自民党は22日(月)に参院で審議を始める案を取り下げました。野党は陸自隊員の死亡事件で首相や防衛相への追及を強める構えで、会期の再延長も取りざたされています。",
+   "sources": [
+    {
+     "name": "時事通信",
+     "url": "https://www.jiji.com/jc/article?k=2026121900403&g=pol&m=rss"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/politics/upper-house-debates-seat-cut-bill/"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "hot": true,
+   "title": "陸自「私的訓練」死亡事件、陸自トップは防衛相に直接報告せず　文民統制に疑問",
+   "summary": "陸自の3等陸尉が私的な「訓練」に参加した後に死亡した事件で、陸上幕僚長は約2カ月半、小泉防衛相に直接報告していなかったことが分かりました。防衛相への3回の報告はいずれも担当部署から秘書官経由のメールでした。逮捕された元自衛官らが暴行を撮影・中継していた疑いや、「けがをしても主催者は責任を負わない」という念書を出させていたことも報じられています。",
+   "point": "自衛隊を政治(文民)がきちんと管理する「文民統制」は、重要な情報が大臣に届いてこそ成り立ちます。",
+   "sources": [
+    {
+     "name": "時事通信",
+     "url": "https://www.jiji.com/jc/article?k=2026121900409&g=soc&m=rss"
+    },
+    {
+     "name": "時事通信",
+     "url": "https://www.jiji.com/jc/article?k=2026121900177&g=soc&m=rss"
+    },
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94391"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "新しい安保3文書、米国務省が「前向きな一歩」と歓迎",
+   "summary": "政府が新しい安全保障関連の3文書を決めたことについて、米国務省は19日、日米同盟を強める前向きな一歩だとして歓迎する声明を出しました。一方、国内では決定の翌日に各地で抗議の声も上がりました。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261220de94455"
+    },
+    {
+     "name": "時事通信",
+     "url": "https://www.jiji.com/jc/article?k=2026122000147&g=pol&m=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "東京の法人税収約4800億円を地方へ　与党税制大綱、統一選にらみ「地方重視」",
+   "summary": "自民党と日本維新の会が18日に決めた2027年度の与党税制改正大綱に、東京都の法人事業税収のうち約4800億円を地方に配り直す措置が入りました。国税にして地方に配る割合を約30%から約52%に引き上げます。来春の統一地方選を意識した地方重視の姿勢だという見方が出ています。",
+   "sources": [
+    {
+     "name": "時事通信",
+     "url": "https://www.jiji.com/jc/article?k=2026121900404&g=pol&m=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "福島第一の廃炉を地元の経済発展に　政府が新たな政策パッケージへ",
+   "summary": "政府は、福島第一原発の廃炉作業を地元の経済発展につなげるため、近く関係閣僚の会議を開いて新しい政策パッケージの議論を始める方針を固めました。廃炉作業向けのロボットなど、地元企業の参入も視野に入れています。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94414"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "福島の除染土、秋田市の国の庁舎で再生利用の工事",
+   "summary": "福島第一原発の事故後に除染で取り除いた土を再生利用する工事が19日、秋田市の国の出先機関が入る合同庁舎で行われました。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94281"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "生活保護の申請、5年で16%増え約26万件",
+   "summary": "2024年度の生活保護の申請件数は25万9517件で、5年前より16.4%増え、5年続けて増えました。20の政令市のうち18市で増え、30%以上増えた自治体もあります。受給者の半分は高齢者です。",
+   "sources": [
+    {
+     "name": "Yahoo!ニュース(共同通信)",
+     "url": "https://news.yahoo.co.jp/pickup/6606884?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "高齢者の医療費3割負担、対象を広げる4つの案　厚労省が検討",
+   "summary": "厚生労働省は、高齢者の医療費の窓口負担が3割になる所得の基準について、4つの案を検討しています。基準を下げて、3割を払う人を増やす方向です。",
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/science-health/income-threshold-elderly-medical-costs/"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "日本と中央アジア5カ国の法相が初会合　「法の支配」の維持で一致",
+   "summary": "日本と中央アジア5カ国の法務大臣らによる初めての会合が東京で開かれ、法務・司法の協力を深めて、法の支配や基本的人権の尊重といった共通の価値を守ることで一致しました。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94294"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "中国の「認知戦」、標的は沖縄　日本の分断を狙い中国製AIにもリスク",
+   "summary": "中国が情報操作で日本社会の分断を狙う「認知戦」を仕掛けており、沖縄が標的になっていると朝日新聞が伝えています。中国製AIの利用もリスクになりうると指摘しています。",
+   "sources": [
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVCW2TZ4VCWULFA023M.html?ref=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "日本",
+   "region": "jp",
+   "title": "佐賀県知事選がきょう投開票　現職と新顔の一騎打ち",
+   "summary": "佐賀県知事選が20日に投開票されます。現職と新人の一騎打ちで、期日前投票は20%を超えました。",
+   "sources": [
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVDM3TJJVDMTTHB00LM.html?ref=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "米国",
+   "region": "world",
+   "title": "米キューバの緊張高まる　トランプ氏「転覆以外にない」、キューバ大統領は「地上の地獄」と警告",
+   "summary": "トランプ米大統領がキューバの指導部に対し、体制の転覆以外に選択肢はないと露骨な圧力をかけました。キューバのディアスカネル大統領は、もし攻撃されれば「地上の地獄」になると警告しています。",
+   "sources": [
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVDM0J7HVDMUHBI00NM.html?ref=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "欧州",
+   "region": "world",
+   "title": "セルビアの軍需工場の爆発、「ロシアが関与」と米情報機関が判断　黒海では商船3隻に無人機攻撃",
+   "summary": "セルビアの軍需工場で起きた爆発について、米情報機関がロシアによる破壊工作と判断したと米メディアが報じました。また、ルーマニア沖の黒海で商船3隻が無人機に攻撃されて1人が行方不明になり、ルーマニア大統領はロシアの攻撃だと非難しています。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261220de94464"
+    },
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261220de94441"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "欧州",
+   "region": "world",
+   "title": "ウクライナの「鉄の将軍」ザルジニー氏が駐英大使を辞任　大統領選への意欲か",
+   "summary": "ウクライナ軍の元総司令官で人気の高いザルジニー氏が、駐英大使を辞めました。先月の世論調査ではゼレンスキー大統領の最大のライバルと示されており、大統領選に出る意欲があるとみられています。",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador"
+    },
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/pickup/6606779?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "中東",
+   "region": "world",
+   "title": "フーシ派、サウジの発電所を攻撃したと主張　紅海沿岸の港に避難呼びかけ",
+   "summary": "イエメンのフーシ派は、サウジアラビア南西部ジャザン地方の3つの発電所を攻撃したと主張し、紅海沿岸のサウジの港から避難するよう呼びかけました。サウジのエネルギー省は、変圧器が燃えて一部で一時停電したものの、けが人はいないとしています。",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "アジア",
+   "region": "world",
+   "title": "中国主導の「世界AI協力機構」が運営開始　王毅外相「安全の枠組みを共同で」",
+   "summary": "中国が主導して作ったAIの国際協力組織の運営が正式に始まりました。王毅外相は、AIの安全を守る枠組みなどを各国で一緒に作る必要があると訴えました。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261220de94443"
+    }
+   ]
+  },
+  {
+   "cat": "politics",
+   "tag": "アジア",
+   "region": "world",
+   "title": "北朝鮮、党の重要会議を開始　核戦力強化の追加措置を協議へ",
+   "summary": "北朝鮮の朝鮮労働党の中央委員会総会が、金正恩総書記の出席のもと18日に始まりました。核戦力の強化に向けた追加の措置などが話し合われる見込みです。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261219de94204"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "地球",
+   "region": "jp",
+   "hot": true,
+   "title": "北海道東方沖M7.4、「続けて起きる可能性」と地震調査委　1961年にも3日後に同規模",
+   "summary": "政府の地震調査委員会は19日に臨時会合を開き、委員長が「この地域は続発する可能性があるので注意してほしい」と呼びかけました。気象庁によると、1961年にも大きな地震の約3日後に同じくらいの地震が続いた例があります。専門家からはプレートの内部で起きた地震との見方も出ています。",
+   "sources": [
+    {
+     "name": "Yahoo!ニュース(共同通信)",
+     "url": "https://news.yahoo.co.jp/pickup/6606873?source=rss"
+    },
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/pickup/6606798?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "医療",
+   "region": "jp",
+   "title": "消毒用ウエットシートの抗ウイルス効果はいつまで続く？　京都府立医大が調べる",
+   "summary": "消毒用ウエットシートで拭いたあと、ウイルスを抑える効果がどのくらい続くのかを京都府立医科大学が調べました。",
+   "sources": [
+    {
+     "name": "毎日新聞",
+     "url": "https://mainichi.jp/articles/20261218/k00/00m/100/019000c"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "物理",
+   "region": "world",
+   "hot": true,
+   "title": "AIが数学の超難問を次々に証明？　ミレニアム懸賞問題とABC予想",
+   "summary": "11月にAnthropicの研究者がAIを使ってリーマン予想を解いたと発表するなど、AIが有名な数学の難問に挑む動きが相次いでいます。Phys.orgは「ミレニアム懸賞問題」とは何か、なぜ大事かを解説し、朝日新聞も日本の数学者が関わったABC予想を取り上げています。",
+   "point": "証明が正しいかどうかは、数学者による検証が欠かせません。AIの証明をどう確かめるかも新しい課題です。",
+   "sources": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html"
+    },
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVDJ3660VDJBNEH003M.html?ref=rss"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "宇宙",
+   "region": "world",
+   "title": "重力波、新たに100件　ブラックホール衝突の検出は合計490件に",
+   "summary": "米欧と日本のKAGRAによる国際共同研究(LIGO-Virgo-KAGRA)が、新しいカタログで重力波の信号を100件追加し、検出の合計は490件になりました。2023年5月から2025年11月の観測によるもので、太陽の約100倍以上の質量のブラックホールができた合体が8件ありました。",
+   "sources": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "宇宙",
+   "region": "world",
+   "title": "NASAの新しい宇宙望遠鏡「ローマン」、最初の画像を公開",
+   "summary": "NASAの新しい大型宇宙望遠鏡「ナンシー・グレース・ローマン宇宙望遠鏡」の最初の画像が12月7日に公開されました。明るい星の光を隠して周りを見る装置「コロナグラフ」も、うまく動いていると研究者は述べています。",
+   "sources": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "地球",
+   "region": "world",
+   "title": "船の燃料をきれいにしたら温暖化が進んだ？　影響は従来の推定より大きい",
+   "summary": "2020年に国際海事機関(IMO)が船の燃料の硫黄分を規制し、船からの二酸化硫黄は約80%減りました。ところが雲を明るくして日光を跳ね返す粒子も減り、新しいモデルではその温暖化効果が従来の推定の2〜3倍ほど大きいと見積もられました。",
+   "sources": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "医療",
+   "region": "world",
+   "title": "空気中のインフルエンザを光で知らせる検査　偶然の発見から",
+   "summary": "デンマークのオーフス大学のチームが、インフルエンザウイルスの酵素の働きで揮発性の分子を出させ、それを光として検出する方法を開発しました。スマートフォンで光を読み取れ、家庭用検査より感度が高いといいます。将来は教室や病院、家畜小屋の天井に付ける「煙感知器」のような使い方を想定しています。",
+   "sources": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "地球",
+   "region": "world",
+   "title": "東アジアで「猛暑のあとに豪雨」が増えている",
+   "summary": "猛暑の直後に大雨が続く「複合的な異常気象」が、東アジアですでに起きやすくなっているとの研究が出ました。223年に1回とされた規模の災害が、約10年に1回のペースで起きうるようになっているといいます。",
+   "sources": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-east-asia-heavy-rainfall.html"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "tag": "生命",
+   "region": "world",
+   "title": "コウモリの翼は「揚力」と「体温調節」の二刀流",
+   "summary": "コウモリの翼は飛ぶための揚力を生むだけでなく、熱の逃げ方を調節する役目も担っていることが研究で分かりました。寒いと動きが落ちる問題に、体のつくりで対応しているといいます。",
+   "sources": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-wings-duty-flight-generating-loss.html"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "jp",
+   "title": "企業のAI利用料がふくらむ　1人分で月90万円、機能を絞る会社も",
+   "summary": "生成AIの利用料が増えて、企業の悩みになっています。Sansanでは、ある社員のアカウントにひもづくAI利用料が月90万円に達し(30人以上が使っていた)、機能を絞って応答速度を落とし費用を下げました。企業向けは使った量に応じて払う仕組みが一般的で、OpenAIでは最上位モデルが軽量版の数百倍の料金になります。",
+   "point": "AIは「使い放題」ではなく、計算量に比例してお金がかかります。どの仕事にどの強さのモデルを使うか、の設計が新しいコスト管理になっています。",
+   "sources": [
+    {
+     "name": "Yahoo!ニュース(共同通信)",
+     "url": "https://news.yahoo.co.jp/pickup/6606856?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "jp",
+   "hot": true,
+   "title": "日銀、年3回目の利上げでも円安　米FRBとの間で次の一手に悩む",
+   "summary": "日銀は18日、物価が上ぶれするリスクに備えて今年3回目の利上げを決めましたが、円は1ドル161円台に下がりました。3カ月ごとに利上げしてきたペースをいつ緩めるか、強気のFRBと円安の間で難しい判断が続きます。住宅を買ったばかりの人からは「想定外」との声も出ています。",
+   "sources": [
+    {
+     "name": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de94093"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/19/economy/boj-ueda-japanese-economy-focus/"
+    },
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/pickup/6606851?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "jp",
+   "title": "三菱商事・中西社長「磨いて稼ぎ、そのお金で次の産業を」　後任に求めるのは先を読む力",
+   "summary": "業績が好調な三菱商事の中西勝也社長が東洋経済のインタビューに答え、既存事業の稼ぐ力を磨き、その資金で次の産業を育てる成長モデルについて語りました。後任には先を読む力を求めるとしています。",
+   "sources": [
+    {
+     "name": "東洋経済オンライン",
+     "url": "https://toyokeizai.net/articles/-/967816?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "jp",
+   "title": "MIXIが復調　「mixi」「モンスト」の次の柱は",
+   "summary": "MIXIの業績が持ち直しています。SNSの「mixi」やゲーム「モンスト」に続く次の柱を何にするかが焦点です。",
+   "sources": [
+    {
+     "name": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/pickup/6606900?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "jp",
+   "title": "姫路独協大の譲渡交渉、相手側の男性が現金と接待で4億円要求　報告書の改変も",
+   "summary": "経営難の姫路独協大学の譲渡交渉で、相手側にいた男性が現金や接待を含め4億円を求めていたと朝日新聞が報じています。第三者委員会は現金・接待のほか、報告書の改変も認定しました。経営が苦しい大学ほど譲渡先の選択肢が狭まる現実が浮かんでいます。",
+   "sources": [
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVDD3FGQVDDPTIL00YM.html?ref=rss"
+    },
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVDD3R4TVDDPTIL00FM.html?ref=rss"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "jp",
+   "title": "ふるさと納税、川崎市や世田谷区は「赤字」100億円超",
+   "summary": "ふるさと納税で住民の税金が他の自治体へ流れ、川崎市や東京都世田谷区では差し引きの赤字が100億円を超えています。自治体どうしの財源の奪い合いが続いています。",
+   "sources": [
+    {
+     "name": "朝日新聞",
+     "url": "http://www.asahi.com/articles/ASVDJ365WVDJULFA00BM.html?ref=rss"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "jp",
+   "title": "2026年のヒット番付、横綱は「ちいかわ」と「ホルムズショック」",
+   "summary": "その年のヒット商品を相撲の番付にたとえるランキングで、2026年は「ちいかわ」と、中東のホルムズ海峡をめぐる混乱による「ホルムズショック」が上位に入りました。物価上昇への不安を映す傾向も見られます。",
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/life/2026/12/19/lifestyle/hit-products-2026-chiikawa-hormuz-banzuke-nikkei/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "jp",
+   "title": "忘年会は昼に　物価高で「ランチ忘年会」広がる",
+   "summary": "物価高や働き方の変化で、忘年会を夜でなく昼に開く会社が増えています。都内の企業が使ったしゃぶしゃぶ店の昼の宴会コースは飲み放題付き2時間で税込5000円からと、夜の定番コースより約3500円安いといいます。",
+   "sources": [
+    {
+     "name": "Yahoo!ニュース(ANN)",
+     "url": "https://news.yahoo.co.jp/pickup/6606837?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "jp",
+   "title": "働く60代の不安　高齢者世帯の所得は全体より178万円少なく",
+   "summary": "清掃の仕事だけでは暮らせずスキマバイトを組み合わせる60代の例を読売新聞が伝えています。国の調査では高齢者世帯の所得の中央値は273万円で、全世帯より178万円少なく、65歳を過ぎても働く人は男性で34.5%、女性で19.6%います。",
+   "sources": [
+    {
+     "name": "Yahoo!ニュース(読売新聞)",
+     "url": "https://news.yahoo.co.jp/pickup/6606867?source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "jp",
+   "title": "デロイト トーマツ、管理部門を豊洲の新オフィスへ　「出社回帰ではない」",
+   "summary": "デロイト トーマツはコーポレート部門を東京・豊洲に移します。週2日出社の働き方はそのままに、社員どうしの対話や交流が生まれるようにオフィスを設計し、「攻めるコーポレート」への転換を狙っています。",
+   "sources": [
+    {
+     "name": "ITmedia ビジネス",
+     "url": "https://www.itmedia.co.jp/business/articles/2612/19/news006.html"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "hot": true,
+   "title": "AIで攻撃するハッカーが急増、セキュリティー企業は「手いっぱい」　豪州でも被害相次ぐ",
+   "summary": "AIが攻撃を指揮するようなハッキングの波で、セキュリティー企業が対応しきれなくなっていると英ガーディアンが伝えています。オーストラリアでは内務省やスーパーのAldi、Kmartなどがサイバー攻撃の影響を受け、さらなる攻撃に備えています。",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "title": "スペイン国鉄Renfeにサイバー攻撃、個人データ流出",
+   "summary": "スペインの鉄道会社Renfeがサイバー攻撃を受け、利用者の個人データが流出しました。影響人数は明らかにしていませんが、サイトの利用者に注意を呼びかけています。",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "事件・波乱",
+   "region": "world",
+   "title": "英資源大手アングロ・アメリカン、チリの銅山で流出事故　10日間の操業停止命令",
+   "summary": "チリの環境当局は、首都の東にあるアングロ・アメリカンの銅山で流出事故があったとして、10日間の操業停止を命じました。",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "成長",
+   "region": "world",
+   "title": "NVIDIA創業者の娘マディソン・フアン氏、社内で存在感",
+   "summary": "NVIDIAのジェンスン・フアンCEOの娘マディソン・フアン氏は、6年前の入社以来、同社の有力者になっています。父の評判の立て直し役としても注目されています。",
+   "sources": [
+    {
+     "name": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/business/2026/12/19/tech/nvidia-madison-huang/"
+    }
+   ]
+  },
+  {
+   "cat": "business",
+   "tag": "経済",
+   "region": "world",
+   "title": "ナイジェリアの全国送電網がまた停止",
+   "summary": "アフリカで最も人口が多く最大の産油国であるナイジェリアで、全国の送電網がまた止まり、停電が広がりました。",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss"
+    }
+   ]
+  }
+ ]
+}
