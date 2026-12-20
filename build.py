@@ -32,6 +32,12 @@ def check(issue, name):
                 errs.append(f"{where}: '{k}' が空")
         if not it.get("sources") or not all(s.get("url", "").startswith("http") for s in it["sources"]):
             errs.append(f"{where}: sources に URL が必要")
+        for f in it.get("facts", []):
+            if not (f.get("v") and f.get("l")):
+                errs.append(f"{where}: facts は {{\"v\": 数字, \"l\": 説明}} の形で")
+        for t in it.get("terms", []):
+            if not (t.get("w") and t.get("d")):
+                errs.append(f"{where}: terms は {{\"w\": 用語, \"d\": 解説}} の形で")
     return errs
 
 
@@ -46,7 +52,10 @@ def main():
         sys.exit(1)
     tpl = (HERE / "template.html").read_text(encoding="utf-8")
     data = json.dumps(issues, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    out = tpl.replace("/*__DATA__*/[]", data)
+    dump = lambda name: json.dumps(json.loads((HERE / "ref" / name).read_text(encoding="utf-8")), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    out = (tpl.replace("/*__DATA__*/[]", data)
+              .replace("/*__GLOSSARY__*/{}", dump("glossary.json"))
+              .replace("/*__MEDIA__*/[]", dump("media.json")))
     (HERE / "index.html").write_text(out, encoding="utf-8")
     latest = issues[0] if issues else {}
     counts = {c: sum(1 for it in latest.get("items", []) if it["cat"] == c) for c in ("tech", "politics", "science", "business")}

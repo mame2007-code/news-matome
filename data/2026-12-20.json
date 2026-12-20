@@ -20,6 +20,24 @@
      "name": "MONOist",
      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/19/news008.html"
     }
+   ],
+   "emoji": "🧩",
+   "lead": "半導体のルネサスが「設計を管理するソフト」の会社を買う",
+   "facts": [
+    {
+     "v": "約3645億円",
+     "l": "買収額"
+    },
+    {
+     "v": "2社目",
+     "l": "設計ソフト会社の買収(24年Altium)"
+    }
+   ],
+   "terms": [
+    {
+     "w": "Altium",
+     "d": "電子回路の基板を設計するソフトの会社。ルネサスが2024年に買収した。"
+    }
    ]
   },
   {
@@ -35,6 +53,18 @@
      "name": "New Atlas",
      "url": "https://newatlas.com/automotive/osaka-tokai-rika-radio-parking-guide-wireless-charging/"
     }
+   ],
+   "emoji": "🔌",
+   "lead": "電波でEVを充電パッドの真上へミリ単位で誘導",
+   "facts": [
+    {
+     "v": "2.32mm",
+     "l": "平均の位置ずれ"
+    },
+    {
+     "v": "200回",
+     "l": "模型での測定"
+    }
    ]
   },
   {
@@ -49,6 +79,14 @@
      "name": "Yahoo!ニュース(ITmedia)",
      "url": "https://news.yahoo.co.jp/pickup/6606904?source=rss"
     }
+   ],
+   "emoji": "🎮",
+   "lead": "利用客がゲーム感覚で駅の設備を撮影→点検に活用",
+   "terms": [
+    {
+     "w": "位置情報ゲーム",
+     "d": "スマホのGPSで現実の場所と連動して遊ぶゲーム。ポケモンGOなど。"
+    }
    ]
   },
   {
@@ -62,7 +100,9 @@
      "name": "朝日新聞",
      "url": "http://www.asahi.com/articles/ASVDJ3175VDJUOHB00BM.html?ref=rss"
     }
-   ]
+   ],
+   "emoji": "🌾",
+   "lead": "人手不足のコメ作りで、手間を減らす新技術が広がる"
   },
   {
    "cat": "tech",
@@ -75,6 +115,18 @@
     {
      "name": "Yahoo!ニュース(ANN)",
      "url": "https://news.yahoo.co.jp/pickup/6606810?source=rss"
+    }
+   ],
+   "emoji": "🧩",
+   "lead": "細断した紙をAIがパズルのように並べ直して復元",
+   "facts": [
+    {
+     "v": "20分",
+     "l": "文書4枚の復元"
+    },
+    {
+     "v": "5300万回超",
+     "l": "動画の再生回数"
     }
    ]
   },
@@ -89,6 +141,14 @@
      "name": "東洋経済オンライン",
      "url": "https://toyokeizai.net/articles/-/967779?utm_source=rss&utm_medium=http&utm_campaign=link_back"
     }
+   ],
+   "emoji": "☢️",
+   "lead": "原発のごみを地下深くに埋める場所が決まらない理由",
+   "terms": [
+    {
+     "w": "高レベル放射性廃棄物",
+     "d": "使用済み核燃料から出る、放射能がとても強いごみ。数万年単位の管理が必要。"
+    }
    ]
   },
   {
@@ -101,6 +161,20 @@
     {
      "name": "ITmedia NEWS",
      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004201/"
+    }
+   ],
+   "emoji": "🔧",
+   "lead": "テスラ車を自分で車検に通した体験記",
+   "facts": [
+    {
+     "v": "約1時間",
+     "l": "検査場の行列"
+    }
+   ],
+   "terms": [
+    {
+     "w": "ユーザー車検",
+     "d": "整備工場に頼まず、持ち主が自分で運輸支局に車を持ち込んで受ける車検。"
     }
    ]
   },
@@ -115,7 +189,9 @@
      "name": "毎日新聞",
      "url": "https://mainichi.jp/articles/20261218/k00/00m/040/101000c"
     }
-   ]
+   ],
+   "emoji": "🗣️",
+   "lead": "英語が苦手な記者が、翻訳アプリで海外取材を試した"
   },
   {
    "cat": "tech",
@@ -128,6 +204,14 @@
     {
      "name": "毎日新聞",
      "url": "https://mainichi.jp/articles/20261217/k00/00m/200/107000c"
+    }
+   ],
+   "emoji": "🔳",
+   "lead": "日本生まれのQRコードの原点は囲碁と父の教え",
+   "terms": [
+    {
+     "w": "特許",
+     "d": "発明した人に、一定期間その技術を独り占めできる権利を国が与える制度。"
     }
    ]
   },
@@ -147,7 +231,9 @@
      "name": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
     }
-   ]
+   ],
+   "emoji": "🚧",
+   "lead": "次のClaude Opusで「AIを作るための研究」への利用を制限"
   },
   {
    "cat": "tech",
@@ -159,6 +245,14 @@
     {
      "name": "ITmedia NEWS",
      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/"
+    }
+   ],
+   "emoji": "🚨",
+   "lead": "AIの安全研究者が「開発ペースを落とすべき」と退社",
+   "terms": [
+    {
+     "w": "METR",
+     "d": "高度なAIの危険な能力を評価するアメリカの非営利の研究団体。"
     }
    ]
   },
@@ -172,6 +266,18 @@
     {
      "name": "TechCrunch",
      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    }
+   ],
+   "emoji": "✈️",
+   "lead": "航空管制にAIを急いで入れ、現場の管制官が混乱",
+   "terms": [
+    {
+     "w": "FAA",
+     "d": "米連邦航空局。アメリカの空の安全や航空管制を担う政府機関。"
+    },
+    {
+     "w": "内部告発",
+     "d": "組織の中の人が、不正や危険を外部に知らせること。"
     }
    ]
   },
@@ -187,6 +293,18 @@
      "name": "Electrek",
      "url": "https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/"
     }
+   ],
+   "emoji": "🚜",
+   "lead": "安全を任されるAIに初めて第三者のお墨付き",
+   "terms": [
+    {
+     "w": "TÜV SÜD",
+     "d": "ドイツの検査・認証機関。製品が安全規格を満たすかを第三者として確かめる。"
+    },
+    {
+     "w": "ターミナルトラクター",
+     "d": "港や物流拠点でコンテナを載せた台車を引っぱる専用の車。"
+    }
    ]
   },
   {
@@ -199,6 +317,24 @@
     {
      "name": "GIGAZINE",
      "url": "https://gigazine.net/news/20261220-amazon-zipline-sign-agreement-drone-delivery/"
+    }
+   ],
+   "emoji": "📦",
+   "lead": "アマゾンが30分配送にドローンを使う",
+   "facts": [
+    {
+     "v": "30分",
+     "l": "配送の目標"
+    },
+    {
+     "v": "2027年",
+     "l": "主な開始時期"
+    }
+   ],
+   "terms": [
+    {
+     "w": "Zipline",
+     "d": "アメリカのドローン配送会社。アフリカでの医薬品配送で実績がある。"
     }
    ]
   },
@@ -214,6 +350,24 @@
      "name": "時事通信",
      "url": "https://www.jiji.com/jc/article?k=2026121900400&g=int&m=rss"
     }
+   ],
+   "emoji": "☀️",
+   "lead": "核融合で電気を作るのは2030年代半ばにも",
+   "facts": [
+    {
+     "v": "2030年代半ば",
+     "l": "初発電の見通し"
+    },
+    {
+     "v": "1年→数日",
+     "l": "AIで縮んだ設計時間"
+    }
+   ],
+   "terms": [
+    {
+     "w": "NSTX-U",
+     "d": "プリンストン・プラズマ物理研究所の、球のような形の核融合実験装置。"
+    }
    ]
   },
   {
@@ -226,6 +380,28 @@
     {
      "name": "Electrek",
      "url": "https://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/"
+    }
+   ],
+   "emoji": "🚙",
+   "lead": "BMWがガソリン車を減らし、次世代EVへ移る",
+   "facts": [
+    {
+     "v": "最大30%",
+     "l": "航続距離の伸び(iX3)"
+    },
+    {
+     "v": "22分",
+     "l": "10→80%の充電"
+    },
+    {
+     "v": "460kW",
+     "l": "最大充電出力"
+    }
+   ],
+   "terms": [
+    {
+     "w": "航続距離",
+     "d": "1回の充電(給油)で走れる距離。"
     }
    ]
   },
@@ -241,6 +417,14 @@
      "name": "Electrek",
      "url": "https://electrek.co/2026/12/18/connecticut-just-turned-its-lampposts-into-ev-chargers/"
     }
+   ],
+   "emoji": "💡",
+   "lead": "街灯の柱がそのままEVの充電スタンドに",
+   "facts": [
+    {
+     "v": "9",
+     "l": "導入した自治体"
+    }
    ]
   },
   {
@@ -254,6 +438,24 @@
      "name": "Electrek",
      "url": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/"
     }
+   ],
+   "emoji": "💰",
+   "lead": "10年後、EVは補助金なしでもガソリン車より安く",
+   "facts": [
+    {
+     "v": "最大2900ドル",
+     "l": "EVの方が安くなる額"
+    },
+    {
+     "v": "10年後",
+     "l": "見通し"
+    }
+   ],
+   "terms": [
+    {
+     "w": "税控除",
+     "d": "払う税金から一定額を差し引いて安くする仕組み。"
+    }
    ]
   },
   {
@@ -266,6 +468,28 @@
     {
      "name": "New Atlas",
      "url": "https://newatlas.com/space-systems/esa-vote-modernize-space-strategy/"
+    }
+   ],
+   "emoji": "🌕",
+   "lead": "欧州が有人宇宙船と日本との月面計画にお金を回す",
+   "facts": [
+    {
+     "v": "2.6億ユーロ",
+     "l": "振り替える予算"
+    },
+    {
+     "v": "1億ユーロ",
+     "l": "有人宇宙船の研究"
+    },
+    {
+     "v": "1億ユーロ",
+     "l": "日本などとの月面活動"
+    }
+   ],
+   "terms": [
+    {
+     "w": "サービスモジュール",
+     "d": "宇宙船の後ろにつき、電力・推進・空気などを供給する部分。"
     }
    ]
   },
@@ -281,6 +505,20 @@
      "name": "New Atlas",
      "url": "https://newatlas.com/good-thinking/tiny-sensor-detects-spoiled-food-on-the-spot/"
     }
+   ],
+   "emoji": "🥫",
+   "lead": "食べ物に触れるだけで傷みが分かるシール型センサー",
+   "facts": [
+    {
+     "v": "約8.66億人",
+     "l": "汚染食品で病気になる人/年"
+    }
+   ],
+   "terms": [
+    {
+     "w": "Nature Food",
+     "d": "食べ物や農業の研究を載せる国際的な科学雑誌。"
+    }
    ]
   },
   {
@@ -295,6 +533,14 @@
      "name": "The Verge",
      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware"
     }
+   ],
+   "emoji": "📺",
+   "lead": "テレビがテストのときだけ良く見せていた？",
+   "terms": [
+    {
+     "w": "Rtings",
+     "d": "テレビや家電を独自に測定して評価するアメリカの製品テストサイト。"
+    }
    ]
   },
   {
@@ -308,7 +554,9 @@
      "name": "The Japan Times",
      "url": "https://www.japantimes.co.jp/business/2026/12/19/tech/trump-labels-taiwan-chips-china/"
     }
-   ]
+   ],
+   "emoji": "🗣️",
+   "lead": "トランプ氏が台湾製の半導体を「中国製」と発言"
   },
   {
    "cat": "politics",
@@ -321,6 +569,28 @@
     {
      "name": "Yahoo!ニュース(共同通信)",
      "url": "https://news.yahoo.co.jp/pickup/6606877?source=rss"
+    }
+   ],
+   "emoji": "🛡️",
+   "lead": "防衛予算が過去最大、無人機の専門部隊も",
+   "facts": [
+    {
+     "v": "13兆円超",
+     "l": "防衛予算の見通し"
+    },
+    {
+     "v": "約9兆円",
+     "l": "前年度当初"
+    }
+   ],
+   "terms": [
+    {
+     "w": "VLS",
+     "d": "垂直発射装置。ミサイルを真上に向けて発射する装置。"
+    },
+    {
+     "w": "米軍再編経費",
+     "d": "在日米軍の基地の移転などにかかる費用のうち日本が負担する分。"
     }
    ]
   },
@@ -338,6 +608,18 @@
     {
      "name": "The Japan Times",
      "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/politics/upper-house-debates-seat-cut-bill/"
+    }
+   ],
+   "emoji": "⏳",
+   "lead": "議員を減らす法案、国会が終わるまであと2日",
+   "facts": [
+    {
+     "v": "実質2日",
+     "l": "残りの審議日数"
+    },
+    {
+     "v": "23日",
+     "l": "会期末"
     }
    ]
   },
@@ -362,6 +644,20 @@
      "name": "NHK",
      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94391"
     }
+   ],
+   "emoji": "⚖️",
+   "lead": "隊員死亡事件、陸自トップが大臣に直接報告せず",
+   "facts": [
+    {
+     "v": "約2カ月半",
+     "l": "直接報告しなかった期間"
+    }
+   ],
+   "terms": [
+    {
+     "w": "3等陸尉",
+     "d": "陸上自衛隊の幹部の階級の一番下。少尉にあたる。"
+    }
    ]
   },
   {
@@ -379,6 +675,14 @@
      "name": "時事通信",
      "url": "https://www.jiji.com/jc/article?k=2026122000147&g=pol&m=rss"
     }
+   ],
+   "emoji": "🤝",
+   "lead": "新しい防衛の方針を、アメリカが歓迎",
+   "terms": [
+    {
+     "w": "国務省",
+     "d": "アメリカの外交を担当する省。日本の外務省にあたる。"
+    }
    ]
   },
   {
@@ -391,6 +695,18 @@
     {
      "name": "時事通信",
      "url": "https://www.jiji.com/jc/article?k=2026121900404&g=pol&m=rss"
+    }
+   ],
+   "emoji": "🗾",
+   "lead": "東京の税収を地方へ、配り直す割合を大幅アップ",
+   "facts": [
+    {
+     "v": "約4800億円",
+     "l": "地方へ回す額"
+    },
+    {
+     "v": "30%→52%",
+     "l": "配り直す割合"
     }
    ]
   },
@@ -405,7 +721,9 @@
      "name": "NHK",
      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94414"
     }
-   ]
+   ],
+   "emoji": "🏗️",
+   "lead": "福島第一の廃炉を地元の産業づくりにつなげる"
   },
   {
    "cat": "politics",
@@ -418,7 +736,9 @@
      "name": "NHK",
      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94281"
     }
-   ]
+   ],
+   "emoji": "🧱",
+   "lead": "福島の除染土を秋田の国の庁舎で再利用"
   },
   {
    "cat": "politics",
@@ -430,6 +750,24 @@
     {
      "name": "Yahoo!ニュース(共同通信)",
      "url": "https://news.yahoo.co.jp/pickup/6606884?source=rss"
+    }
+   ],
+   "emoji": "📄",
+   "lead": "生活保護の申請が5年で16%増",
+   "facts": [
+    {
+     "v": "約26万件",
+     "l": "2024年度の申請"
+    },
+    {
+     "v": "+16.4%",
+     "l": "5年前と比べて"
+    }
+   ],
+   "terms": [
+    {
+     "w": "政令市",
+     "d": "人口50万人以上で、国から多くの仕事を任された大きな市。全国に20ある。"
     }
    ]
   },
@@ -444,6 +782,14 @@
      "name": "The Japan Times",
      "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/science-health/income-threshold-elderly-medical-costs/"
     }
+   ],
+   "emoji": "🏥",
+   "lead": "高齢者の医療費3割負担の人を増やす4つの案",
+   "facts": [
+    {
+     "v": "4案",
+     "l": "厚労省が検討"
+    }
    ]
   },
   {
@@ -456,6 +802,20 @@
     {
      "name": "NHK",
      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94294"
+    }
+   ],
+   "emoji": "⚖️",
+   "lead": "日本と中央アジアの法務大臣が初めて集まった",
+   "facts": [
+    {
+     "v": "5カ国",
+     "l": "中央アジア"
+    }
+   ],
+   "terms": [
+    {
+     "w": "中央アジア",
+     "d": "カザフスタン、ウズベキスタンなど旧ソ連の5カ国がある地域。"
     }
    ]
   },
@@ -470,7 +830,9 @@
      "name": "朝日新聞",
      "url": "http://www.asahi.com/articles/ASVCW2TZ4VCWULFA023M.html?ref=rss"
     }
-   ]
+   ],
+   "emoji": "🧠",
+   "lead": "中国が情報操作で沖縄を狙い、日本の分断を図る"
   },
   {
    "cat": "politics",
@@ -482,6 +844,20 @@
     {
      "name": "朝日新聞",
      "url": "http://www.asahi.com/articles/ASVDM3TJJVDMTTHB00LM.html?ref=rss"
+    }
+   ],
+   "emoji": "🗳️",
+   "lead": "佐賀県知事選、現職と新人の一騎打ち",
+   "facts": [
+    {
+     "v": "20%超",
+     "l": "期日前投票率"
+    }
+   ],
+   "terms": [
+    {
+     "w": "期日前投票",
+     "d": "投票日に行けない人が、投票日より前に投票できる制度。"
     }
    ]
   },
@@ -500,6 +876,14 @@
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
     }
+   ],
+   "emoji": "🔥",
+   "lead": "アメリカとキューバの緊張が高まる",
+   "terms": [
+    {
+     "w": "体制の転覆",
+     "d": "今の政府を力などで倒し、別の政権に変えること。"
+    }
    ]
   },
   {
@@ -516,6 +900,20 @@
     {
      "name": "NHK",
      "url": "https://news.web.nhk/newsweb/na/nd-20261220de94441"
+    }
+   ],
+   "emoji": "💥",
+   "lead": "セルビアの爆発はロシアの破壊工作と米が判断",
+   "facts": [
+    {
+     "v": "3隻",
+     "l": "黒海で攻撃された商船"
+    }
+   ],
+   "terms": [
+    {
+     "w": "破壊工作",
+     "d": "相手国の施設などを、ひそかに壊したり混乱させたりする行為。"
     }
    ]
   },
@@ -534,7 +932,9 @@
      "name": "Yahoo!ニュース",
      "url": "https://news.yahoo.co.jp/pickup/6606779?source=rss"
     }
-   ]
+   ],
+   "emoji": "🎖️",
+   "lead": "ウクライナの人気将軍が大使を辞任、大統領選へ？"
   },
   {
    "cat": "politics",
@@ -546,6 +946,20 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
+    }
+   ],
+   "emoji": "⚡",
+   "lead": "フーシ派がサウジの発電所を攻撃と主張",
+   "facts": [
+    {
+     "v": "3カ所",
+     "l": "攻撃したとする発電所"
+    }
+   ],
+   "terms": [
+    {
+     "w": "フーシ派",
+     "d": "イエメンの反政府武装組織。イランの支援を受けているとされる。"
     }
    ]
   },
@@ -560,7 +974,9 @@
      "name": "NHK",
      "url": "https://news.web.nhk/newsweb/na/nd-20261220de94443"
     }
-   ]
+   ],
+   "emoji": "🤖",
+   "lead": "中国主導のAIの国際組織が動き出した"
   },
   {
    "cat": "politics",
@@ -573,7 +989,9 @@
      "name": "NHK",
      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94204"
     }
-   ]
+   ],
+   "emoji": "☢️",
+   "lead": "北朝鮮が核戦力強化の追加策を話し合う会議"
   },
   {
    "cat": "science",
@@ -591,6 +1009,18 @@
      "name": "Yahoo!ニュース",
      "url": "https://news.yahoo.co.jp/pickup/6606798?source=rss"
     }
+   ],
+   "emoji": "🌊",
+   "lead": "北海道東方沖M7.4、同じくらいの地震が続く恐れ",
+   "facts": [
+    {
+     "v": "M7.4",
+     "l": "地震の規模"
+    },
+    {
+     "v": "約3日後",
+     "l": "1961年に続発した間隔"
+    }
    ]
   },
   {
@@ -604,7 +1034,9 @@
      "name": "毎日新聞",
      "url": "https://mainichi.jp/articles/20261218/k00/00m/100/019000c"
     }
-   ]
+   ],
+   "emoji": "🧻",
+   "lead": "消毒シートの効果はいつまで続く？"
   },
   {
    "cat": "science",
@@ -623,6 +1055,32 @@
      "name": "朝日新聞",
      "url": "http://www.asahi.com/articles/ASVDJ3660VDJBNEH003M.html?ref=rss"
     }
+   ],
+   "emoji": "🧮",
+   "lead": "AIが数学の超難問に挑む時代に",
+   "facts": [
+    {
+     "v": "7問",
+     "l": "ミレニアム懸賞問題"
+    },
+    {
+     "v": "100万ドル",
+     "l": "1問の懸賞金"
+    }
+   ],
+   "terms": [
+    {
+     "w": "ミレニアム懸賞問題",
+     "d": "2000年にアメリカのクレイ数学研究所が選んだ7つの難問。解けば1問100万ドル。"
+    },
+    {
+     "w": "リーマン予想",
+     "d": "素数の並び方に関する160年以上の未解決問題。ミレニアム懸賞問題の1つ。"
+    },
+    {
+     "w": "ABC予想",
+     "d": "足し算とかけ算の関係についての数学の難問。京都大学の望月新一教授が証明を発表した。"
+    }
    ]
   },
   {
@@ -635,6 +1093,24 @@
     {
      "name": "Phys.org",
      "url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html"
+    }
+   ],
+   "emoji": "🌀",
+   "lead": "ブラックホールの衝突を、合計490件とらえた",
+   "facts": [
+    {
+     "v": "+100件",
+     "l": "今回の追加"
+    },
+    {
+     "v": "490件",
+     "l": "検出の合計"
+    }
+   ],
+   "terms": [
+    {
+     "w": "KAGRA",
+     "d": "岐阜県の地下にある日本の重力波望遠鏡。"
     }
    ]
   },
@@ -649,7 +1125,9 @@
      "name": "Phys.org",
      "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html"
     }
-   ]
+   ],
+   "emoji": "🔭",
+   "lead": "NASAの新しい宇宙望遠鏡が最初の画像を公開"
   },
   {
    "cat": "science",
@@ -661,6 +1139,24 @@
     {
      "name": "Phys.org",
      "url": "https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html"
+    }
+   ],
+   "emoji": "🚢",
+   "lead": "船の排ガスがきれいになって温暖化が進んだ？",
+   "facts": [
+    {
+     "v": "約80%",
+     "l": "船の二酸化硫黄の減少"
+    },
+    {
+     "v": "2〜3倍",
+     "l": "温暖化効果の見直し"
+    }
+   ],
+   "terms": [
+    {
+     "w": "二酸化硫黄",
+     "d": "石油などに含まれる硫黄が燃えてできる気体。大気汚染や酸性雨の原因だが、雲を明るくして日光を跳ね返す働きもある。"
     }
    ]
   },
@@ -675,6 +1171,14 @@
      "name": "Phys.org",
      "url": "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html"
     }
+   ],
+   "emoji": "🦠",
+   "lead": "空気中のインフルエンザを光で知らせる",
+   "terms": [
+    {
+     "w": "揮発性",
+     "d": "常温でも気体になりやすい性質。においの成分などがそう。"
+    }
    ]
   },
   {
@@ -687,6 +1191,24 @@
     {
      "name": "Phys.org",
      "url": "https://phys.org/news/2026-12-east-asia-heavy-rainfall.html"
+    }
+   ],
+   "emoji": "🌡️",
+   "lead": "東アジアで「猛暑のあとに豪雨」が増加",
+   "facts": [
+    {
+     "v": "223年に1回",
+     "l": "以前の発生頻度"
+    },
+    {
+     "v": "約10年に1回",
+     "l": "今の発生頻度"
+    }
+   ],
+   "terms": [
+    {
+     "w": "複合災害",
+     "d": "猛暑と豪雨など、複数の異常気象が続けて起きて被害が大きくなること。"
     }
    ]
   },
@@ -701,6 +1223,14 @@
      "name": "Phys.org",
      "url": "https://phys.org/news/2026-12-wings-duty-flight-generating-loss.html"
     }
+   ],
+   "emoji": "🦇",
+   "lead": "コウモリの翼は飛ぶだけでなく体温調節にも",
+   "terms": [
+    {
+     "w": "揚力",
+     "d": "空気の流れによって、翼を上に持ち上げる力。"
+    }
    ]
   },
   {
@@ -714,6 +1244,24 @@
     {
      "name": "Yahoo!ニュース(共同通信)",
      "url": "https://news.yahoo.co.jp/pickup/6606856?source=rss"
+    }
+   ],
+   "emoji": "🧾",
+   "lead": "AIの利用料がふくらみ、企業の新しい悩みに",
+   "facts": [
+    {
+     "v": "月90万円",
+     "l": "1アカウントのAI利用料"
+    },
+    {
+     "v": "数百倍",
+     "l": "最上位と軽量モデルの料金差"
+    }
+   ],
+   "terms": [
+    {
+     "w": "従量課金",
+     "d": "使った量に応じて料金を払う仕組み。"
     }
    ]
   },
@@ -737,6 +1285,18 @@
      "name": "Yahoo!ニュース",
      "url": "https://news.yahoo.co.jp/pickup/6606851?source=rss"
     }
+   ],
+   "emoji": "🏦",
+   "lead": "日銀が3回目の利上げ、それでも円安が止まらない",
+   "facts": [
+    {
+     "v": "年3回目",
+     "l": "利上げ"
+    },
+    {
+     "v": "161円台",
+     "l": "1ドルあたり"
+    }
    ]
   },
   {
@@ -749,6 +1309,14 @@
     {
      "name": "東洋経済オンライン",
      "url": "https://toyokeizai.net/articles/-/967816?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+    }
+   ],
+   "emoji": "🏢",
+   "lead": "三菱商事社長「稼ぐ力を磨き、次の産業を育てる」",
+   "terms": [
+    {
+     "w": "総合商社",
+     "d": "資源・食料・機械など幅広い商品の貿易や投資をする日本独特の大企業。"
     }
    ]
   },
@@ -763,7 +1331,9 @@
      "name": "Yahoo!ニュース",
      "url": "https://news.yahoo.co.jp/pickup/6606900?source=rss"
     }
-   ]
+   ],
+   "emoji": "📱",
+   "lead": "MIXIが復調、次の柱は何か"
   },
   {
    "cat": "business",
@@ -780,6 +1350,14 @@
      "name": "朝日新聞",
      "url": "http://www.asahi.com/articles/ASVDD3R4TVDDPTIL00FM.html?ref=rss"
     }
+   ],
+   "emoji": "🎓",
+   "lead": "大学の譲渡交渉で4億円の要求、報告書の改変も",
+   "facts": [
+    {
+     "v": "4億円",
+     "l": "要求された額"
+    }
    ]
   },
   {
@@ -792,6 +1370,14 @@
     {
      "name": "朝日新聞",
      "url": "http://www.asahi.com/articles/ASVDJ365WVDJULFA00BM.html?ref=rss"
+    }
+   ],
+   "emoji": "🏙️",
+   "lead": "ふるさと納税で川崎市・世田谷区は100億円超の赤字",
+   "facts": [
+    {
+     "v": "100億円超",
+     "l": "差し引きの赤字"
     }
    ]
   },
@@ -806,6 +1392,14 @@
      "name": "The Japan Times",
      "url": "https://www.japantimes.co.jp/life/2026/12/19/lifestyle/hit-products-2026-chiikawa-hormuz-banzuke-nikkei/"
     }
+   ],
+   "emoji": "🏆",
+   "lead": "今年のヒット番付、横綱は「ちいかわ」と「ホルムズショック」",
+   "terms": [
+    {
+     "w": "ホルムズ海峡",
+     "d": "ペルシャ湾の出入り口の海峡。世界の石油の多くが通る。"
+    }
    ]
   },
   {
@@ -818,6 +1412,18 @@
     {
      "name": "Yahoo!ニュース(ANN)",
      "url": "https://news.yahoo.co.jp/pickup/6606837?source=rss"
+    }
+   ],
+   "emoji": "🍲",
+   "lead": "物価高で、忘年会を昼に開く会社が増加",
+   "facts": [
+    {
+     "v": "5000円〜",
+     "l": "昼の宴会コース"
+    },
+    {
+     "v": "約3500円",
+     "l": "夜より安い額"
     }
    ]
   },
@@ -832,6 +1438,18 @@
      "name": "Yahoo!ニュース(読売新聞)",
      "url": "https://news.yahoo.co.jp/pickup/6606867?source=rss"
     }
+   ],
+   "emoji": "👴",
+   "lead": "60代でも働かないと暮らせない現実",
+   "facts": [
+    {
+     "v": "273万円",
+     "l": "高齢者世帯の所得(中央値)"
+    },
+    {
+     "v": "178万円",
+     "l": "全世帯との差"
+    }
    ]
   },
   {
@@ -844,6 +1462,20 @@
     {
      "name": "ITmedia ビジネス",
      "url": "https://www.itmedia.co.jp/business/articles/2612/19/news006.html"
+    }
+   ],
+   "emoji": "🏢",
+   "lead": "デロイト トーマツが管理部門を豊洲へ集める",
+   "facts": [
+    {
+     "v": "週2日",
+     "l": "出社日数(変更なし)"
+    }
+   ],
+   "terms": [
+    {
+     "w": "コーポレート部門",
+     "d": "人事・経理・総務など、会社全体を支える管理部門。"
     }
    ]
   },
@@ -863,7 +1495,9 @@
      "name": "The Guardian",
      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
     }
-   ]
+   ],
+   "emoji": "🛡️",
+   "lead": "AIを使うハッカーが急増、防御側が追いつかない"
   },
   {
    "cat": "business",
@@ -876,7 +1510,9 @@
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss"
     }
-   ]
+   ],
+   "emoji": "🚆",
+   "lead": "スペイン国鉄にサイバー攻撃、個人データ流出"
   },
   {
    "cat": "business",
@@ -888,6 +1524,14 @@
     {
      "name": "BBC",
      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "emoji": "⛏️",
+   "lead": "チリの銅山で流出事故、10日間の操業停止",
+   "facts": [
+    {
+     "v": "10日間",
+     "l": "操業停止命令"
     }
    ]
   },
@@ -902,7 +1546,9 @@
      "name": "The Japan Times",
      "url": "https://www.japantimes.co.jp/business/2026/12/19/tech/nvidia-madison-huang/"
     }
-   ]
+   ],
+   "emoji": "👩‍💼",
+   "lead": "NVIDIA創業者の娘が社内で存在感"
   },
   {
    "cat": "business",
@@ -914,6 +1560,14 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss"
+    }
+   ],
+   "emoji": "🔌",
+   "lead": "ナイジェリアで全国の送電網がまた停止",
+   "terms": [
+    {
+     "w": "送電網",
+     "d": "発電所から家や工場まで電気を届ける電線のネットワーク。"
     }
    ]
   }
